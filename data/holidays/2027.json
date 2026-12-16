@@ -1,0 +1,66 @@
+{
+  "year": 2027,
+  "source": "US federal holidays (observed dates)",
+  "days": [
+    {
+      "date": "2027-01-01",
+      "name": "New Year's Day",
+      "isOffDay": true
+    },
+    {
+      "date": "2027-01-18",
+      "name": "Martin Luther King Jr. Day",
+      "isOffDay": true
+    },
+    {
+      "date": "2027-02-15",
+      "name": "Presidents' Day",
+      "isOffDay": true
+    },
+    {
+      "date": "2027-05-31",
+      "name": "Memorial Day",
+      "isOffDay": true
+    },
+    {
+      "date": "2027-06-18",
+      "name": "Juneteenth (observed)",
+      "isOffDay": true
+    },
+    {
+      "date": "2027-07-05",
+      "name": "Independence Day (observed)",
+      "isOffDay": true
+    },
+    {
+      "date": "2027-09-06",
+      "name": "Labor Day",
+      "isOffDay": true
+    },
+    {
+      "date": "2027-10-11",
+      "name": "Columbus Day",
+      "isOffDay": true
+    },
+    {
+      "date": "2027-11-11",
+      "name": "Veterans Day",
+      "isOffDay": true
+    },
+    {
+      "date": "2027-11-25",
+      "name": "Thanksgiving Day",
+      "isOffDay": true
+    },
+    {
+      "date": "2027-12-24",
+      "name": "Christmas Day (observed)",
+      "isOffDay": true
+    },
+    {
+      "date": "2027-12-31",
+      "name": "New Year's Day (observed)",
+      "isOffDay": true
+    }
+  ]
+}

@@ -1,0 +1,351 @@
+{
+  "name": "Grade 4 Science",
+  "version": 3,
+  "author": "TVXueTang English",
+  "license": "CC BY 4.0",
+  "description": "Living things, materials, forces, Earth and space at Grade 4 level (UK National Curriculum Science KS1/KS2 and NGSS).",
+  "subject": "Science",
+  "level": "Grade 4",
+  "items": [
+    {
+      "type": "single",
+      "q": "Which of these is a gas?",
+      "a": [
+        "Wood",
+        "Iron",
+        "Ice",
+        "Steam"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "Steam is water in its gas state.",
+      "subject": "Science",
+      "level": "Grade 4",
+      "bank": "Grade 4 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which change cannot be reversed easily?",
+      "a": [
+        "Melting ice",
+        "Frying an egg",
+        "Dissolving sugar",
+        "Freezing water"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "Cooking an egg changes it permanently; you cannot easily turn it back.",
+      "subject": "Science",
+      "level": "Grade 4",
+      "bank": "Grade 4 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "What is evaporation?",
+      "a": [
+        "A liquid changing into a gas",
+        "A liquid changing into a solid",
+        "A gas changing into a liquid",
+        "A solid changing into a liquid"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "Evaporation is a liquid turning into a gas.",
+      "subject": "Science",
+      "level": "Grade 4",
+      "bank": "Grade 4 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "What is condensation?",
+      "a": [
+        "A liquid changing into a gas",
+        "A solid changing into a gas",
+        "A liquid changing into a solid",
+        "A gas changing into a liquid"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "Condensation is water vapor cooling back into liquid water.",
+      "subject": "Science",
+      "level": "Grade 4",
+      "bank": "Grade 4 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "All sounds are made by ___.",
+      "a": [
+        "vibrations",
+        "gravity",
+        "magnets",
+        "light rays"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "Sound is made when an object vibrates.",
+      "subject": "Science",
+      "level": "Grade 4",
+      "bank": "Grade 4 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Why can you hear a drum from across the room?",
+      "a": [
+        "The drum pulls you closer",
+        "Sound cannot travel through air",
+        "Sound travels only through rock",
+        "Sound travels through the air in all directions"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "Sound travels as vibrations through the air all around the source.",
+      "subject": "Science",
+      "level": "Grade 4",
+      "bank": "Grade 4 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "A higher-pitched sound is made when an object vibrates ___.",
+      "a": [
+        "without moving",
+        "more slowly",
+        "faster",
+        "slower"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "Faster vibrations make a higher pitch.",
+      "subject": "Science",
+      "level": "Grade 4",
+      "bank": "Grade 4 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "What does a switch do in a simple circuit?",
+      "a": [
+        "It opens or closes the circuit",
+        "It changes the bulb's colour",
+        "It stores electricity",
+        "It makes electricity"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "A switch breaks or completes the circuit to control the current.",
+      "subject": "Science",
+      "level": "Grade 4",
+      "bank": "Grade 4 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which material is an electrical insulator?",
+      "a": [
+        "Rubber",
+        "Iron",
+        "Copper",
+        "Aluminium"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "Insulators do not let electricity pass through easily; rubber is one.",
+      "subject": "Science",
+      "level": "Grade 4",
+      "bank": "Grade 4 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which part of the digestive system absorbs most nutrients?",
+      "a": [
+        "The small intestine",
+        "The large intestine",
+        "The stomach",
+        "The oesophagus"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "Most nutrients are absorbed through the walls of the small intestine.",
+      "subject": "Science",
+      "level": "Grade 4",
+      "bank": "Grade 4 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Where does digestion begin?",
+      "a": [
+        "The small intestine",
+        "The stomach",
+        "The kidneys",
+        "The mouth"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "Teeth and saliva start breaking down food in the mouth.",
+      "subject": "Science",
+      "level": "Grade 4",
+      "bank": "Grade 4 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which type of teeth are used for tearing meat?",
+      "a": [
+        "Canines",
+        "Molars",
+        "Incisors",
+        "The tongue"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "Canines are pointed teeth used for tearing food.",
+      "subject": "Science",
+      "level": "Grade 4",
+      "bank": "Grade 4 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "What is a producer in a food chain?",
+      "a": [
+        "A rabbit",
+        "A lion",
+        "A mushroom",
+        "A plant"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "Producers make their own food using sunlight; plants are producers.",
+      "subject": "Science",
+      "level": "Grade 4",
+      "bank": "Grade 4 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "What does a decomposer do?",
+      "a": [
+        "Breaks down dead plants and animals",
+        "Moves seeds away",
+        "Eats only living plants",
+        "Makes sunlight"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "Decomposers such as fungi and bacteria break down dead material.",
+      "subject": "Science",
+      "level": "Grade 4",
+      "bank": "Grade 4 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which group does a dolphin belong to?",
+      "a": [
+        "Reptiles",
+        "Mammals",
+        "Amphibians",
+        "Fish"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "Dolphins breathe air, have hair when young and feed their babies milk, so they are mammals.",
+      "subject": "Science",
+      "level": "Grade 4",
+      "bank": "Grade 4 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which animal is cold-blooded?",
+      "a": [
+        "A snake",
+        "A dog",
+        "A bat",
+        "A whale"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "Reptiles such as snakes are cold-blooded; dogs, whales and bats are mammals.",
+      "subject": "Science",
+      "level": "Grade 4",
+      "bank": "Grade 4 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "What causes day and night on Earth?",
+      "a": [
+        "Earth orbiting the Sun",
+        "The Moon blocking the Sun",
+        "Earth spinning on its axis",
+        "The Sun moving around Earth"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "Earth's rotation means different sides face the Sun at different times.",
+      "subject": "Science",
+      "level": "Grade 4",
+      "bank": "Grade 4 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "What is the change from liquid water to ice called?",
+      "a": [
+        "Freezing",
+        "Melting",
+        "Condensing",
+        "Boiling"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "When water cools below 0 C it freezes into ice.",
+      "subject": "Science",
+      "level": "Grade 4",
+      "bank": "Grade 4 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which of these is a good conductor of electricity?",
+      "a": [
+        "Glass",
+        "Copper",
+        "Wood",
+        "Rubber"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "Metals such as copper let electricity flow through easily.",
+      "subject": "Science",
+      "level": "Grade 4",
+      "bank": "Grade 4 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which system moves blood around the body?",
+      "a": [
+        "The skeletal system",
+        "The digestive system",
+        "The nervous system",
+        "The circulatory system"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "The circulatory system is the heart and blood vessels carrying blood.",
+      "subject": "Science",
+      "level": "Grade 4",
+      "bank": "Grade 4 Science",
+      "language": "en-US"
+    }
+  ]
+}

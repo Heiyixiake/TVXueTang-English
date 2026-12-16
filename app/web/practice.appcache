@@ -1,0 +1,8 @@
+CACHE MANIFEST
+# learnontv-practice-v2
+CACHE:
+practice.html
+assets/css/practice.css
+assets/js/practice.js
+NETWORK:
+*

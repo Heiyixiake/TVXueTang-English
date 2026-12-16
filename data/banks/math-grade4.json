@@ -1,0 +1,764 @@
+{
+  "name": "Grade 4 Math",
+  "version": 3,
+  "author": "TVXueTang English",
+  "license": "CC BY 4.0",
+  "description": "Multi-digit multiplication and division, equivalent fractions, decimals, angles, customary and metric units, area and perimeter (Common Core 4.OA, 4.NBT, 4.NF, 4.MD, 4.G and UK KS2 Maths).",
+  "subject": "Math",
+  "level": "Grade 4",
+  "items": [
+    {
+      "type": "single",
+      "q": "25 x 7 = ?",
+      "a": [
+        "178",
+        "175",
+        "179",
+        "32"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "25 x 7 = 175. Split 25 into tens and ones: 20 x 7 + 5 x 7.",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Grade 4 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "87 x 5 = ?",
+      "a": [
+        "445",
+        "435",
+        "432",
+        "438"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "87 x 5 = 435. Split 87 into tens and ones: 80 x 5 + 7 x 5.",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Grade 4 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "25 x 5 = ?",
+      "a": [
+        "124",
+        "100",
+        "30",
+        "125"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "25 x 5 = 125. Split 25 into tens and ones: 20 x 5 + 5 x 5.",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Grade 4 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "63 x 5 = ?",
+      "a": [
+        "319",
+        "315",
+        "68",
+        "335"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "63 x 5 = 315. Split 63 into tens and ones: 60 x 5 + 3 x 5.",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Grade 4 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "85 x 8 = ?",
+      "a": [
+        "660",
+        "682",
+        "680",
+        "677"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "85 x 8 = 680. Split 85 into tens and ones: 80 x 8 + 5 x 8.",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Grade 4 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "126 / 4 = ? Give the quotient and remainder.",
+      "a": [
+        "31 R 2",
+        "32 R 2",
+        "31 R 1",
+        "31 R 3"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "126 = 4 x 31 + 2, so the quotient is 31 with remainder 2.",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Grade 4 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "746 / 8 = ? Give the quotient and remainder.",
+      "a": [
+        "94 R 2",
+        "93 R 1",
+        "93 R 2",
+        "93 R 3"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "746 = 8 x 93 + 2, so the quotient is 93 with remainder 2.",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Grade 4 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "361 / 4 = ? Give the quotient and remainder.",
+      "a": [
+        "90 R 1",
+        "90 R 3",
+        "91 R 1",
+        "90 R 2"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "361 = 4 x 90 + 1, so the quotient is 90 with remainder 1.",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Grade 4 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "880 / 9 = ? Give the quotient and remainder.",
+      "a": [
+        "98 R 7",
+        "97 R 6",
+        "97 R 7",
+        "97 R 8"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "880 = 9 x 97 + 7, so the quotient is 97 with remainder 7.",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Grade 4 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which fraction is equivalent to 1/10?",
+      "a": [
+        "2/12",
+        "3/12",
+        "1/20",
+        "2/20"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "Multiply numerator and denominator by 2: 1/10 = 2/20.",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Grade 4 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which fraction is equivalent to 4/5?",
+      "a": [
+        "8/10",
+        "8/7",
+        "6/7",
+        "4/10"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "Multiply numerator and denominator by 2: 4/5 = 8/10.",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Grade 4 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which fraction is equivalent to 1/5?",
+      "a": [
+        "4/20",
+        "4/9",
+        "1/20",
+        "5/9"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "Multiply numerator and denominator by 4: 1/5 = 4/20.",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Grade 4 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which fraction is equivalent to 3/5?",
+      "a": [
+        "12/20",
+        "3/20",
+        "7/9",
+        "12/9"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "Multiply numerator and denominator by 4: 3/5 = 12/20.",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Grade 4 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "1/5 + 1/5 = ?",
+      "a": [
+        "2/5",
+        "7/5",
+        "3/5",
+        "1/3"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "Add the numerators: 1 + 1 = 2, so the answer is 2/5.",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Grade 4 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "3/8 + 2/8 = ?",
+      "a": [
+        "13/8",
+        "3/4",
+        "5/8",
+        "5/9"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "Add the numerators: 3 + 2 = 5, so the answer is 5/8.",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Grade 4 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "3/5 + 1/5 = ?",
+      "a": [
+        "2/3",
+        "9/5",
+        "4/5",
+        "1"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "Add the numerators: 3 + 1 = 4, so the answer is 4/5.",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Grade 4 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which decimal is greater: 0.8 or 0.75?",
+      "a": [
+        "0.8",
+        "0.75",
+        "They cannot be compared",
+        "They are equal"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "Compare place by place: tenths first, then hundredths.",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Grade 4 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which decimal is greater: 3.45 or 3.4?",
+      "a": [
+        "They cannot be compared",
+        "They are equal",
+        "3.45",
+        "3.4"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "Compare place by place: tenths first, then hundredths.",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Grade 4 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which decimal is greater: 5.6 or 5.06?",
+      "a": [
+        "5.06",
+        "They cannot be compared",
+        "5.6",
+        "They are equal"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "Compare place by place: tenths first, then hundredths.",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Grade 4 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which decimal is equal to 3/10?",
+      "a": [
+        "0.13",
+        "0.03",
+        "0.3",
+        "3.0"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "3/10 means 3 tenths, which is written 0.3.",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Grade 4 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which decimal is equal to 25/100?",
+      "a": [
+        "2.5",
+        "0.52",
+        "0.025",
+        "0.25"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "25/100 means 25 hundredths, which is written 0.25.",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Grade 4 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which angle is a right angle?",
+      "a": [
+        "90 degrees",
+        "180 degrees",
+        "45 degrees",
+        "60 degrees"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "A right angle measures exactly 90 degrees.",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Grade 4 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "An angle measures 120 degrees. What type of angle is it?",
+      "a": [
+        "Straight",
+        "Right",
+        "Obtuse",
+        "Acute"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "Angles between 90 and 180 degrees are obtuse.",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Grade 4 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "How many metres are in 3 kilometres?",
+      "a": [
+        "3000",
+        "30000",
+        "300",
+        "30"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "1 km = 1000 m, so 3 km = 3000 m.",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Grade 4 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "How many minutes are in 2 hours and 15 minutes?",
+      "a": [
+        "215",
+        "150",
+        "135",
+        "120"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "2 hours = 120 minutes; 120 + 15 = 135 minutes.",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Grade 4 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "A rectangle has an area of 36 square cm and a width of 4 cm. What is its length?",
+      "a": [
+        "12",
+        "8",
+        "32",
+        "9"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "Area = length x width, so length = 36 / 4 = 9 cm.",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Grade 4 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "A square has an area of 49 square cm. What is the length of one side?",
+      "a": [
+        "8",
+        "6",
+        "24.5",
+        "7"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "7 x 7 = 49, so each side is 7 cm.",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Grade 4 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "What is the missing number? 24 x 5 = ___",
+      "a": [
+        "110",
+        "120",
+        "100",
+        "125"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "24 x 5 = 120.",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Grade 4 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "boolean",
+      "q": "A square has exactly two pairs of parallel sides.",
+      "k": 0,
+      "difficulty": 2,
+      "tip": "A square is a parallelogram, so it has two pairs of parallel sides.",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Grade 4 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "boolean",
+      "q": "0.5 is greater than 0.45.",
+      "k": 0,
+      "difficulty": 2,
+      "tip": "0.5 = 0.50, and 0.50 > 0.45.",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Grade 4 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "7446 + 7659 = ?",
+      "a": [
+        "15105",
+        "15108",
+        "15103",
+        "15095"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "7446 + 7659 = 15105.",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Grade 4 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "8709 + 6558 = ?",
+      "a": [
+        "15247",
+        "15268",
+        "15267",
+        "15263"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "8709 + 6558 = 15267.",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Grade 4 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "6948 + 2300 = ?",
+      "a": [
+        "9252",
+        "9250",
+        "9248",
+        "9244"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "6948 + 2300 = 9248.",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Grade 4 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "1736 - 727 = ?",
+      "a": [
+        "1011",
+        "1009",
+        "1005",
+        "1010"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "1736 - 727 = 1009.",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Grade 4 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "8554 - 149 = ?",
+      "a": [
+        "8405",
+        "8402",
+        "8408",
+        "8403"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "8554 - 149 = 8405.",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Grade 4 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "5112 - 697 = ?",
+      "a": [
+        "4419",
+        "4425",
+        "4416",
+        "4415"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "5112 - 697 = 4415.",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Grade 4 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "15 x 13 = ?",
+      "a": [
+        "175",
+        "192",
+        "191",
+        "195"
+      ],
+      "k": 3,
+      "difficulty": 3,
+      "tip": "15 x 13 = 195.",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Grade 4 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "23 x 14 = ?",
+      "a": [
+        "322",
+        "320",
+        "325",
+        "326"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "23 x 14 = 322.",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Grade 4 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "14 x 20 = ?",
+      "a": [
+        "281",
+        "284",
+        "278",
+        "280"
+      ],
+      "k": 3,
+      "difficulty": 3,
+      "tip": "14 x 20 = 280.",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Grade 4 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which fraction is greater: 2/3 or 3/4?",
+      "a": [
+        "Neither is greater",
+        "They are equal",
+        "3/4",
+        "2/3"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "Use a common denominator of 12: 2/3 = 8/12 and 3/4 = 9/12, so 3/4 is greater.",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Grade 4 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "1/4 + 2/4 = ?",
+      "a": [
+        "1/4",
+        "2/4",
+        "3/4",
+        "3/8"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "Add the numerators: 1 + 2 = 3, keeping the denominator 4.",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Grade 4 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "A pencil costs $0.75 and an eraser costs $0.40. How much do they cost together?",
+      "a": [
+        "$1.05",
+        "$1.15",
+        "$1.25",
+        "$0.79"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "$0.75 + $0.40 = $1.15.",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Grade 4 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "A train leaves at 8:45 and arrives at 10:15. How long is the journey?",
+      "a": [
+        "1 hour 15 minutes",
+        "1 hour 30 minutes",
+        "2 hours",
+        "45 minutes"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "8:45 to 9:45 is 1 hour, then 30 more minutes to 10:15.",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Grade 4 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "A rope is 2.5 metres long. Another rope is 1.8 metres long. What is their total length?",
+      "a": [
+        "4.3 metres",
+        "4.2 metres",
+        "4.13 metres",
+        "3.3 metres"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "2.5 + 1.8 = 4.3 metres.",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Grade 4 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "In the number 4,827, what is the value of the digit 8?",
+      "a": [
+        "8",
+        "8000",
+        "80",
+        "800"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "The 8 is in the hundreds place, so its value is 800.",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Grade 4 Math",
+      "language": "en-US"
+    }
+  ]
+}

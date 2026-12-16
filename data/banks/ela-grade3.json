@@ -1,0 +1,521 @@
+{
+  "name": "Grade 3 English",
+  "version": 3,
+  "author": "TVXueTang English",
+  "license": "CC BY 4.0",
+  "description": "Reading comprehension, vocabulary, grammar and spelling at Grade 3 level (US Common Core ELA and UK National Curriculum English).",
+  "subject": "English",
+  "level": "Grade 3",
+  "items": [
+    {
+      "type": "single",
+      "q": "Whales are mammals, not fish. They breathe air through blowholes on top of their heads. They live in the ocean, but they must come to the surface to breathe. Many whales travel long distances each year to find food and warmer water. A blue whale can grow as long as three school buses!\n\nWhy is a whale a mammal and not a fish?",
+      "a": [
+        "It lives in water",
+        "It eats other animals",
+        "It breathes air",
+        "It can swim"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "The passage says whales are mammals because they breathe air through blowholes.",
+      "subject": "English",
+      "level": "Grade 3",
+      "bank": "Grade 3 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Whales are mammals, not fish. They breathe air through blowholes on top of their heads. They live in the ocean, but they must come to the surface to breathe. Many whales travel long distances each year to find food and warmer water. A blue whale can grow as long as three school buses!\n\nWhat is a blowhole used for?",
+      "a": [
+        "Drinking",
+        "Breathing",
+        "Hearing",
+        "Eating"
+      ],
+      "k": 1,
+      "difficulty": 1,
+      "tip": "The passage says whales breathe air through blowholes.",
+      "subject": "English",
+      "level": "Grade 3",
+      "bank": "Grade 3 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Whales are mammals, not fish. They breathe air through blowholes on top of their heads. They live in the ocean, but they must come to the surface to breathe. Many whales travel long distances each year to find food and warmer water. A blue whale can grow as long as three school buses!\n\nHow long can a blue whale grow?",
+      "a": [
+        "As long as three school buses",
+        "As long as one school bus",
+        "As long as a car",
+        "As long as a football field"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "The last sentence says a blue whale can grow as long as three school buses.",
+      "subject": "English",
+      "level": "Grade 3",
+      "bank": "Grade 3 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Maya wanted to learn to play the drum. At first she could not keep a steady beat. Her teacher told her to practise ten minutes each day. Maya practised every evening after dinner. After three weeks, she played a steady beat for the whole class. 'Small steps every day make a big change,' her teacher said.\n\nWhat did Maya want to learn?",
+      "a": [
+        "To sing",
+        "To play the drum",
+        "To play the piano",
+        "To dance"
+      ],
+      "k": 1,
+      "difficulty": 1,
+      "tip": "The first sentence says Maya wanted to learn to play the drum.",
+      "subject": "English",
+      "level": "Grade 3",
+      "bank": "Grade 3 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Maya wanted to learn to play the drum. At first she could not keep a steady beat. Her teacher told her to practise ten minutes each day. Maya practised every evening after dinner. After three weeks, she played a steady beat for the whole class. 'Small steps every day make a big change,' her teacher said.\n\nWhat did the teacher tell Maya to do?",
+      "a": [
+        "Buy a new drum",
+        "Stop playing",
+        "Practise ten minutes each day",
+        "Copy her friend"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "The teacher told her to practise ten minutes each day.",
+      "subject": "English",
+      "level": "Grade 3",
+      "bank": "Grade 3 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Maya wanted to learn to play the drum. At first she could not keep a steady beat. Her teacher told her to practise ten minutes each day. Maya practised every evening after dinner. After three weeks, she played a steady beat for the whole class. 'Small steps every day make a big change,' her teacher said.\n\nWhat happened after three weeks?",
+      "a": [
+        "She gave up",
+        "She broke her drum",
+        "She played a steady beat for the whole class",
+        "She started learning the piano"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "The passage says after three weeks she played a steady beat for the whole class.",
+      "subject": "English",
+      "level": "Grade 3",
+      "bank": "Grade 3 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "The water in rivers and lakes comes from rain and snow. When the Sun heats the water in oceans and lakes, some of it turns into vapor and rises into the air. This is called evaporation. High in the sky, the vapor cools and forms clouds. When the clouds become heavy, the water falls back to the ground as rain or snow. Then the journey starts again.\n\nWhat causes water to turn into vapor?",
+      "a": [
+        "Rocks in the river",
+        "Wind from the north",
+        "Heat from the Sun",
+        "Snow falling"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "The passage says the Sun heats the water and some of it turns into vapor.",
+      "subject": "English",
+      "level": "Grade 3",
+      "bank": "Grade 3 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "The water in rivers and lakes comes from rain and snow. When the Sun heats the water in oceans and lakes, some of it turns into vapor and rises into the air. This is called evaporation. High in the sky, the vapor cools and forms clouds. When the clouds become heavy, the water falls back to the ground as rain or snow. Then the journey starts again.\n\nWhat is the process of water turning into vapor called?",
+      "a": [
+        "Collection",
+        "Evaporation",
+        "Precipitation",
+        "Condensation"
+      ],
+      "k": 1,
+      "difficulty": 1,
+      "tip": "The passage says: 'This is called evaporation.'",
+      "subject": "English",
+      "level": "Grade 3",
+      "bank": "Grade 3 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "The water in rivers and lakes comes from rain and snow. When the Sun heats the water in oceans and lakes, some of it turns into vapor and rises into the air. This is called evaporation. High in the sky, the vapor cools and forms clouds. When the clouds become heavy, the water falls back to the ground as rain or snow. Then the journey starts again.\n\nWhat happens when clouds become heavy?",
+      "a": [
+        "The Sun stops shining",
+        "The wind stops",
+        "Clouds turn into rivers",
+        "Water falls back to the ground"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "The passage says when clouds become heavy, water falls back to the ground as rain or snow.",
+      "subject": "English",
+      "level": "Grade 3",
+      "bank": "Grade 3 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "The prefix 'pre-' in the word 'preview' means ___.",
+      "a": [
+        "again",
+        "not",
+        "after",
+        "before"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "Pre- means before, so a preview happens before the main event.",
+      "subject": "English",
+      "level": "Grade 3",
+      "bank": "Grade 3 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "The prefix 'dis-' in 'disagree' means ___.",
+      "a": [
+        "before",
+        "not",
+        "again",
+        "very"
+      ],
+      "k": 1,
+      "difficulty": 1,
+      "tip": "Dis- means not, so to disagree is to not agree.",
+      "subject": "English",
+      "level": "Grade 3",
+      "bank": "Grade 3 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "The prefix 'mis-' in 'mistake' means ___.",
+      "a": [
+        "again",
+        "before",
+        "wrongly",
+        "under"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "Mis- means wrongly, so a mistake is done wrongly.",
+      "subject": "English",
+      "level": "Grade 3",
+      "bank": "Grade 3 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "The suffix '-ful' in 'hopeful' means ___.",
+      "a": [
+        "full of",
+        "without",
+        "small",
+        "one who"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "The suffix -ful means full of, so hopeful means full of hope.",
+      "subject": "English",
+      "level": "Grade 3",
+      "bank": "Grade 3 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "The suffix '-less' in 'careless' means ___.",
+      "a": [
+        "able to",
+        "without",
+        "full of",
+        "again"
+      ],
+      "k": 1,
+      "difficulty": 1,
+      "tip": "The suffix -less means without, so careless means without care.",
+      "subject": "English",
+      "level": "Grade 3",
+      "bank": "Grade 3 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which word means 'a person who teaches'?",
+      "a": [
+        "teaching",
+        "teacher",
+        "taught",
+        "teachable"
+      ],
+      "k": 1,
+      "difficulty": 1,
+      "tip": "Adding -er to teach gives a person who teaches: teacher.",
+      "subject": "English",
+      "level": "Grade 3",
+      "bank": "Grade 3 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Yesterday I ___ an apple.",
+      "a": [
+        "eated",
+        "eat",
+        "eaten",
+        "ate"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "The past tense of eat is the irregular verb ate.",
+      "subject": "English",
+      "level": "Grade 3",
+      "bank": "Grade 3 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "She ___ to the shop yesterday.",
+      "a": [
+        "went",
+        "go",
+        "gone",
+        "goed"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "The past tense of go is went.",
+      "subject": "English",
+      "level": "Grade 3",
+      "bank": "Grade 3 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Last week he ___ a picture.",
+      "a": [
+        "taken",
+        "take",
+        "taked",
+        "took"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "The past tense of take is took.",
+      "subject": "English",
+      "level": "Grade 3",
+      "bank": "Grade 3 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "The dog ___ in the garden every morning.",
+      "a": [
+        "runned",
+        "run",
+        "running",
+        "runs"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "A singular subject (the dog) takes the verb runs in the present simple.",
+      "subject": "English",
+      "level": "Grade 3",
+      "bank": "Grade 3 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Every morning, two birds ___ in the tree.",
+      "a": [
+        "to sing",
+        "singing",
+        "sing",
+        "sings"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "A plural subject (two birds) takes the base verb form sing.",
+      "subject": "English",
+      "level": "Grade 3",
+      "bank": "Grade 3 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Sam and Mia ___ friends.",
+      "a": [
+        "are",
+        "be",
+        "is",
+        "am"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "A plural subject takes 'are': Sam and Mia are friends.",
+      "subject": "English",
+      "level": "Grade 3",
+      "bank": "Grade 3 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which sentence uses quotation marks correctly?",
+      "a": [
+        "\"I am hungry\" said Mia.",
+        "\"I am hungry,\" said Mia.",
+        "I am hungry, \"said Mia.\"",
+        "I am hungry,\" said Mia.\""
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "The comma goes inside the closing quotation marks, and the speaker tag follows.",
+      "subject": "English",
+      "level": "Grade 3",
+      "bank": "Grade 3 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which sentence uses commas correctly in a list?",
+      "a": [
+        "I bought, apples pears and plums.",
+        "I bought apples, pears, and plums.",
+        "I bought apples pears, and plums.",
+        "I bought apples, pears and, plums."
+      ],
+      "k": 1,
+      "difficulty": 1,
+      "tip": "Commas separate items in a list: apples, pears, and plums.",
+      "subject": "English",
+      "level": "Grade 3",
+      "bank": "Grade 3 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which word correctly completes the sentence? This tree is ___ than that one.",
+      "a": [
+        "taller",
+        "tallest",
+        "more tall",
+        "tall"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "Comparing two things uses the comparative form taller.",
+      "subject": "English",
+      "level": "Grade 3",
+      "bank": "Grade 3 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which word correctly completes the sentence? She is the ___ runner in the class.",
+      "a": [
+        "faster",
+        "fast",
+        "fastest",
+        "most fast"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "Comparing more than two things uses the superlative form fastest.",
+      "subject": "English",
+      "level": "Grade 3",
+      "bank": "Grade 3 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Choose the correct word: I want ___ go home.",
+      "a": [
+        "two",
+        "to",
+        "tu",
+        "too"
+      ],
+      "k": 1,
+      "difficulty": 1,
+      "tip": "To is used before a verb: want to go.",
+      "subject": "English",
+      "level": "Grade 3",
+      "bank": "Grade 3 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Choose the correct word: I have ___ apples.",
+      "a": [
+        "two",
+        "too",
+        "tu",
+        "to"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "Two is the number 2.",
+      "subject": "English",
+      "level": "Grade 3",
+      "bank": "Grade 3 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Choose the correct word: She wants to come, ___.",
+      "a": [
+        "tow",
+        "two",
+        "to",
+        "too"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "Too means 'also' at the end of a sentence.",
+      "subject": "English",
+      "level": "Grade 3",
+      "bank": "Grade 3 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which word is the noun in the sentence 'The puppy barked loudly'?",
+      "a": [
+        "puppy",
+        "The",
+        "loudly",
+        "barked"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "A noun names a person, place, animal or thing: puppy.",
+      "subject": "English",
+      "level": "Grade 3",
+      "bank": "Grade 3 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which word is the verb in the sentence 'The puppy barked loudly'?",
+      "a": [
+        "puppy",
+        "The",
+        "loudly",
+        "barked"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "A verb shows an action: barked.",
+      "subject": "English",
+      "level": "Grade 3",
+      "bank": "Grade 3 English",
+      "language": "en-US"
+    }
+  ]
+}

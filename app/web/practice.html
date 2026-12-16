@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en" manifest="practice.appcache">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title data-i18n="brand.practiceTitle">TVXueTang · Browser Practice</title>
+<link rel="stylesheet" href="assets/css/practice.css">
+</head>
+<body>
+<main>
+  <header class="page-head">
+    <h1 data-i18n="practice.heading">Browser Practice</h1>
+    <span id="progress" class="progress-badge"></span>
+  </header>
+
+  <section class="card" id="question">
+    <div class="stem-row">
+      <h2 id="stem" data-i18n="practice.initialStem">Tap "Start Round" below to begin practicing</h2>
+      <button id="read" type="button" class="btn-pill" data-i18n="common.readAloud">Read</button>
+    </div>
+    <div id="media"></div>
+    <div id="options"></div>
+    <input id="written" type="text" data-i18n-placeholder="practice.placeholderAnswer" placeholder="Enter answer" style="display:none">
+    <div class="quiz-actions">
+      <button id="submit" type="button" class="btn-primary" style="display:none" data-i18n="quiz.submitBtn">Submit Answer</button>
+      <button id="next" type="button" class="btn-primary" style="display:none" data-i18n="common.continue">Continue</button>
+    </div>
+    <div id="feedback" role="status"></div>
+  </section>
+
+  <section class="card setup-card">
+    <div class="setup-row">
+      <label class="field-inline" for="level"><span data-i18n="practice.levelLabel">Grade</span><select id="level"><option value="" data-i18n="practice.allLevels">All Grades</option></select></label>
+      <label class="field-inline" for="target"><span data-i18n="practice.targetLabel">Questions / Round</span><input id="target" type="number" value="5" min="1" max="100"></label>
+    </div>
+    <button id="start" type="button" class="btn-primary btn-block" data-i18n="practice.startRound">Start Round</button>
+
+    <div class="divider"></div>
+
+    <div id="bankFileDrop" class="file-row">
+      <label class="btn-secondary file-picker" for="bankFile" data-i18n="practice.importJson">Import Bank JSON</label>
+      <input id="bankFile" type="file" accept=".json,application/json">
+      <button id="exportBank" type="button" class="btn-secondary" data-i18n="practice.exportBackup">Export Backup</button>
+    </div>
+    <p class="note bank-drop-hint" data-i18n="practice.dropHint">Or drag and drop a JSON file here</p>
+
+    <details class="paste-box">
+      <summary data-i18n="practice.pasteTitle">Paste Bank JSON</summary>
+      <textarea id="bankText" rows="5" placeholder='{"items":[...]}'></textarea>
+      <button id="importText" type="button" class="btn-secondary" data-i18n="practice.importPasted">Import Pasted Content</button>
+    </details>
+  </section>
+
+  <p id="summary" class="note"></p>
+  <p id="error" role="alert"></p>
+</main>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/practice.js"></script>
+</body>
+</html>

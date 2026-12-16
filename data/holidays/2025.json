@@ -1,0 +1,61 @@
+{
+  "year": 2025,
+  "source": "US federal holidays (observed dates)",
+  "days": [
+    {
+      "date": "2025-01-01",
+      "name": "New Year's Day",
+      "isOffDay": true
+    },
+    {
+      "date": "2025-01-20",
+      "name": "Martin Luther King Jr. Day",
+      "isOffDay": true
+    },
+    {
+      "date": "2025-02-17",
+      "name": "Presidents' Day",
+      "isOffDay": true
+    },
+    {
+      "date": "2025-05-26",
+      "name": "Memorial Day",
+      "isOffDay": true
+    },
+    {
+      "date": "2025-06-19",
+      "name": "Juneteenth",
+      "isOffDay": true
+    },
+    {
+      "date": "2025-07-04",
+      "name": "Independence Day",
+      "isOffDay": true
+    },
+    {
+      "date": "2025-09-01",
+      "name": "Labor Day",
+      "isOffDay": true
+    },
+    {
+      "date": "2025-10-13",
+      "name": "Columbus Day",
+      "isOffDay": true
+    },
+    {
+      "date": "2025-11-11",
+      "name": "Veterans Day",
+      "isOffDay": true
+    },
+    {
+      "date": "2025-11-27",
+      "name": "Thanksgiving Day",
+      "isOffDay": true
+    },
+    {
+      "date": "2025-12-25",
+      "name": "Christmas Day",
+      "isOffDay": true
+    }
+  ]
+}

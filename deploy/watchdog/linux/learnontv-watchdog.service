@@ -1,0 +1,20 @@
+[Unit]
+Description=TVXueTang external ADB watchdog
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+User=learnontv
+Group=learnontv
+WorkingDirectory=/opt/learnontv-watchdog
+EnvironmentFile=/etc/learnontv-watchdog.env
+ExecStart=/bin/sh /opt/learnontv-watchdog/deploy/watchdog/run-watchdog.sh
+Restart=on-failure
+RestartSec=10
+TimeoutStopSec=20
+UMask=0077
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target

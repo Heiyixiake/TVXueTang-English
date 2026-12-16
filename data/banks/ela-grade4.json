@@ -1,0 +1,521 @@
+{
+  "name": "Grade 4 English",
+  "version": 3,
+  "author": "TVXueTang English",
+  "license": "CC BY 4.0",
+  "description": "Reading comprehension, vocabulary, grammar and spelling at Grade 4 level (US Common Core ELA and UK National Curriculum English).",
+  "subject": "English",
+  "level": "Grade 4",
+  "items": [
+    {
+      "type": "single",
+      "q": "A cactus is a plant that can survive in very dry places. Its thick stem stores water for months. Instead of wide leaves, many cacti have sharp spines. Spines help protect the cactus from animals that might eat it, and they also reduce water loss. When it rains, the cactus quickly takes in water through its shallow roots.\n\nWhere does a cactus store water?",
+      "a": [
+        "In its spines",
+        "In its leaves",
+        "In its flowers",
+        "In its thick stem"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "The passage says: 'Its thick stem stores water for months.'",
+      "subject": "English",
+      "level": "Grade 4",
+      "bank": "Grade 4 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "A cactus is a plant that can survive in very dry places. Its thick stem stores water for months. Instead of wide leaves, many cacti have sharp spines. Spines help protect the cactus from animals that might eat it, and they also reduce water loss. When it rains, the cactus quickly takes in water through its shallow roots.\n\nHow do spines help a cactus?",
+      "a": [
+        "They protect it and reduce water loss",
+        "They pull water from the air",
+        "They hold the seeds",
+        "They collect rainwater"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "The passage says spines protect the cactus from animals and reduce water loss.",
+      "subject": "English",
+      "level": "Grade 4",
+      "bank": "Grade 4 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "A cactus is a plant that can survive in very dry places. Its thick stem stores water for months. Instead of wide leaves, many cacti have sharp spines. Spines help protect the cactus from animals that might eat it, and they also reduce water loss. When it rains, the cactus quickly takes in water through its shallow roots.\n\nWhy might a cactus have shallow roots?",
+      "a": [
+        "So it can take in water quickly when it rains",
+        "So it can store more sunlight",
+        "So it can reach deep underground water",
+        "So animals cannot find it"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "The last sentence connects shallow roots with quickly taking in rainwater.",
+      "subject": "English",
+      "level": "Grade 4",
+      "bank": "Grade 4 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "When the wind knocked over Mr Lee's gate, he did not fix it right away. Instead, he built a small bench with the broken wood. Every morning he sat on the bench and waved at his neighbours. Soon people began stopping to talk. One neighbour brought fresh bread; another taught him a new song. Mr Lee said the broken gate had given him the best summer he could remember.\n\nWhy did Mr Lee build a bench?",
+      "a": [
+        "He was too tired to fix the gate",
+        "He used the wood from his broken gate",
+        "He wanted to sell his gate",
+        "He bought a new bench at the shop"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "The passage says he built a small bench with the wood from the broken gate.",
+      "subject": "English",
+      "level": "Grade 4",
+      "bank": "Grade 4 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "When the wind knocked over Mr Lee's gate, he did not fix it right away. Instead, he built a small bench with the broken wood. Every morning he sat on the bench and waved at his neighbours. Soon people began stopping to talk. One neighbour brought fresh bread; another taught him a new song. Mr Lee said the broken gate had given him the best summer he could remember.\n\nWhy did neighbours begin to stop?",
+      "a": [
+        "The gate was broken",
+        "He asked them to help",
+        "Mr Lee sat outside and waved at them",
+        "The bench was expensive"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "The passage says every morning he sat on the bench and waved at his neighbours, and soon people began stopping to talk.",
+      "subject": "English",
+      "level": "Grade 4",
+      "bank": "Grade 4 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "When the wind knocked over Mr Lee's gate, he did not fix it right away. Instead, he built a small bench with the broken wood. Every morning he sat on the bench and waved at his neighbours. Soon people began stopping to talk. One neighbour brought fresh bread; another taught him a new song. Mr Lee said the broken gate had given him the best summer he could remember.\n\nWhat is the theme of the story?",
+      "a": [
+        "Something good can come from a small problem",
+        "Never talk to neighbours",
+        "Always fix your gate quickly",
+        "Money can buy happiness"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "Mr Lee turns a broken gate into a bench and gains friendship, showing a positive outcome from a problem.",
+      "subject": "English",
+      "level": "Grade 4",
+      "bank": "Grade 4 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Should school children have more time for recess? Many doctors say children need at least an hour of physical activity each day. Playing outside gives children a chance to run, stretch and enjoy fresh air. It also helps them focus better in class after a break. Schools may worry about lost lessons, but short breaks can actually improve learning. For these reasons, a longer recess should be part of every school day.\n\nWhat is the author's main claim?",
+      "a": [
+        "Lessons are more important than exercise",
+        "Children should have more homework",
+        "Children should have a longer recess",
+        "Doctors should visit schools more often"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "The last sentence states the claim: 'a longer recess should be part of every school day.'",
+      "subject": "English",
+      "level": "Grade 4",
+      "bank": "Grade 4 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Should school children have more time for recess? Many doctors say children need at least an hour of physical activity each day. Playing outside gives children a chance to run, stretch and enjoy fresh air. It also helps them focus better in class after a break. Schools may worry about lost lessons, but short breaks can actually improve learning. For these reasons, a longer recess should be part of every school day.\n\nWhich reason supports the claim?",
+      "a": [
+        "Parents enjoy homework",
+        "Recess is easy to organise",
+        "Schools need to tidy their shelves",
+        "Children focus better in class after a break"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "The passage says breaks help children focus better in class.",
+      "subject": "English",
+      "level": "Grade 4",
+      "bank": "Grade 4 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Should school children have more time for recess? Many doctors say children need at least an hour of physical activity each day. Playing outside gives children a chance to run, stretch and enjoy fresh air. It also helps them focus better in class after a break. Schools may worry about lost lessons, but short breaks can actually improve learning. For these reasons, a longer recess should be part of every school day.\n\nWhat does 'focus' most nearly mean in this passage?",
+      "a": [
+        "Pay attention",
+        "Fall asleep",
+        "Make noise",
+        "Run fast"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "In the sentence, focus means to pay attention in class.",
+      "subject": "English",
+      "level": "Grade 4",
+      "bank": "Grade 4 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Read the sentence: 'The stars were diamonds in the dark sky.' Which figure of speech is used?",
+      "a": [
+        "Hyperbole",
+        "Metaphor",
+        "Personification",
+        "Simile"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "A metaphor compares two things directly without using like or as.",
+      "subject": "English",
+      "level": "Grade 4",
+      "bank": "Grade 4 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Read the sentence: 'Her smile was as bright as the sun.' Which figure of speech is used?",
+      "a": [
+        "Simile",
+        "Personification",
+        "Metaphor",
+        "Alliteration"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "A simile compares using the words like or as.",
+      "subject": "English",
+      "level": "Grade 4",
+      "bank": "Grade 4 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Read the sentence: 'The wind whispered through the trees.' Which figure of speech is used?",
+      "a": [
+        "Personification",
+        "Metaphor",
+        "Hyperbole",
+        "Simile"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "Personification gives human actions, like whispering, to non-human things.",
+      "subject": "English",
+      "level": "Grade 4",
+      "bank": "Grade 4 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "The idiom 'piece of cake' means ___.",
+      "a": [
+        "a sweet dessert",
+        "something very easy",
+        "a birthday party",
+        "a hard test"
+      ],
+      "k": 1,
+      "difficulty": 1,
+      "tip": "A piece of cake is an idiom meaning something very easy.",
+      "subject": "English",
+      "level": "Grade 4",
+      "bank": "Grade 4 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "The idiom 'under the weather' means ___.",
+      "a": [
+        "very happy",
+        "feeling ill",
+        "standing in the rain",
+        "tired of school"
+      ],
+      "k": 1,
+      "difficulty": 1,
+      "tip": "Under the weather is an idiom meaning feeling unwell.",
+      "subject": "English",
+      "level": "Grade 4",
+      "bank": "Grade 4 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "The idiom 'break a leg' is used to wish someone ___.",
+      "a": [
+        "good luck",
+        "a broken bone",
+        "a long holiday",
+        "a quick recovery"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "'Break a leg' is a theatrical way to wish someone good luck.",
+      "subject": "English",
+      "level": "Grade 4",
+      "bank": "Grade 4 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which sentence uses the past progressive tense?",
+      "a": [
+        "I will read a book.",
+        "I read a book.",
+        "I am reading a book.",
+        "I was reading a book."
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "Past progressive uses was/were + verb-ing: was reading.",
+      "subject": "English",
+      "level": "Grade 4",
+      "bank": "Grade 4 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which sentence uses the present progressive tense?",
+      "a": [
+        "She sang a song.",
+        "She was singing a song.",
+        "She sings a song.",
+        "She is singing a song."
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "Present progressive uses am/is/are + verb-ing: is singing.",
+      "subject": "English",
+      "level": "Grade 4",
+      "bank": "Grade 4 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Choose the correct word: The children ate ___ lunch.",
+      "a": [
+        "they're",
+        "their",
+        "there",
+        "theyre"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "Their shows possession: the lunch belongs to them.",
+      "subject": "English",
+      "level": "Grade 4",
+      "bank": "Grade 4 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Choose the correct word: The dog wagged ___ tail.",
+      "a": [
+        "it is",
+        "its",
+        "it's",
+        "its'"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "Its without an apostrophe shows possession.",
+      "subject": "English",
+      "level": "Grade 4",
+      "bank": "Grade 4 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "The root 'tele' in 'telephone' means ___.",
+      "a": [
+        "sound",
+        "far",
+        "hand",
+        "write"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "Tele- comes from Greek and means far, so a telephone carries sound far.",
+      "subject": "English",
+      "level": "Grade 4",
+      "bank": "Grade 4 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "The root 'port' in 'transport' means ___.",
+      "a": [
+        "time",
+        "light",
+        "carry",
+        "see"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "Port means carry, so transport means carry across.",
+      "subject": "English",
+      "level": "Grade 4",
+      "bank": "Grade 4 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "The root 'struct' in 'construct' means ___.",
+      "a": [
+        "write",
+        "run",
+        "break",
+        "build"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "Struct means build, so construct means build together.",
+      "subject": "English",
+      "level": "Grade 4",
+      "bank": "Grade 4 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Read the sentence: 'The enormous elephant blocked the road.' What does 'enormous' most nearly mean?",
+      "a": [
+        "very small",
+        "very fast",
+        "very young",
+        "very large"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "The context of an elephant blocking a road shows enormous means very large.",
+      "subject": "English",
+      "level": "Grade 4",
+      "bank": "Grade 4 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Read the sentence: 'After running for an hour, Liam was parched, so he drank two glasses of water.' What does 'parched' mean?",
+      "a": [
+        "very thirsty",
+        "very happy",
+        "very cold",
+        "very tired"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "Drinking two glasses of water after running tells us parched means very thirsty.",
+      "subject": "English",
+      "level": "Grade 4",
+      "bank": "Grade 4 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Read the sentence: 'The tiny kitten was cautious as it stepped near the loud dog.' What does 'cautious' mean?",
+      "a": [
+        "angry",
+        "careful",
+        "sleepy",
+        "brave"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "Stepping carefully near a loud dog shows cautious means careful.",
+      "subject": "English",
+      "level": "Grade 4",
+      "bank": "Grade 4 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which sentence uses commas correctly in a list?",
+      "a": [
+        "We packed sandwiches, apples, and juice.",
+        "We packed, sandwiches apples and juice.",
+        "We packed sandwiches, apples and, juice.",
+        "We packed sandwiches apples, and juice."
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "Commas separate the items in the list.",
+      "subject": "English",
+      "level": "Grade 4",
+      "bank": "Grade 4 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which sentence is punctuated correctly?",
+      "a": [
+        "\"Where are you going?\" asked Dad?",
+        "Where are you going? \"asked Dad.\"",
+        "\"Where are you going?\" asked Dad.",
+        "\"Where are you going\"? asked Dad."
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "The question mark stays inside the quotation marks, and the speaker tag follows.",
+      "subject": "English",
+      "level": "Grade 4",
+      "bank": "Grade 4 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "In the sentence 'You must wear a helmet', what does 'must' show?",
+      "a": [
+        "strong necessity",
+        "an offer",
+        "a past action",
+        "a wish"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "Must shows that something is necessary.",
+      "subject": "English",
+      "level": "Grade 4",
+      "bank": "Grade 4 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which word shows possibility rather than certainty?",
+      "a": [
+        "must",
+        "might",
+        "will",
+        "shall"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "Might suggests something is possible but not certain.",
+      "subject": "English",
+      "level": "Grade 4",
+      "bank": "Grade 4 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which word is the best synonym for 'enormous'?",
+      "a": [
+        "huge",
+        "quiet",
+        "narrow",
+        "tiny"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "Huge means very large, just like enormous.",
+      "subject": "English",
+      "level": "Grade 4",
+      "bank": "Grade 4 English",
+      "language": "en-US"
+    }
+  ]
+}

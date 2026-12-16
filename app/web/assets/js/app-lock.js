@@ -1,0 +1,249 @@
+(function () {
+  'use strict';
+  var app = window.SOTVApp;
+  var $ = app.$;
+  var state = app.state;
+  var T = function (k, p) { return window.SOTV_T ? window.SOTV_T(k, p) : k; };
+
+  function lock(reason) {
+    app.nativeCall('stopReading');
+    if (app.isPureStudyMode() && reason !== 'settings' && reason !== 'app_restricted') { app.renderHub(); return; }
+    state.lockReason = reason;
+    app.show('lock'); state.round = null; app.clearRound();
+    if (reason === 'feedback') { app.start(); return; }
+    if (reason === 'rest') {
+      app.icon($('lockIcon'), 'clock'); $('lockTitle').textContent = T('lock.restTitle');
+      $('lockDesc').textContent = T('lock.restDesc', { minutes: Math.ceil((state.learning.restSeconds || 0) / 60) });
+      $('lockNote').textContent = T('lock.restNote'); $('lockActions').innerHTML = ''; app.focusDefault(); return;
+    }
+    if (reason === 'settings') {
+      app.icon($('lockIcon'), 'hourglass');
+      $('lockTitle').textContent = T('lock.settingsTitle');
+      $('lockDesc').textContent = T('lock.settingsDesc');
+      $('lockNote').textContent = '';
+      $('lockActions').innerHTML = '<button class="btn btn-primary focusable" data-action="return-learning">' + T('lock.returnLearning') + '</button>' +
+        (app.canUnlockSettings() ? '<button class="btn btn-ghost focusable" data-action="settings-unlock">' + T('lock.settingsUnlockBtn') + '</button>' : '');
+      appendUnlockButton();
+      app.focusDefault(); return;
+    }
+    if (reason === 'app_restricted') {
+      var appName = state.restrictedApp && state.restrictedApp.name ? state.restrictedApp.name : '';
+      app.icon($('lockIcon'), 'lock');
+      $('lockTitle').textContent = T('lock.appRestrictedTitle');
+      $('lockDesc').textContent = appName ? T('lock.appRestrictedDescNamed', { app: appName }) : T('lock.appRestrictedDesc');
+      $('lockNote').textContent = '';
+      $('lockActions').innerHTML = '<button class="btn btn-primary focusable" data-action="go-home">' + T('lock.goHome') + '</button>';
+      appendUnlockButton();
+      app.focusDefault(); return;
+    }
+    if (reason === 'locked') {
+      var ov = state.learning.override || {};
+      app.icon($('lockIcon'), 'lock');
+      $('lockTitle').textContent = T('lock.pausedTitle');
+      $('lockDesc').textContent = ov.remainingSeconds > 0 ? T('lock.pausedAutoResume', { left: app.left2(ov.remainingSeconds) }) : T('lock.pausedAskParent');
+      $('lockNote').textContent = '';
+      $('lockActions').innerHTML = '';
+      appendUnlockButton();
+      app.focusDefault(); return;
+    }
+    app.icon($('lockIcon'), reason === 'schedule' ? 'clock' : 'hourglass');
+    $('lockTitle').textContent = reason === 'schedule' ? T('lock.scheduleTitle') : reason === 'rounds' ? T('lock.roundsTitle') : reason === 'quota' ? T('lock.quotaTitle') : T('lock.timeupTitle');
+    var when = '';
+    if (state.learning.nextAvailableAt) {
+      // 服务端按家长设置的时区算好文案，设备时区不对时也能和规则对得上
+      when = state.learning.nextAtText || '';
+      if (!when) {
+        // 和服务端同一个口径：今明两天说「今天 / 明天」，再远显示日期（Issue #147）
+        var date = new Date(state.learning.nextAvailableAt);
+        var hm = ('0' + date.getHours()).slice(-2) + ':' + ('0' + date.getMinutes()).slice(-2);
+        var today = new Date(); today.setHours(0, 0, 0, 0);
+        var days = Math.round((new Date(date.getFullYear(), date.getMonth(), date.getDate()) - today) / 86400000);
+        when = days === 0 ? T('lock.todayAt', { hm: hm }) : days === 1 ? T('lock.tomorrowAt', { hm: hm }) : T('lock.dateAt', { month: date.getMonth() + 1, day: date.getDate(), hm: hm });
+      }
+    }
+    $('lockDesc').textContent = when ? T('lock.nextAvailable', { when: when }) : reason === 'timeup' ? T('lock.timeupDesc') : T('common.unavailable');
+    $('lockNote').textContent = state.config.allDay ? '' : (app.scheduleText() ? T('lock.scheduleNote', { schedule: app.scheduleText() }) : '');
+    if (reason === 'timeup' && (state.children || []).length > 1) {
+      // 多个孩子时用「开始学习 · 名字」代替「开始答题」：谁开始就记在谁头上
+      $('lockActions').innerHTML = '';
+      app.appendChildChooser(true);
+      $('lockNote').textContent = T('lock.chooseChildNote');
+    } else {
+      $('lockActions').innerHTML = reason === 'timeup' ? '<button class="btn btn-primary focusable" data-action="start-quiz">' + T('lock.startQuiz') + '</button>' : '';
+    }
+    appendUnlockButton();
+    app.focusDefault();
+  }
+
+  /**
+   * 锁定页的「家长验证解锁」（Issue #201）：家长直接用遥控器输密码临时解锁 30 分钟，
+   * 不必再切到手机面板。只有家长在设置里打开 allowQuizUnlock 才显示，默认关闭。
+   */
+  function appendUnlockButton() {
+    if (!state.config.allowQuizUnlock || !app.canUnlock()) return;
+    var button = document.createElement('button');
+    button.className = 'btn btn-ghost focusable';
+    button.setAttribute('data-action', 'parent-unlock');
+    button.textContent = T('lock.parentUnlockBtn');
+    $('lockActions').appendChild(button);
+  }
+
+  // 管理页二维码有两种用途：默认「家长端 App 下载」（GitHub Release 直链），可切到「网页管理面板」（局域网地址）。
+  // 下载直链由原生 AppLinks.PARENT_APK_URL 提供，与首启欢迎页完全一致，改一处即可。
+  function renderPairQr(mode) {
+    mode = mode || state.pairQrMode || 'apk';
+    state.pairQrMode = mode;
+    var isApk = mode === 'apk';
+    var apkUrl = app.nativeCall('parentApkUrl') || '';
+    var adminUrl = state.pairUrl || state.pairLocalUrl || '';
+    var url = isApk ? apkUrl : adminUrl;
+
+    // tab 高亮
+    var btnApk = $('pairModeApk'), btnAdmin = $('pairModeAdmin');
+    if (btnApk) btnApk.className = 'qr-mode-btn focusable' + (isApk ? ' active' : '');
+    if (btnAdmin) btnAdmin.className = 'qr-mode-btn focusable' + (isApk ? '' : ' active');
+
+    // 步骤文案随模式切换
+    var step2 = $('pairStep2'), step3 = $('pairStep3');
+    if (step2) step2.textContent = T(isApk ? 'pair.step2Apk' : 'pair.step2');
+    if (step3) step3.textContent = T(isApk ? 'pair.step3Apk' : 'pair.step3');
+
+    // 地址链接：APK 模式显示下载直链，网页模式显示局域网管理地址
+    var urlEl = $('pairUrl');
+    if (urlEl) {
+      urlEl.textContent = url;
+      if (urlEl.tagName === 'A') urlEl.setAttribute('href', url || '/admin/');
+    }
+    // 备用地址仅在下载模式显示（Gitee 不可用时可用 GitHub 手动下载）
+    var backupEl = $('pairBackupUrl');
+    if (backupEl) {
+      var backup = isApk ? (app.nativeCall('parentApkUrlBackup') || '') : '';
+      backupEl.textContent = backup ? T('pair.backupUrl', { url: backup }) : '';
+      backupEl.style.display = backup ? '' : 'none';
+    }
+    var caption = $('pairQrCaption');
+    if (caption) caption.textContent = isApk ? (apkUrl ? T('pair.qrApkCaption') : T('pair.noApkUrl')) : (adminUrl ? T('pair.qrAdminCaption') : T('pair.noWifi'));
+
+    var box = $('pairQr');
+    if (!url) {
+      box.textContent = isApk ? T('pair.noApkUrl') : T('pair.noWifi');
+    } else {
+      try { var qr = window.qrcode(0, 'M'); qr.addData(url); qr.make(); box.innerHTML = qr.createImgTag(8, 8); }
+      catch (e) { box.textContent = url; }
+    }
+    // 复制按钮跟随当前模式
+    state.pairCopyTarget = url;
+  }
+
+  function switchPairQr(mode) {
+    renderPairQr(mode);
+    // 切到网页模式时「下载家长端」快捷按钮才需要凸显；两种模式都保留入口，遥控器切换后回到默认焦点
+    app.focusDefault();
+  }
+
+  function pair() {
+    var raw = app.nativeCall('lanInfo'), info;
+    try { info = JSON.parse(raw); } catch (e) {}
+    if (!info) { app.nativeCall('openParent'); return; }
+    app.show('pair');
+    var port = info.port || window.location.port || 8080;
+    var localUrl = 'http://127.0.0.1:' + port + '/admin/';
+    var lanUrl = info.ip ? ('http://' + info.ip + ':' + port + '/admin/') : '';
+    var displayUrl = lanUrl || localUrl;
+    state.pairUrl = displayUrl;
+    state.pairLocalUrl = localUrl;
+    renderPairQr(state.pairQrMode || 'apk');
+    // 电视端不少机型 WebView 较旧（如 Chromium 83），无法正确渲染 React 管理面板；电视上只保留扫码引导
+    var openLocal = $('pairOpenLocal');
+    if (openLocal && app.isTv && app.isTv()) openLocal.style.display = 'none';
+    app.focusDefault();
+    // 页面已渲染：通知原生淡入，避免密码页切过来时露出首帧空白
+    app.nativeCall('pageReady');
+  }
+
+  function openLocalAdmin() {
+    window.location.href = state.pairLocalUrl || '/admin/';
+  }
+
+  function copyPairUrl() {
+    var copyTarget = state.pairCopyTarget || state.pairUrl || state.pairLocalUrl || '';
+    if (!copyTarget) { app.toast(T('pair.noCopyUrl')); return; }
+    var copied = app.nativeCall('copyText', [copyTarget]);
+    if (copied === true) app.toast(T('pair.copiedUrl', { url: copyTarget }));
+    else app.toast(T('pair.copyFailed'));
+  }
+
+  function requestParentUnlock() {
+    if (!app.canUnlock()) { app.toast(T('lock.unlockUnsupported')); return; }
+    state.unlockPending = true;
+    state.unlockPendingAt = Date.now();
+    var pendingAt = state.unlockPendingAt;
+    // 原生页没打开 / 用户一直没提交时不能让标记一直挂着，否则下一次答题输入会被当成密码
+    window.setTimeout(function () {
+      if (state.unlockPendingAt === pendingAt) { state.unlockPending = false; state.unlockPendingAt = 0; }
+    }, 180000);
+    app.nativeCall('askParentPassword');
+  }
+
+  function requestSettingsUnlock() {
+    if (!app.canUnlockSettings()) { app.toast(T('lock.verifyUnsupported')); return; }
+    state.settingsUnlockPending = true;
+    state.settingsUnlockPendingAt = Date.now();
+    var settingsPendingAt = state.settingsUnlockPendingAt;
+    window.setTimeout(function () {
+      if (state.settingsUnlockPendingAt === settingsPendingAt) { state.settingsUnlockPending = false; state.settingsUnlockPendingAt = 0; }
+    }, 180000);
+    app.nativeCall('askSettingsPassword');
+  }
+
+  function handleUnlockInput(result) {
+    if (state.settingsUnlockPending) {
+      state.settingsUnlockPending = false;
+      state.settingsUnlockPendingAt = 0;
+      var sPass = (result && result.text) || '';
+      if (!sPass) { app.toast(T('lock.verifyCanceled')); return true; }
+      var sReply = null;
+      try { sReply = JSON.parse(app.nativeCall('settingsUnlock', [sPass]) || 'null'); } catch (e) {}
+      if (sReply && sReply.ok) {
+        state.settingsGate = false;
+        state.lockReason = '';
+        app.toast(T('lock.settingsGranted'));
+        return true;
+      }
+      app.toast(sReply && sReply.error === 'wrong' ? T('lock.wrongPwd') : T('lock.verifyFailed'));
+      app.focusDefault();
+      return true;
+    }
+    // 家长解锁：回传的是密码，不能写进答题草稿
+    if (state.unlockPending) {
+      state.unlockPending = false;
+      state.unlockPendingAt = 0;
+      var pass = (result && result.text) || '';
+      if (!pass) { app.toast(T('lock.unlockCanceled')); return true; }
+      var reply = null;
+      try { reply = JSON.parse(app.nativeCall('quizUnlock', [pass]) || 'null'); } catch (e) {}
+      if (reply && reply.ok) {
+        if (reply.status) state.learning = reply.status;
+        state.lockReason = '';
+        app.toast(T('lock.unlocked30m'));
+        app.nativeCall('resumePrevious');
+        app.route();
+        return true;
+      }
+      app.toast(reply && reply.error === 'wrong' ? T('lock.wrongPwd') : T('lock.unlockFailed'));
+      app.focusDefault();
+      return true;
+    }
+    return false;
+  }
+
+  app.lock = lock;
+  app.appendUnlockButton = appendUnlockButton;
+  app.pair = pair;
+  app.openLocalAdmin = openLocalAdmin;
+  app.switchPairQr = switchPairQr;
+  app.copyPairUrl = copyPairUrl;
+  app.requestParentUnlock = requestParentUnlock;
+  app.requestSettingsUnlock = requestSettingsUnlock;
+  app.handleUnlockInput = handleUnlockInput;
+})();

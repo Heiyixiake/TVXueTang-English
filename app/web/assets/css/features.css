@@ -1,0 +1,565 @@
+.question-media { display: -webkit-flex; display: flex; -webkit-flex-wrap: wrap; flex-wrap: wrap; -webkit-align-items: center; align-items: center; margin: 0 -16px 2px 0; }
+.question-media > * { margin: 0 16px 16px 0; }
+.question-media:empty { display: none; }
+.question-media-image { display: block; max-width: 100%; max-height: 28vh; object-fit: contain; border-radius: 12px; background: rgba(255,255,255,.04); }
+.question-media-image.is-multi { max-width: calc(50% - 16px); max-height: 24vh; }
+.question-media audio { max-width: 100%; }
+.question-body, .fb-tip { white-space: pre-wrap; }
+.question { white-space: normal; }
+.sotv-mark { background: rgba(255,176,32,.25); color: #FFD166; padding: 0 .22em; border-radius: .25em; }
+html:not(.tv-device) .sotv-mark, html.tv-device[data-mode="light"] .sotv-mark { background: rgba(245,158,11,.22); color: #92400E; }
+html:not(.tv-device)[data-mode="dark"] .sotv-mark { background: rgba(255,176,32,.25); color: #FFD166; }
+.sotv-code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .88em; background: rgba(255,255,255,.08); padding: .08em .35em; border-radius: .28em; }
+html:not(.tv-device) .sotv-code, html.tv-device[data-mode="light"] .sotv-code { background: rgba(0,0,0,.06); }
+html:not(.tv-device)[data-mode="dark"] .sotv-code { background: rgba(255,255,255,.08); }
+.sotv-li { display: inline-block; padding-left: .2em; }
+html.tv-device #stage { overflow-y: auto; max-height: calc(100vh - 10rem); }
+.btn:disabled { opacity: .65; cursor: default; }
+html:not(.tv-device) .question { font-size: calc(28px * var(--learn-scale, 1)); }
+html:not(.tv-device) .question.long { font-size: calc(23px * var(--learn-scale, 1)); }
+html:not(.tv-device) .question.longer { font-size: calc(19px * var(--learn-scale, 1)); }
+html:not(.tv-device) .opt-text, html:not(.tv-device) .written-answer { font-size: calc(18px * var(--learn-scale, 1)); }
+html:not(.tv-device) .fb-answer, html:not(.tv-device) .fb-tip { font-size: calc(16px * var(--learn-scale, 1)); }
+@media (min-width: 900px) {
+  html:not(.tv-device) .question { font-size: calc(40px * var(--learn-scale, 1)); }
+  html:not(.tv-device) .question.long { font-size: calc(32px * var(--learn-scale, 1)); }
+  html:not(.tv-device) .question.longer { font-size: calc(26px * var(--learn-scale, 1)); }
+  html:not(.tv-device) .opt-text { font-size: calc(24px * var(--learn-scale, 1)); }
+}
+.opt-body { display: -webkit-flex; display: flex; -webkit-flex-direction: column; flex-direction: column; min-width: 0; -webkit-flex: 1; flex: 1; }
+.opt-body > * + * { margin-top: 8px; }
+.opt-image { display: block; max-width: 100%; max-height: 14vh; object-fit: contain; border-radius: 10px; background: rgba(255,255,255,.04); }
+
+/* =====================================================================
+ * 自主学习中心 (#screen-hub) — 兼容 Android 5+ WebView (margin 间距回退)
+ * ===================================================================== */
+.hub-wrap {
+  width: 100%; max-width: 144rem; margin: 0 auto;
+  display: -webkit-flex; display: flex;
+  -webkit-flex-direction: column; flex-direction: column;
+  -webkit-justify-content: center; justify-content: center;
+}
+/* 电视上学习中心适配 128rem × 72rem 逻辑画布（#229）：收紧外边距与卡片字号，避免 1080p / 320dpi 下底部卡片截断或标题单字折行；超出仍由 #stage 滚动。 */
+html.tv-device body.on-hub #stage { padding: .6rem 8rem 2.4rem; }
+html.tv-device #screen-hub { height: auto; min-height: 100%; }
+html.tv-device .hub-wrap {
+  max-width: 112rem;
+  height: auto; min-height: 100%;
+  -webkit-justify-content: flex-start; justify-content: flex-start;
+  padding: .4rem 0 1.2rem;
+}
+html.tv-device .hub-top,
+html.tv-device .hub-heading,
+html.tv-device .hub-grid,
+html.tv-device .hub-foot {
+  -webkit-flex-shrink: 0; flex-shrink: 0;
+}
+html.tv-device .hub-top { margin-bottom: 1.4rem; }
+html.tv-device .hub-stat { margin: 0 1.2rem .6rem 0; padding: .65rem 1.5rem; font-size: 1.7rem; }
+html.tv-device .hub-heading { margin-bottom: 1.8rem; }
+html.tv-device .hub-title { margin: 0 0 .5rem; font-size: 3.8rem; }
+html.tv-device .hub-subtitle { font-size: 1.85rem; }
+html.tv-device .hub-grid { margin: 0 -2% .4rem 0; }
+html.tv-device .hub-card { padding: 2rem 2.4rem; margin: 0 2% 1.6rem 0; border-radius: 1.8rem; }
+html.tv-device .hub-card-head { margin-bottom: 1.1rem; }
+html.tv-device .hub-card-icon { width: 3rem; height: 3rem; }
+html.tv-device .hub-card-icon svg { width: 2.6rem; height: 2.6rem; }
+html.tv-device .hub-card-badge { padding: .42rem 1.2rem; font-size: 1.55rem; }
+html.tv-device .hub-card-title { font-size: 2.45rem; line-height: 1.25; }
+html.tv-device .hub-wrap.compact .hub-top { margin-bottom: 1rem; }
+html.tv-device .hub-wrap.compact .hub-heading { margin-bottom: 1.2rem; }
+html.tv-device .hub-wrap.compact .hub-title { font-size: 3.2rem; }
+html.tv-device .hub-wrap.compact .hub-card { padding: 1.5rem 2rem; margin: 0 2% 1.2rem 0; }
+html.tv-device .hub-wrap.compact .hub-card-head { margin-bottom: .8rem; }
+html.tv-device .hub-wrap.compact .hub-card-title { font-size: 2.1rem; }
+html.tv-device .hub-wrap.compact-2 .hub-top { margin-bottom: .7rem; }
+html.tv-device .hub-wrap.compact-2 .hub-stat { padding: .45rem 1.2rem; font-size: 1.45rem; }
+html.tv-device .hub-wrap.compact-2 .hub-heading { margin-bottom: .9rem; }
+html.tv-device .hub-wrap.compact-2 .hub-title { font-size: 2.6rem; }
+html.tv-device .hub-wrap.compact-2 .hub-card { padding: 1.2rem 1.6rem; margin: 0 2% 1rem 0; border-radius: 1.4rem; }
+html.tv-device .hub-wrap.compact-2 .hub-card-head { margin-bottom: .6rem; }
+html.tv-device .hub-wrap.compact-2 .hub-card-icon { width: 2.4rem; height: 2.4rem; }
+html.tv-device .hub-wrap.compact-2 .hub-card-icon svg { width: 2.1rem; height: 2.1rem; }
+html.tv-device .hub-wrap.compact-2 .hub-card-badge { padding: .32rem 1rem; font-size: 1.35rem; }
+html.tv-device .hub-wrap.compact-2 .hub-card-title { font-size: 1.85rem; }
+html.tv-device .hub-foot {
+  position: static;
+  margin-top: .8rem;
+  -webkit-justify-content: flex-end; justify-content: flex-end;
+}
+.hub-top {
+  display: -webkit-flex; display: flex;
+  -webkit-flex-wrap: wrap; flex-wrap: wrap;
+  -webkit-align-items: center; align-items: center;
+  -webkit-justify-content: space-between; justify-content: space-between;
+  margin-bottom: 2.4rem;
+}
+.hub-stats {
+  display: -webkit-flex; display: flex;
+  -webkit-flex-wrap: wrap; flex-wrap: wrap;
+  -webkit-align-items: center; align-items: center;
+}
+.hub-stat {
+  display: inline-block;
+  margin: 0 1.4rem 1rem 0;
+  padding: .9rem 1.8rem;
+  border-radius: 999px;
+  font-size: 1.9rem; font-weight: 600;
+  background: rgba(255,255,255,.08);
+  color: #E8E8E8;
+}
+.hub-stat-streak { background: rgba(255,152,0,.18); color: #FFB74D; }
+.hub-children {
+  display: -webkit-flex; display: flex;
+  -webkit-flex-wrap: wrap; flex-wrap: wrap;
+  -webkit-align-items: center; align-items: center;
+}
+.hub-child-btn {
+  margin: 0 1rem 1rem 0;
+  padding: .8rem 1.8rem !important;
+  font-size: 1.8rem !important;
+  border-radius: 999px !important;
+}
+.hub-heading { margin-bottom: 3rem; }
+.hub-title { margin: 0 0 .8rem; font-size: 4.6rem; font-weight: 800; color: #F2F2F4; letter-spacing: -.01em; }
+.hub-subtitle { margin: 0; font-size: 2.1rem; color: #9A9AA2; }
+.hub-grid {
+  display: -webkit-flex; display: flex;
+  -webkit-flex-wrap: wrap; flex-wrap: wrap;
+  margin: 0 -2% 1rem 0;
+}
+.hub-card {
+  width: 48%; margin: 0 2% 2.2rem 0;
+  padding: 2.6rem 3rem;
+  border-radius: 2.2rem;
+  border: 0;
+  background: #222222;
+  color: #E8E8E8;
+  font-family: inherit;
+  text-align: left;
+  cursor: default;
+  outline: none;
+  display: -webkit-flex; display: flex;
+  -webkit-flex-direction: column; flex-direction: column;
+  -webkit-transition: -webkit-transform .18s ease, box-shadow .18s ease, background .18s ease;
+  transition: transform .18s ease, box-shadow .18s ease, background .18s ease;
+}
+.hub-card.focused {
+  background: #2A2A2A;
+  -webkit-transform: scale(1.03); transform: scale(1.03);
+  -webkit-box-shadow: inset 0 0 0 .24rem rgba(229,229,229,.78), 0 1.8rem 4rem rgba(0,0,0,.45);
+  box-shadow: inset 0 0 0 .24rem rgba(229,229,229,.78), 0 1.8rem 4rem rgba(0,0,0,.45);
+}
+.hub-card-head {
+  display: -webkit-flex; display: flex;
+  -webkit-align-items: center; align-items: center;
+  -webkit-justify-content: space-between; justify-content: space-between;
+  margin-bottom: 1.4rem;
+}
+.hub-card-icon {
+  display: -webkit-inline-flex; display: inline-flex;
+  -webkit-align-items: center; align-items: center;
+  -webkit-justify-content: center; justify-content: center;
+  width: 3.4rem; height: 3.4rem;
+  color: #D4D4D8;
+}
+.hub-card-icon svg { width: 3rem; height: 3rem; display: block; }
+html.tv-device[data-mode="light"] .hub-card-icon { color: #3F3F46; }
+html:not(.tv-device) .hub-card-icon { width: 24px; height: 24px; color: var(--m-text-2); }
+html:not(.tv-device) .hub-card-icon svg { width: 22px; height: 22px; }
+.hub-card-badge {
+  padding: .5rem 1.4rem;
+  border-radius: 999px;
+  font-size: 1.7rem; font-weight: 700;
+  background: rgba(255,255,255,.1);
+  color: #D4D4D8;
+}
+.hub-badge-warn { background: rgba(244,63,94,.2); color: #FDA4AF; }
+.hub-badge-ok { background: rgba(52,211,153,.2); color: #6EE7B7; }
+.hub-card-title { font-size: 3rem; font-weight: 700; margin-bottom: 0; color: inherit; }
+.hub-card-desc { font-size: 1.9rem; line-height: 1.45; color: #A3A3A3; }
+.hub-foot {
+  display: -webkit-flex; display: flex;
+  -webkit-flex-wrap: wrap; flex-wrap: wrap;
+  -webkit-align-items: center; align-items: center;
+  -webkit-justify-content: space-between; justify-content: space-between;
+  margin-top: .8rem;
+}
+.hub-actions { display: -webkit-flex; display: flex; -webkit-flex-wrap: wrap; flex-wrap: wrap; }
+.hub-note { margin: .6rem 0 0; font-size: 1.8rem; color: #8E8E96; }
+
+/* 电视浅色模式下的学习中心 */
+html.tv-device[data-mode="light"] .hub-title { color: #1E1E1E; }
+html.tv-device[data-mode="light"] .hub-subtitle, html.tv-device[data-mode="light"] .hub-card-desc, html.tv-device[data-mode="light"] .hub-note { color: #666666; }
+html.tv-device[data-mode="light"] .hub-stat { background: rgba(0,0,0,.06); color: #1E1E1E; }
+html.tv-device[data-mode="light"] .hub-stat-streak { background: rgba(245,158,11,.15); color: #B45309; }
+html.tv-device[data-mode="light"] .hub-card { background: #FFFFFF; color: #1E1E1E; -webkit-box-shadow: 0 .6rem 2rem rgba(0,0,0,.06); box-shadow: 0 .6rem 2rem rgba(0,0,0,.06); }
+html.tv-device[data-mode="light"] .hub-card.focused { -webkit-box-shadow: inset 0 0 0 .24rem rgba(30,30,30,.55), 0 1.4rem 3.4rem rgba(0,0,0,.1); box-shadow: inset 0 0 0 .24rem rgba(30,30,30,.55), 0 1.4rem 3.4rem rgba(0,0,0,.1); }
+html.tv-device[data-mode="light"] .hub-card-badge { background: #F0F0F0; color: #444444; }
+html.tv-device[data-mode="light"] .hub-badge-warn { background: #FFE4E6; color: #BE123C; }
+html.tv-device[data-mode="light"] .hub-badge-ok { background: #D1FAE5; color: #047857; }
+
+/* 手机 / 平板下的学习中心 */
+html:not(.tv-device) .hub-wrap { max-width: 100%; padding: 8px 0 32px; }
+html:not(.tv-device) .hub-top { margin-bottom: 16px; }
+html:not(.tv-device) .hub-stat { font-size: 13px; padding: 6px 12px; margin: 0 8px 8px 0; background: var(--m-surface); color: var(--m-text); border: 1px solid var(--m-line); }
+html:not(.tv-device) .hub-stat-streak { background: rgba(245,158,11,.14); color: #B45309; border-color: rgba(245,158,11,.25); }
+html:not(.tv-device)[data-mode="dark"] .hub-stat-streak { color: #FBBF24; }
+html:not(.tv-device) .hub-child-btn { font-size: 13px !important; padding: 6px 14px !important; min-height: 34px !important; margin: 0 8px 8px 0; }
+html:not(.tv-device) .hub-heading { margin-bottom: 20px; }
+html:not(.tv-device) .hub-title { font-size: 26px; color: var(--m-text); margin-bottom: 6px; }
+html:not(.tv-device) .hub-subtitle { font-size: 14px; color: var(--m-text-2); }
+html:not(.tv-device) .hub-grid { margin: 0 -8px 12px 0; }
+html:not(.tv-device) .hub-card {
+  width: calc(50% - 12px); margin: 0 12px 12px 0;
+  padding: 18px 20px; border-radius: 18px;
+  background: var(--m-surface); color: var(--m-text);
+  border: 1px solid var(--m-line);
+  box-shadow: none;
+}
+html:not(.tv-device) .hub-card:active, html:not(.tv-device) .hub-card.focused {
+  transform: none; background: var(--m-surface);
+  box-shadow: inset 0 0 0 2px var(--m-ring);
+}
+html:not(.tv-device) .hub-card-head { margin-bottom: 10px; }
+html:not(.tv-device) .hub-card-emoji { font-size: 26px; }
+html:not(.tv-device) .hub-card-badge { font-size: 12px; padding: 3px 10px; background: var(--m-surface-2); color: var(--m-text-2); }
+html:not(.tv-device) .hub-badge-warn { background: rgba(244,63,94,.14); color: #E11D48; }
+html:not(.tv-device)[data-mode="dark"] .hub-badge-warn { color: #FB7185; }
+html:not(.tv-device) .hub-badge-ok { background: rgba(16,185,129,.14); color: #059669; }
+html:not(.tv-device)[data-mode="dark"] .hub-badge-ok { color: #34D399; }
+html:not(.tv-device) .hub-card-title { font-size: 18px; margin-bottom: 0; }
+html:not(.tv-device) .hub-card-desc { font-size: 13px; color: var(--m-text-2); }
+html:not(.tv-device) .hub-note { font-size: 13px; color: var(--m-text-2); }
+@media (max-width: 640px) {
+  html:not(.tv-device) .hub-grid { margin-right: 0; }
+  html:not(.tv-device) .hub-card { width: 100%; margin: 0 0 12px 0; }
+}
+
+/* =====================================================================
+ * 闪卡背诵 & 先背再测卡片视图 (#qOptions.study-card-area)
+ * ===================================================================== */
+#qOptions.study-card-area { display: block; width: 100%; }
+.study-choices-preview {
+  display: -webkit-flex; display: flex;
+  -webkit-flex-wrap: wrap; flex-wrap: wrap;
+  margin: 0 -1.6rem 1rem 0;
+}
+.study-choice-item {
+  width: calc(50% - 1.6rem);
+  margin: 0 1.6rem 1rem 0;
+  padding: 1.05rem 1.8rem;
+  border-radius: 1.4rem;
+  background: rgba(255,255,255,.05);
+  color: #CFCFCF;
+  font-size: 2.15rem;
+  display: -webkit-flex; display: flex;
+  -webkit-align-items: center; align-items: center;
+}
+.study-choice-letter { font-weight: 700; margin-right: 1.2rem; opacity: .75; }
+.study-card-back {
+  width: 100%;
+  padding: 1.8rem 2.6rem;
+  margin-bottom: 1.6rem;
+  border-radius: 2rem;
+  background: #1E2A23;
+  border: 2px solid rgba(93,176,122,.45);
+}
+.study-back-label { font-size: 1.7rem; font-weight: 700; color: #7BC294; margin-bottom: .45rem; }
+.study-back-answer { font-size: 2.8rem; font-weight: 700; color: #F2F2F4; white-space: pre-wrap; line-height: 1.35; }
+.study-back-tip { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid rgba(255,255,255,.1); font-size: 2.05rem; line-height: 1.48; color: #D4D4D8; white-space: pre-wrap; }
+.study-reveal-row, .memorize-nav-row {
+  display: -webkit-flex; display: flex;
+  -webkit-flex-wrap: wrap; flex-wrap: wrap;
+  -webkit-align-items: center; align-items: center;
+}
+.study-reveal-row > *, .memorize-nav-row > * { margin: 0 1.6rem 1.2rem 0; }
+.anki-rate-grid {
+  display: -webkit-flex; display: flex;
+  -webkit-flex-wrap: wrap; flex-wrap: wrap;
+  margin: 0 -1.4rem 0 0;
+}
+.anki-rate-btn {
+  -webkit-flex: 1 1 20%; flex: 1 1 20%;
+  min-width: 16rem;
+  margin: 0 1.4rem 1.2rem 0 !important;
+  padding: 1.25rem 1.6rem !important;
+  -webkit-flex-direction: column; flex-direction: column;
+}
+.anki-rate-btn .rate-title { display: block; font-size: 2.15rem; font-weight: 700; }
+.anki-rate-btn .rate-sub { display: block; margin-top: .25rem; font-size: 1.55rem; opacity: .78; font-weight: 500; }
+.anki-rate-btn.rate-again { border-bottom: .35rem solid #E07870; }
+.anki-rate-btn.rate-hard { border-bottom: .35rem solid #EAB308; }
+.anki-rate-btn.rate-good { border-bottom: .35rem solid #5DB07A; }
+.anki-rate-btn.rate-easy { border-bottom: .35rem solid #38BDF8; }
+
+html.tv-device[data-mode="light"] .study-choice-item { background: rgba(0,0,0,.04); color: #333333; }
+html.tv-device[data-mode="light"] .study-card-back { background: #F3F9F4; border-color: rgba(59,154,90,.4); }
+html.tv-device[data-mode="light"] .study-back-label { color: #2F8A4E; }
+html.tv-device[data-mode="light"] .study-back-answer { color: #1E1E1E; }
+html.tv-device[data-mode="light"] .study-back-tip { border-top-color: rgba(0,0,0,.08); color: #444444; }
+
+html:not(.tv-device) .study-choices-preview { margin: 0 -10px 14px 0; }
+html:not(.tv-device) .study-choice-item {
+  width: calc(50% - 10px); margin: 0 10px 10px 0;
+  padding: 12px 14px; border-radius: 12px;
+  font-size: 15px; background: var(--m-surface); color: var(--m-text); border: 1px solid var(--m-line);
+}
+html:not(.tv-device) .study-card-back {
+  padding: 18px 20px; margin-bottom: 18px; border-radius: 16px;
+  background: var(--m-ok-bg); border: 1px solid var(--m-ok);
+}
+html:not(.tv-device) .study-back-label { font-size: 12px; color: var(--m-ok-strong); margin-bottom: 4px; }
+html:not(.tv-device) .study-back-answer { font-size: 19px; color: var(--m-text); }
+html:not(.tv-device) .study-back-tip { margin-top: 10px; padding-top: 10px; border-top-color: var(--m-line); font-size: 15px; color: var(--m-text-2); }
+html:not(.tv-device) .study-reveal-row > *, html:not(.tv-device) .memorize-nav-row > * { margin: 0 10px 10px 0; }
+html:not(.tv-device) .anki-rate-grid { margin: 0 -8px 0 0; }
+html:not(.tv-device) .anki-rate-btn {
+  min-width: calc(25% - 8px);
+  margin: 0 8px 8px 0 !important;
+  padding: 10px 8px !important;
+  min-height: 58px !important;
+}
+html:not(.tv-device) .anki-rate-btn .rate-title { font-size: 15px; }
+html:not(.tv-device) .anki-rate-btn .rate-sub { font-size: 12px; margin-top: 2px; }
+@media (max-width: 600px) {
+  html:not(.tv-device) .study-choice-item { width: 100%; margin: 0 0 8px 0; }
+  html:not(.tv-device) .anki-rate-btn { min-width: calc(50% - 8px); }
+}
+
+/* =====================================================================
+ * 多孩子切换密码弹窗 (#pinModal) — 电视遥控器 + 触屏双友好
+ * ===================================================================== */
+.pin-modal {
+  display: none;
+  position: fixed;
+  top: 0; right: 0; bottom: 0; left: 0;
+  z-index: 90;
+  background: rgba(0, 0, 0, .72);
+  -webkit-align-items: center; align-items: center;
+  -webkit-justify-content: center; justify-content: center;
+  padding: 2rem;
+}
+.pin-modal.show {
+  display: -webkit-flex;
+  display: flex;
+}
+.pin-dialog {
+  width: 100%;
+  max-width: 48rem;
+  padding: 3rem 3.2rem;
+  border-radius: 2.2rem;
+  background: #1F1F22;
+  border: 1px solid rgba(255, 255, 255, .12);
+  color: #F2F2F4;
+  -webkit-box-shadow: 0 2rem 5rem rgba(0, 0, 0, .55);
+  box-shadow: 0 2rem 5rem rgba(0, 0, 0, .55);
+}
+.pin-title { margin: 0 0 .6rem; font-size: 3rem; font-weight: 700; text-align: center; }
+.pin-sub { margin: 0 0 1.8rem; font-size: 1.8rem; color: #A1A1AA; text-align: center; }
+.pin-input {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 1.2rem 1.6rem;
+  border-radius: 1.2rem;
+  border: 2px solid rgba(255, 255, 255, .18);
+  background: rgba(255, 255, 255, .06);
+  color: #F2F2F4;
+  font-size: 2.8rem;
+  letter-spacing: .35em;
+  text-align: center;
+  outline: none;
+}
+.pin-input:focus { border-color: rgba(229, 229, 229, .78); }
+.pin-error {
+  min-height: 2.4rem;
+  margin: .8rem 0 1.2rem;
+  font-size: 1.8rem;
+  color: #FB7185;
+  text-align: center;
+}
+.pin-pad {
+  display: -webkit-flex; display: flex;
+  -webkit-flex-wrap: wrap; flex-wrap: wrap;
+  margin: 0 -1.2rem .8rem 0;
+}
+.pin-key {
+  width: calc(33.333% - 1.2rem);
+  margin: 0 1.2rem 1.2rem 0 !important;
+  padding: 1.3rem .8rem !important;
+  font-size: 2.4rem !important;
+  font-weight: 700;
+  text-align: center;
+  -webkit-justify-content: center; justify-content: center;
+}
+.pin-key-fn { font-size: 1.9rem !important; font-weight: 600; }
+.pin-actions {
+  display: -webkit-flex; display: flex;
+  -webkit-justify-content: space-between; justify-content: space-between;
+  margin-top: .6rem;
+}
+.pin-actions > * { -webkit-flex: 1; flex: 1; margin: 0 .6rem; }
+.pin-actions > *:first-child { margin-left: 0; }
+.pin-actions > *:last-child { margin-right: 0; }
+
+html.tv-device[data-mode="light"] .pin-dialog {
+  background: #FFFFFF;
+  color: #1E1E1E;
+  border-color: rgba(0, 0, 0, .1);
+}
+html.tv-device[data-mode="light"] .pin-sub { color: #666666; }
+html.tv-device[data-mode="light"] .pin-input {
+  background: #F4F4F5;
+  color: #1E1E1E;
+  border-color: rgba(0, 0, 0, .16);
+}
+html.tv-device[data-mode="light"] .pin-error { color: #BE123C; }
+
+html:not(.tv-device) .pin-modal { padding: 16px; }
+html:not(.tv-device) .pin-dialog {
+  max-width: 360px;
+  padding: 22px 20px;
+  border-radius: 20px;
+  background: var(--m-surface);
+  color: var(--m-text);
+  border: 1px solid var(--m-line);
+}
+html:not(.tv-device) .pin-title { font-size: 20px; margin-bottom: 4px; }
+html:not(.tv-device) .pin-sub { font-size: 13px; color: var(--m-text-2); margin-bottom: 14px; }
+html:not(.tv-device) .pin-input {
+  padding: 10px 12px;
+  border-radius: 12px;
+  font-size: 20px;
+  background: var(--m-surface-2);
+  color: var(--m-text);
+  border: 1px solid var(--m-line);
+}
+html:not(.tv-device) .pin-error { min-height: 20px; margin: 6px 0 10px; font-size: 13px; color: #E11D48; }
+html:not(.tv-device)[data-mode="dark"] .pin-error { color: #FB7185; }
+html:not(.tv-device) .pin-pad { margin: 0 -8px 6px 0; }
+html:not(.tv-device) .pin-key {
+  width: calc(33.333% - 8px);
+  margin: 0 8px 8px 0 !important;
+  padding: 10px 6px !important;
+  min-height: 46px !important;
+  font-size: 18px !important;
+}
+html:not(.tv-device) .pin-key-fn { font-size: 14px !important; }
+html:not(.tv-device) .pin-actions > * { margin: 0 5px; }
+html:not(.tv-device) .pin-actions > *:first-child { margin-left: 0; }
+html:not(.tv-device) .pin-actions > *:last-child { margin-right: 0; }
+
+/* QA 增强：孩子切换胶囊触控高度 >= 44px，电视/键盘焦点框用 box-shadow 贴合圆角（老 WebView 的 outline 为直角，#229） */
+.hub-child { min-height: 44px; padding-top: 8px; padding-bottom: 8px; }
+.hub-child.focused,
+.hub-card.focused,
+.pin-key.focused {
+  outline: none;
+  -webkit-box-shadow: inset 0 0 0 3px #FFB020, 0 0 0 4px rgba(255, 176, 32, .32);
+  box-shadow: inset 0 0 0 3px #FFB020, 0 0 0 4px rgba(255, 176, 32, .32);
+}
+
+.top-nav-btn {
+  margin: 0 1.4rem 0 0 !important;
+  padding: .7rem 1.6rem !important;
+  font-size: 1.8rem !important;
+  border-radius: 999px !important;
+  line-height: 1.2 !important;
+}
+html:not(.tv-device) .top-nav-btn {
+  margin: 0 8px 0 0 !important;
+  padding: 6px 14px !important;
+  min-height: 32px !important;
+  font-size: 13px !important;
+  border-radius: 999px !important;
+}
+
+/* 手机 / 平板一屏完整显示：收紧垂直间距，使题干、输入框/手写区、提交按钮与底部操作在单屏内完整可见 */
+html:not(.tv-device) .topbar { padding: 12px 24px 6px; min-height: 52px; }
+html:not(.tv-device) #stage { padding: 4px 24px 24px; min-height: 0; }
+html:not(.tv-device) .quiz-wrap { padding-top: 4px; }
+html:not(.tv-device) .quiz-head { margin-bottom: 12px; }
+html:not(.tv-device) .question { margin-bottom: 18px; line-height: 1.4; }
+html:not(.tv-device) .written-answer {
+  height: 30vh;
+  min-height: 120px;
+  max-height: 240px;
+  padding: 14px 16px;
+  resize: none;
+}
+html:not(.tv-device) .inline-handwrite { margin-top: 0; }
+html:not(.tv-device) .inline-hw-canvas {
+  height: 34vh;
+  min-height: 160px;
+  max-height: 280px;
+}
+html:not(.tv-device) .drawing-preview { max-height: 110px; margin-top: 10px; }
+html:not(.tv-device) .answer-actions { margin-top: 12px; }
+html:not(.tv-device) .answer-actions .btn { min-height: 46px; padding: 10px 20px; margin-bottom: 0; }
+html:not(.tv-device) .quiz-foot { margin-top: 14px; }
+@media (min-width: 900px) {
+  html:not(.tv-device) .topbar { padding: 16px 36px 8px; }
+  html:not(.tv-device) #stage { padding: 6px 36px 24px; }
+  html:not(.tv-device) .quiz-head { margin-bottom: 14px; }
+  html:not(.tv-device) .question { font-size: calc(30px * var(--learn-scale, 1)); margin-bottom: 20px; }
+  html:not(.tv-device) .question.long { font-size: calc(24px * var(--learn-scale, 1)); }
+  html:not(.tv-device) .question.longer { font-size: calc(20px * var(--learn-scale, 1)); }
+  html:not(.tv-device) .btn { min-height: 48px; padding: 0 24px; font-size: 16px; }
+}
+
+/* =====================================================================
+ * 首启欢迎页 (#screen-welcome) — 仅首次启动展示：左文案+操作，右家长端二维码
+ * ===================================================================== */
+body.on-welcome .topbar, body.on-welcome .update-tip { display: none !important; }
+body.on-welcome #stage { height: 100vh; padding: 4rem 7rem; }
+body.on-welcome #stage > .screen.active { width: 100%; -webkit-align-items: center; align-items: center; -webkit-justify-content: center; justify-content: center; }
+.welcome-wrap { width: 100%; max-width: 150rem; margin: 0 auto; display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; -webkit-justify-content: space-between; justify-content: space-between; }
+.welcome-copy { -webkit-flex: 1; flex: 1; min-width: 0; padding-right: 6rem; }
+.welcome-eyebrow { margin: 0 0 1.4rem; font-size: 2rem; font-weight: 600; letter-spacing: .04em; color: #A3A3A3; }
+.welcome-title { margin: 0 0 2rem; font-size: 5.4rem; font-weight: 700; line-height: 1.2; color: #E8E8E8; }
+.welcome-sub { margin: 0 0 3.4rem; max-width: 72rem; font-size: 2.2rem; line-height: 1.55; color: #B5B5B5; }
+.welcome-actions { display: -webkit-flex; display: flex; -webkit-flex-direction: column; flex-direction: column; -webkit-align-items: flex-start; align-items: flex-start; }
+.welcome-actions .btn { margin: 0 0 1.5rem 0; min-width: 46rem; text-align: left; }
+.welcome-note { margin: 1.6rem 0 0; max-width: 70rem; font-size: 1.6rem; line-height: 1.55; color: #7A7A7A; }
+.welcome-qr-card { -webkit-flex-shrink: 0; flex-shrink: 0; width: 38rem; padding: 2.4rem; border-radius: 3rem; background: #FFFFFF; color: #1E1E1E; text-align: center; -webkit-box-shadow: 0 3rem 8rem rgba(0,0,0,.5); box-shadow: 0 3rem 8rem rgba(0,0,0,.5); }
+.welcome-qr { display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; -webkit-justify-content: center; justify-content: center; width: 28rem; height: 28rem; margin: 0 auto 1.4rem; color: #555555; font-size: 1.6rem; line-height: 1.4; word-break: break-all; }
+.welcome-qr img, .welcome-qr canvas { display: block; width: 28rem; height: 28rem; }
+.welcome-qr-title { margin: 0 0 1.6rem; font-size: 2.4rem; font-weight: 700; color: #1E1E1E; }
+.welcome-steps { margin: 0; padding: 0; list-style: none; text-align: left; }
+.welcome-steps li { position: relative; min-height: 3.2rem; margin-bottom: 1.2rem; padding-left: 4.6rem; font-size: 1.75rem; line-height: 1.45; color: #4A4A4A; }
+.welcome-steps li b { position: absolute; left: 0; top: 0; width: 3.2rem; height: 3.2rem; line-height: 3.2rem; border-radius: 50%; text-align: center; font-size: 1.6rem; font-weight: 700; background: #EFEFEF; color: #333333; }
+.welcome-qr-url { margin: 1.4rem 0 0; font-size: 1.2rem; line-height: 1.4; color: #8A8A8A; word-break: break-all; }
+.welcome-qr-url:empty { display: none; }
+.welcome-qr-backup { margin: .6rem 0 0; font-size: 1.05rem; line-height: 1.4; color: #A5A5A5; word-break: break-all; }
+.welcome-qr-backup:empty { display: none; }
+html.tv-device[data-mode="light"] .welcome-title { color: #1E1E1E; }
+html.tv-device[data-mode="light"] .welcome-sub { color: #4A4A4A; }
+html.tv-device[data-mode="light"] .welcome-eyebrow, html.tv-device[data-mode="light"] .welcome-note { color: #7A7A7A; }
+html.tv-device[data-mode="light"] .welcome-qr-card { -webkit-box-shadow: 0 2rem 6rem rgba(0,0,0,.12); box-shadow: 0 2rem 6rem rgba(0,0,0,.12); }
+@media (max-width: 900px), (orientation: portrait) {
+  html.tv-device body.on-welcome #stage { padding: 3rem 4rem; }
+  html.tv-device .welcome-wrap { -webkit-flex-direction: column; flex-direction: column; -webkit-align-items: stretch; align-items: stretch; }
+  html.tv-device .welcome-copy { -webkit-flex: none; flex: none; padding-right: 0; }
+  html.tv-device .welcome-title { font-size: 4.4rem; }
+  html.tv-device .welcome-sub { margin-bottom: 2.4rem; font-size: 2rem; }
+  html.tv-device .welcome-qr-card { width: 32rem; margin: 3rem auto 0; }
+  html.tv-device .welcome-qr, html.tv-device .welcome-qr img, html.tv-device .welcome-qr canvas { width: 24rem; height: 24rem; }
+}
+html:not(.tv-device) body.on-welcome { overflow-y: auto; }
+html:not(.tv-device) body.on-welcome #stage { height: auto; min-height: 100vh; padding: 24px 20px 36px; max-width: 560px; }
+html:not(.tv-device) .welcome-wrap { display: -webkit-flex; display: flex; -webkit-flex-direction: column; flex-direction: column; -webkit-align-items: stretch; align-items: stretch; }
+html:not(.tv-device) .welcome-copy { padding-right: 0; }
+html:not(.tv-device) .welcome-eyebrow { font-size: 13px; color: var(--m-text-2); margin-bottom: 8px; }
+html:not(.tv-device) .welcome-title { font-size: 26px; color: var(--m-text); margin-bottom: 12px; }
+html:not(.tv-device) .welcome-sub { font-size: 15px; line-height: 1.6; color: var(--m-text-2); margin-bottom: 20px; }
+html:not(.tv-device) .welcome-actions { -webkit-align-items: stretch; align-items: stretch; }
+html:not(.tv-device) .welcome-actions .btn { min-width: 0; width: 100%; margin: 0 0 10px 0; text-align: center; }
+html:not(.tv-device) .welcome-note { font-size: 13px; color: var(--m-text-2); margin-top: 8px; }
+html:not(.tv-device) .welcome-qr-card { width: 100%; max-width: 340px; margin: 22px auto 0; padding: 18px; border-radius: 18px; background: var(--m-surface); color: var(--m-text); border: 1px solid var(--m-line); box-shadow: none; }
+html:not(.tv-device) .welcome-qr { width: 200px; height: 200px; margin-bottom: 12px; color: var(--m-text-2); font-size: 12px; }
+html:not(.tv-device) .welcome-qr img, html:not(.tv-device) .welcome-qr canvas { width: 200px; height: 200px; }
+html:not(.tv-device) .welcome-qr-title { font-size: 17px; color: var(--m-text); margin-bottom: 12px; }
+html:not(.tv-device) .welcome-steps li { font-size: 14px; padding-left: 34px; min-height: 24px; margin-bottom: 10px; color: var(--m-text); }
+html:not(.tv-device) .welcome-steps li b { width: 24px; height: 24px; line-height: 24px; font-size: 12px; background: var(--m-surface-2, var(--m-line)); color: var(--m-text-2); }
+html:not(.tv-device) .welcome-qr-url { font-size: 11px; color: var(--m-text-2); }

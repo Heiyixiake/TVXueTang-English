@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "name": "TVXueTang English Official Banks",
+  "description": "Math, English and Science for Grades 1-6, aligned with the US Common Core and the UK National Curriculum.",
+  "banks": [
+    {
+      "name": "Grade 1 Math",
+      "file": "math-grade1.json",
+      "subject": "Math",
+      "level": "Grade 1",
+      "count": 45,
+      "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/TVXueTang-English-banks@main/banks/math-grade1.json"
+    },
+    {
+      "name": "Grade 2 Math",
+      "file": "math-grade2.json",
+      "subject": "Math",
+      "level": "Grade 2",
+      "count": 45,
+      "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/TVXueTang-English-banks@main/banks/math-grade2.json"
+    },
+    {
+      "name": "Grade 3 Math",
+      "file": "math-grade3.json",
+      "subject": "Math",
+      "level": "Grade 3",
+      "count": 45,
+      "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/TVXueTang-English-banks@main/banks/math-grade3.json"
+    },
+    {
+      "name": "Grade 4 Math",
+      "file": "math-grade4.json",
+      "subject": "Math",
+      "level": "Grade 4",
+      "count": 45,
+      "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/TVXueTang-English-banks@main/banks/math-grade4.json"
+    },
+    {
+      "name": "Grade 5 Math",
+      "file": "math-grade5.json",
+      "subject": "Math",
+      "level": "Grade 5",
+      "count": 45,
+      "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/TVXueTang-English-banks@main/banks/math-grade5.json"
+    },
+    {
+      "name": "Grade 6 Math",
+      "file": "math-grade6.json",
+      "subject": "Math",
+      "level": "Grade 6",
+      "count": 45,
+      "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/TVXueTang-English-banks@main/banks/math-grade6.json"
+    },
+    {
+      "name": "Grade 1 English",
+      "file": "ela-grade1.json",
+      "subject": "English",
+      "level": "Grade 1",
+      "count": 30,
+      "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/TVXueTang-English-banks@main/banks/ela-grade1.json"
+    },
+    {
+      "name": "Grade 2 English",
+      "file": "ela-grade2.json",
+      "subject": "English",
+      "level": "Grade 2",
+      "count": 30,
+      "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/TVXueTang-English-banks@main/banks/ela-grade2.json"
+    },
+    {
+      "name": "Grade 3 English",
+      "file": "ela-grade3.json",
+      "subject": "English",
+      "level": "Grade 3",
+      "count": 30,
+      "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/TVXueTang-English-banks@main/banks/ela-grade3.json"
+    },
+    {
+      "name": "Grade 4 English",
+      "file": "ela-grade4.json",
+      "subject": "English",
+      "level": "Grade 4",
+      "count": 30,
+      "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/TVXueTang-English-banks@main/banks/ela-grade4.json"
+    },
+    {
+      "name": "Grade 5 English",
+      "file": "ela-grade5.json",
+      "subject": "English",
+      "level": "Grade 5",
+      "count": 30,
+      "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/TVXueTang-English-banks@main/banks/ela-grade5.json"
+    },
+    {
+      "name": "Grade 6 English",
+      "file": "ela-grade6.json",
+      "subject": "English",
+      "level": "Grade 6",
+      "count": 30,
+      "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/TVXueTang-English-banks@main/banks/ela-grade6.json"
+    },
+    {
+      "name": "Grade 1 Science",
+      "file": "science-grade1.json",
+      "subject": "Science",
+      "level": "Grade 1",
+      "count": 20,
+      "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/TVXueTang-English-banks@main/banks/science-grade1.json"
+    },
+    {
+      "name": "Grade 2 Science",
+      "file": "science-grade2.json",
+      "subject": "Science",
+      "level": "Grade 2",
+      "count": 20,
+      "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/TVXueTang-English-banks@main/banks/science-grade2.json"
+    },
+    {
+      "name": "Grade 3 Science",
+      "file": "science-grade3.json",
+      "subject": "Science",
+      "level": "Grade 3",
+      "count": 20,
+      "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/TVXueTang-English-banks@main/banks/science-grade3.json"
+    },
+    {
+      "name": "Grade 4 Science",
+      "file": "science-grade4.json",
+      "subject": "Science",
+      "level": "Grade 4",
+      "count": 20,
+      "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/TVXueTang-English-banks@main/banks/science-grade4.json"
+    },
+    {
+      "name": "Grade 5 Science",
+      "file": "science-grade5.json",
+      "subject": "Science",
+      "level": "Grade 5",
+      "count": 20,
+      "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/TVXueTang-English-banks@main/banks/science-grade5.json"
+    },
+    {
+      "name": "Grade 6 Science",
+      "file": "science-grade6.json",
+      "subject": "Science",
+      "level": "Grade 6",
+      "count": 20,
+      "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/TVXueTang-English-banks@main/banks/science-grade6.json"
+    },
+    {
+      "name": "Open Play Examples",
+      "file": "open-play.json",
+      "subject": "Mixed",
+      "level": "Mixed",
+      "count": 24,
+      "description": "Example bank showing all five question types across several subjects.",
+      "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/TVXueTang-English-banks@main/banks/open-play.json"
+    }
+  ]
+}

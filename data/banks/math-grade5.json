@@ -1,0 +1,754 @@
+{
+  "name": "Grade 5 Math",
+  "version": 3,
+  "author": "TVXueTang English",
+  "license": "CC BY 4.0",
+  "description": "Decimal arithmetic, adding and multiplying fractions, volume, the coordinate plane, expressions and multi-digit multiplication (Common Core 5.OA, 5.NBT, 5.NF, 5.MD, 5.G and UK KS2 Maths).",
+  "subject": "Math",
+  "level": "Grade 5",
+  "items": [
+    {
+      "type": "single",
+      "q": "33 x 32 = ?",
+      "a": [
+        "1036",
+        "1059",
+        "1052",
+        "1056"
+      ],
+      "k": 3,
+      "difficulty": 3,
+      "tip": "33 x 32 = 1056.",
+      "subject": "Math",
+      "level": "Grade 5",
+      "bank": "Grade 5 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "19 x 24 = ?",
+      "a": [
+        "466",
+        "460",
+        "456",
+        "458"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "19 x 24 = 456.",
+      "subject": "Math",
+      "level": "Grade 5",
+      "bank": "Grade 5 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "14 x 13 = ?",
+      "a": [
+        "162",
+        "182",
+        "186",
+        "27"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "14 x 13 = 182.",
+      "subject": "Math",
+      "level": "Grade 5",
+      "bank": "Grade 5 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "39 x 37 = ?",
+      "a": [
+        "1463",
+        "1443",
+        "1447",
+        "1439"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "39 x 37 = 1443.",
+      "subject": "Math",
+      "level": "Grade 5",
+      "bank": "Grade 5 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "1.2 x 0.5 = ?",
+      "a": [
+        "0.6",
+        "6",
+        "0.55",
+        "0.06"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "1.2 x 0.5 = 0.6.",
+      "subject": "Math",
+      "level": "Grade 5",
+      "bank": "Grade 5 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "2.5 x 1.5 = ?",
+      "a": [
+        "3.25",
+        "3.75",
+        "4.0",
+        "37.5"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "2.5 x 1.5 = 3.75.",
+      "subject": "Math",
+      "level": "Grade 5",
+      "bank": "Grade 5 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "3.4 x 0.5 = ?",
+      "a": [
+        "1.7",
+        "1.65",
+        "1.2",
+        "17"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "3.4 x 0.5 = 1.7.",
+      "subject": "Math",
+      "level": "Grade 5",
+      "bank": "Grade 5 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "0.75 x 2 = ?",
+      "a": [
+        "0.15",
+        "1.5",
+        "1.25",
+        "15"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "0.75 x 2 = 1.5.",
+      "subject": "Math",
+      "level": "Grade 5",
+      "bank": "Grade 5 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "15.4 + 0.5 = ?",
+      "a": [
+        "16.0",
+        "15.9",
+        "159.0",
+        "15.4"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "Line up the decimal points: 15.4 + 0.5 = 15.9.",
+      "subject": "Math",
+      "level": "Grade 5",
+      "bank": "Grade 5 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "15.4 + 2.5 = ?",
+      "a": [
+        "179.0",
+        "18.0",
+        "17.9",
+        "17.4"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "Line up the decimal points: 15.4 + 2.5 = 17.9.",
+      "subject": "Math",
+      "level": "Grade 5",
+      "bank": "Grade 5 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "3.6 + 0.5 = ?",
+      "a": [
+        "41.0",
+        "4.1",
+        "3.6",
+        "4.2"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "Line up the decimal points: 3.6 + 0.5 = 4.1.",
+      "subject": "Math",
+      "level": "Grade 5",
+      "bank": "Grade 5 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "1/2 + 1/3 = ?",
+      "a": [
+        "5/6",
+        "1",
+        "5/7",
+        "11/6"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "Use a common denominator: 1/2 = 3/6 and 1/3 = 2/6, giving 5/6.",
+      "subject": "Math",
+      "level": "Grade 5",
+      "bank": "Grade 5 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "1/2 + 1/5 = ?",
+      "a": [
+        "7/10",
+        "17/10",
+        "7/11",
+        "4/5"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "Use a common denominator: 1/2 = 5/10 and 1/5 = 2/10, giving 7/10.",
+      "subject": "Math",
+      "level": "Grade 5",
+      "bank": "Grade 5 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "1/2 + 1/6 = ?",
+      "a": [
+        "2/3",
+        "1",
+        "1/2",
+        "5/3"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "Use a common denominator: 1/2 = 1/3 and 1/6 = 0/3, giving 2/3.",
+      "subject": "Math",
+      "level": "Grade 5",
+      "bank": "Grade 5 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "1/2 + 1/5 = ?",
+      "a": [
+        "7/11",
+        "7/10",
+        "17/10",
+        "4/5"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "Use a common denominator: 1/2 = 5/10 and 1/5 = 2/10, giving 7/10.",
+      "subject": "Math",
+      "level": "Grade 5",
+      "bank": "Grade 5 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "2/3 x 3/4 = ?",
+      "a": [
+        "1/3",
+        "3/2",
+        "1",
+        "1/2"
+      ],
+      "k": 3,
+      "difficulty": 3,
+      "tip": "Multiply numerators and denominators: 2 x 3 = 6, 3 x 4 = 12, simplify to 1/2.",
+      "subject": "Math",
+      "level": "Grade 5",
+      "bank": "Grade 5 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "1/2 x 2/5 = ?",
+      "a": [
+        "6/5",
+        "1/6",
+        "2/5",
+        "1/5"
+      ],
+      "k": 3,
+      "difficulty": 3,
+      "tip": "Multiply numerators and denominators: 1 x 2 = 2, 2 x 5 = 10, simplify to 1/5.",
+      "subject": "Math",
+      "level": "Grade 5",
+      "bank": "Grade 5 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "3/4 x 2/3 = ?",
+      "a": [
+        "1",
+        "3/2",
+        "1/2",
+        "1/3"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "Multiply numerators and denominators: 3 x 2 = 6, 4 x 3 = 12, simplify to 1/2.",
+      "subject": "Math",
+      "level": "Grade 5",
+      "bank": "Grade 5 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "2/5 x 5/6 = ?",
+      "a": [
+        "1/4",
+        "4/3",
+        "2/3",
+        "1/3"
+      ],
+      "k": 3,
+      "difficulty": 3,
+      "tip": "Multiply numerators and denominators: 2 x 5 = 10, 5 x 6 = 30, simplify to 1/3.",
+      "subject": "Math",
+      "level": "Grade 5",
+      "bank": "Grade 5 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "1/2 x 6 = ?",
+      "a": [
+        "3/2",
+        "3",
+        "4",
+        "2"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "1/2 of 6 is 3.",
+      "subject": "Math",
+      "level": "Grade 5",
+      "bank": "Grade 5 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "1/3 x 9 = ?",
+      "a": [
+        "2",
+        "4",
+        "3/2",
+        "3"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "1/3 of 9 is 3.",
+      "subject": "Math",
+      "level": "Grade 5",
+      "bank": "Grade 5 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "2/3 x 12 = ?",
+      "a": [
+        "4",
+        "9",
+        "8",
+        "7"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "2/3 of 12 is 8.",
+      "subject": "Math",
+      "level": "Grade 5",
+      "bank": "Grade 5 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "0.4 x 10 = ?",
+      "a": [
+        "0.04",
+        "40",
+        "4",
+        "0.14"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "Multiplying by 10 moves the decimal point one place to the right.",
+      "subject": "Math",
+      "level": "Grade 5",
+      "bank": "Grade 5 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "3.6 x 100 = ?",
+      "a": [
+        "360",
+        "36",
+        "0.36",
+        "3600"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "Multiplying by 100 moves the decimal point two places to the right.",
+      "subject": "Math",
+      "level": "Grade 5",
+      "bank": "Grade 5 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "45 / 10 = ?",
+      "a": [
+        "4.05",
+        "45",
+        "4.5",
+        "450"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "Dividing by 10 moves the decimal point one place to the left.",
+      "subject": "Math",
+      "level": "Grade 5",
+      "bank": "Grade 5 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "A rectangular prism is 5 cm long, 3 cm wide and 2 cm high. What is its volume?",
+      "a": [
+        "10",
+        "60",
+        "16",
+        "30"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "Volume = length x width x height = 5 x 3 x 2 = 30 cubic cm.",
+      "subject": "Math",
+      "level": "Grade 5",
+      "bank": "Grade 5 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "A cube has sides of 4 cm. What is its volume?",
+      "a": [
+        "16",
+        "64",
+        "48",
+        "12"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "Volume = 4 x 4 x 4 = 64 cubic cm.",
+      "subject": "Math",
+      "level": "Grade 5",
+      "bank": "Grade 5 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "3 + 2 x 4 = ?",
+      "a": [
+        "20",
+        "11",
+        "9",
+        "14"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "Multiply first: 2 x 4 = 8, then 3 + 8 = 11.",
+      "subject": "Math",
+      "level": "Grade 5",
+      "bank": "Grade 5 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "(8 + 4) / 3 = ?",
+      "a": [
+        "8",
+        "3",
+        "4",
+        "6"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "Parentheses first: 8 + 4 = 12, then 12 / 3 = 4.",
+      "subject": "Math",
+      "level": "Grade 5",
+      "bank": "Grade 5 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "2^3 = ?",
+      "a": [
+        "5",
+        "6",
+        "9",
+        "8"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "2^3 means 2 x 2 x 2 = 8.",
+      "subject": "Math",
+      "level": "Grade 5",
+      "bank": "Grade 5 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which point is at (3, 5)? Start at (0, 0), move right 3, then up 5.",
+      "a": [
+        "5 units right, 3 units up",
+        "3 units left, 5 units down",
+        "3 units right, 5 units up",
+        "5 units left, 3 units up"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "The x-coordinate 3 tells you to move right 3, and the y-coordinate 5 tells you to move up 5.",
+      "subject": "Math",
+      "level": "Grade 5",
+      "bank": "Grade 5 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "A pattern starts at 7 and adds 4 each time: 7, 11, 15, __. What comes next?",
+      "a": [
+        "19",
+        "20",
+        "18",
+        "16"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "15 + 4 = 19.",
+      "subject": "Math",
+      "level": "Grade 5",
+      "bank": "Grade 5 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "boolean",
+      "q": "Multiplying a number by 0.5 gives the same result as dividing it by 2.",
+      "k": 0,
+      "difficulty": 2,
+      "tip": "0.5 is one half, so x * 0.5 = x / 2.",
+      "subject": "Math",
+      "level": "Grade 5",
+      "bank": "Grade 5 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "boolean",
+      "q": "1/2 + 1/3 = 2/5.",
+      "k": 1,
+      "difficulty": 2,
+      "tip": "Use the common denominator 6: 3/6 + 2/6 = 5/6, not 2/5.",
+      "subject": "Math",
+      "level": "Grade 5",
+      "bank": "Grade 5 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "text",
+      "q": "9 x 6 = ___",
+      "answers": [
+        "54"
+      ],
+      "difficulty": 1,
+      "tip": "9 x 6 = 54.",
+      "subject": "Math",
+      "level": "Grade 5",
+      "bank": "Grade 5 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "29 x 12 = ?",
+      "a": [
+        "348",
+        "349",
+        "338",
+        "344"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "29 x 12 = 348.",
+      "subject": "Math",
+      "level": "Grade 5",
+      "bank": "Grade 5 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "37 x 17 = ?",
+      "a": [
+        "629",
+        "632",
+        "609",
+        "626"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "37 x 17 = 629.",
+      "subject": "Math",
+      "level": "Grade 5",
+      "bank": "Grade 5 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "6.4 - 2.3 = ?",
+      "a": [
+        "4.1",
+        "4.2",
+        "4.0",
+        "5.1"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "Line up the decimal points: 6.4 - 2.3 = 4.1.",
+      "subject": "Math",
+      "level": "Grade 5",
+      "bank": "Grade 5 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "8.5 - 3.2 = ?",
+      "a": [
+        "5.2",
+        "5.3",
+        "6.3",
+        "5.4"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "Line up the decimal points: 8.5 - 3.2 = 5.3.",
+      "subject": "Math",
+      "level": "Grade 5",
+      "bank": "Grade 5 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "A tank holds 12 litres of water. How many 1.5-litre bottles can it fill?",
+      "a": [
+        "8",
+        "6",
+        "9",
+        "10"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "12 / 1.5 = 8 bottles.",
+      "subject": "Math",
+      "level": "Grade 5",
+      "bank": "Grade 5 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "A box is 2 m long, 1 m wide and 3 m high. What is its volume?",
+      "a": [
+        "12",
+        "6",
+        "3",
+        "9"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "Volume = 2 x 1 x 3 = 6 cubic metres.",
+      "subject": "Math",
+      "level": "Grade 5",
+      "bank": "Grade 5 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "What is 3/4 of 20?",
+      "a": [
+        "16",
+        "5",
+        "12",
+        "15"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "20 / 4 = 5, then 3 x 5 = 15.",
+      "subject": "Math",
+      "level": "Grade 5",
+      "bank": "Grade 5 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which is greater: 0.7 or 0.65?",
+      "a": [
+        "0.65",
+        "0.7",
+        "They cannot be compared",
+        "They are equal"
+      ],
+      "k": 1,
+      "difficulty": 1,
+      "tip": "0.7 = 0.70, and 0.70 > 0.65.",
+      "subject": "Math",
+      "level": "Grade 5",
+      "bank": "Grade 5 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "boolean",
+      "q": "1/4 is larger than 1/3.",
+      "k": 1,
+      "difficulty": 2,
+      "tip": "One quarter is smaller than one third.",
+      "subject": "Math",
+      "level": "Grade 5",
+      "bank": "Grade 5 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Evaluate 20 - 3 x 4.",
+      "a": [
+        "5",
+        "12",
+        "68",
+        "8"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "Multiply first: 3 x 4 = 12, then 20 - 12 = 8.",
+      "subject": "Math",
+      "level": "Grade 5",
+      "bank": "Grade 5 Math",
+      "language": "en-US"
+    }
+  ]
+}

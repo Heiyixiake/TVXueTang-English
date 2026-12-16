@@ -1,0 +1,27 @@
+{
+  "version": "0.7.0",
+  "versionCode": 78,
+  "force": false,
+  "notes": "TVXueTang English 0.7.0\n\n- Fully English interface across TV, mobile, parent app and web panel\n- 570 built-in English questions (Math, English, Science, Grades 1-6) aligned with the US Common Core and UK National Curriculum\n- English read-aloud (en-US default, en-GB option)\n- US federal holiday schedule bundled offline\n- Separate app IDs so this edition can be installed alongside other editions",
+  "publishedAt": "2026-12-17T00:00:00.000Z",
+  "assets": {
+    "tv": {
+      "name": "TVXueTang-English-TV.apk",
+      "url": "https://github.com/Heiyixiake/TVXueTang-English/releases/download/en-build/TVXueTang-English-TV.apk",
+      "sha256": "",
+      "size": 0
+    },
+    "mobile": {
+      "name": "TVXueTang-English-Mobile.apk",
+      "url": "https://github.com/Heiyixiake/TVXueTang-English/releases/download/en-build/TVXueTang-English-Mobile.apk",
+      "sha256": "",
+      "size": 0
+    },
+    "parent": {
+      "name": "TVXueTang-English-Parent.apk",
+      "url": "https://github.com/Heiyixiake/TVXueTang-English/releases/download/en-build/TVXueTang-English-Parent.apk",
+      "sha256": "",
+      "size": 0
+    }
+  }
+}

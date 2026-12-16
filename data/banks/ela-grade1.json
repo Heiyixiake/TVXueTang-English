@@ -1,0 +1,521 @@
+{
+  "name": "Grade 1 English",
+  "version": 3,
+  "author": "TVXueTang English",
+  "license": "CC BY 4.0",
+  "description": "Reading comprehension, vocabulary, grammar and spelling at Grade 1 level (US Common Core ELA and UK National Curriculum English).",
+  "subject": "English",
+  "level": "Grade 1",
+  "items": [
+    {
+      "type": "single",
+      "q": "Ben has a red hen. The hen lives in a small coop. Every morning Ben feeds the hen corn. The hen clucks and lays one egg.\n\nWhat colour is the hen?",
+      "a": [
+        "Green",
+        "Blue",
+        "Brown",
+        "Red"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "The first sentence says the hen is red.",
+      "subject": "English",
+      "level": "Grade 1",
+      "bank": "Grade 1 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Ben has a red hen. The hen lives in a small coop. Every morning Ben feeds the hen corn. The hen clucks and lays one egg.\n\nWhere does the hen live?",
+      "a": [
+        "In a pond",
+        "Under a bed",
+        "In a small coop",
+        "In a red box"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "The passage says: 'The hen lives in a small coop.'",
+      "subject": "English",
+      "level": "Grade 1",
+      "bank": "Grade 1 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Ben has a red hen. The hen lives in a small coop. Every morning Ben feeds the hen corn. The hen clucks and lays one egg.\n\nWhat does Ben feed the hen?",
+      "a": [
+        "Apples",
+        "Corn",
+        "Bread",
+        "Milk"
+      ],
+      "k": 1,
+      "difficulty": 1,
+      "tip": "The passage says Ben feeds the hen corn.",
+      "subject": "English",
+      "level": "Grade 1",
+      "bank": "Grade 1 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "It is a rainy day. Lily puts on her yellow boots. She opens her blue umbrella. Lily jumps in a big puddle and laughs.\n\nWhat is the weather like?",
+      "a": [
+        "Sunny",
+        "Windy",
+        "Rainy",
+        "Snowy"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "The first sentence says it is a rainy day.",
+      "subject": "English",
+      "level": "Grade 1",
+      "bank": "Grade 1 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "It is a rainy day. Lily puts on her yellow boots. She opens her blue umbrella. Lily jumps in a big puddle and laughs.\n\nWhat colour are Lily's boots?",
+      "a": [
+        "Green",
+        "Red",
+        "Blue",
+        "Yellow"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "The passage says she puts on her yellow boots.",
+      "subject": "English",
+      "level": "Grade 1",
+      "bank": "Grade 1 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "It is a rainy day. Lily puts on her yellow boots. She opens her blue umbrella. Lily jumps in a big puddle and laughs.\n\nWhy does Lily laugh?",
+      "a": [
+        "She jumps in a puddle",
+        "She goes to sleep",
+        "She finds a cat",
+        "She eats lunch"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "The last sentence says Lily jumps in a big puddle and laughs.",
+      "subject": "English",
+      "level": "Grade 1",
+      "bank": "Grade 1 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "A small frog sits on a green leaf. A fly buzzes by. The frog flicks out its long tongue and catches the fly. Then the frog jumps into the pond with a splash!\n\nWhere does the frog sit?",
+      "a": [
+        "On a flower",
+        "On a green leaf",
+        "In a tree",
+        "On a rock"
+      ],
+      "k": 1,
+      "difficulty": 1,
+      "tip": "The first sentence tells us the frog sits on a green leaf.",
+      "subject": "English",
+      "level": "Grade 1",
+      "bank": "Grade 1 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "A small frog sits on a green leaf. A fly buzzes by. The frog flicks out its long tongue and catches the fly. Then the frog jumps into the pond with a splash!\n\nWhat does the frog catch?",
+      "a": [
+        "A fly",
+        "A bee",
+        "A worm",
+        "A fish"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "The frog flicks out its tongue and catches the fly.",
+      "subject": "English",
+      "level": "Grade 1",
+      "bank": "Grade 1 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "A small frog sits on a green leaf. A fly buzzes by. The frog flicks out its long tongue and catches the fly. Then the frog jumps into the pond with a splash!\n\nWhat does the frog use to catch the fly?",
+      "a": [
+        "Its long tongue",
+        "Its legs",
+        "Its wings",
+        "Its tail"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "The passage says the frog flicks out its long tongue.",
+      "subject": "English",
+      "level": "Grade 1",
+      "bank": "Grade 1 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which word begins with the same sound as 'sun'?",
+      "a": [
+        "Moon",
+        "Egg",
+        "Tree",
+        "Sock"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "Sun and sock both begin with the /s/ sound.",
+      "subject": "English",
+      "level": "Grade 1",
+      "bank": "Grade 1 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which word begins with the same sound as 'milk'?",
+      "a": [
+        "Monkey",
+        "Hat",
+        "Fish",
+        "Cake"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "Milk and monkey both begin with the /m/ sound.",
+      "subject": "English",
+      "level": "Grade 1",
+      "bank": "Grade 1 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which word begins with the same sound as 'fish'?",
+      "a": [
+        "Cup",
+        "Nest",
+        "Ball",
+        "Fork"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "Fish and fork both begin with the /f/ sound.",
+      "subject": "English",
+      "level": "Grade 1",
+      "bank": "Grade 1 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which word begins with the same sound as 'dog'?",
+      "a": [
+        "Duck",
+        "Pig",
+        "Cat",
+        "Leaf"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "Dog and duck both begin with the /d/ sound.",
+      "subject": "English",
+      "level": "Grade 1",
+      "bank": "Grade 1 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which word ends with the same sound as 'hat'?",
+      "a": [
+        "Cat",
+        "Cup",
+        "Dog",
+        "Pen"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "Hat and cat both end with the /t/ sound.",
+      "subject": "English",
+      "level": "Grade 1",
+      "bank": "Grade 1 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which word rhymes with 'cat'?",
+      "a": [
+        "Pen",
+        "Cup",
+        "Dog",
+        "Hat"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "Cat and hat rhyme because they share the ending -at sound.",
+      "subject": "English",
+      "level": "Grade 1",
+      "bank": "Grade 1 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which word rhymes with 'tree'?",
+      "a": [
+        "Sock",
+        "Star",
+        "Book",
+        "Bee"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "Tree and bee rhyme because they end with the same sound.",
+      "subject": "English",
+      "level": "Grade 1",
+      "bank": "Grade 1 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which word rhymes with 'cake'?",
+      "a": [
+        "Cat",
+        "Lake",
+        "Kite",
+        "Green"
+      ],
+      "k": 1,
+      "difficulty": 1,
+      "tip": "Cake and lake rhyme with the ending -ake sound.",
+      "subject": "English",
+      "level": "Grade 1",
+      "bank": "Grade 1 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "One cat, two ___.",
+      "a": [
+        "cat's",
+        "cat",
+        "cates",
+        "cats"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "Add -s to make most nouns plural: cat becomes cats.",
+      "subject": "English",
+      "level": "Grade 1",
+      "bank": "Grade 1 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "One book, two ___.",
+      "a": [
+        "book",
+        "bookes",
+        "bookie",
+        "books"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "Add -s to book to show there are two: books.",
+      "subject": "English",
+      "level": "Grade 1",
+      "bank": "Grade 1 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "One bird, two ___.",
+      "a": [
+        "bird",
+        "bird's",
+        "birds",
+        "birdes"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "Add -s to bird to show there are two: birds.",
+      "subject": "English",
+      "level": "Grade 1",
+      "bank": "Grade 1 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "One pen, two ___.",
+      "a": [
+        "pen",
+        "pen's",
+        "pens",
+        "penes"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "Add -s to pen to show there are two: pens.",
+      "subject": "English",
+      "level": "Grade 1",
+      "bank": "Grade 1 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which word is the opposite of 'big'?",
+      "a": [
+        "Tall",
+        "Hard",
+        "Small",
+        "Loud"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "Small is the opposite of big.",
+      "subject": "English",
+      "level": "Grade 1",
+      "bank": "Grade 1 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which word is the opposite of 'up'?",
+      "a": [
+        "Out",
+        "Down",
+        "In",
+        "Left"
+      ],
+      "k": 1,
+      "difficulty": 1,
+      "tip": "Up and down are opposites.",
+      "subject": "English",
+      "level": "Grade 1",
+      "bank": "Grade 1 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which word is the opposite of 'hot'?",
+      "a": [
+        "Warm",
+        "Wet",
+        "Soft",
+        "Cold"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "Cold is the opposite of hot.",
+      "subject": "English",
+      "level": "Grade 1",
+      "bank": "Grade 1 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Choose the best word: ___ apple.",
+      "a": [
+        "an",
+        "a",
+        "two",
+        "am"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "Use 'an' before a vowel sound, such as the start of apple.",
+      "subject": "English",
+      "level": "Grade 1",
+      "bank": "Grade 1 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Choose the best word: ___ book.",
+      "a": [
+        "are",
+        "two",
+        "a",
+        "an"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "Use 'a' before a consonant sound, such as the start of book.",
+      "subject": "English",
+      "level": "Grade 1",
+      "bank": "Grade 1 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Choose the best word: ___ elephant.",
+      "a": [
+        "a",
+        "an",
+        "are",
+        "two"
+      ],
+      "k": 1,
+      "difficulty": 1,
+      "tip": "Use 'an' before a vowel sound, such as the start of elephant.",
+      "subject": "English",
+      "level": "Grade 1",
+      "bank": "Grade 1 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which mark goes at the end of a question?",
+      "a": [
+        "Period",
+        "Question mark",
+        "Exclamation mark",
+        "Comma"
+      ],
+      "k": 1,
+      "difficulty": 1,
+      "tip": "A question ends with a question mark.",
+      "subject": "English",
+      "level": "Grade 1",
+      "bank": "Grade 1 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which name is written correctly?",
+      "a": [
+        "maya",
+        "MAya",
+        "mAYA",
+        "Maya"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "Names begin with a capital letter and the rest are lowercase: Maya.",
+      "subject": "English",
+      "level": "Grade 1",
+      "bank": "Grade 1 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which sentence is written correctly?",
+      "a": [
+        "The dog runs fast.",
+        "The dog runs Fast.",
+        "the dog runs fast.",
+        "The Dog runs fast."
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "A sentence begins with a capital letter; common nouns and verbs do not need capital letters.",
+      "subject": "English",
+      "level": "Grade 1",
+      "bank": "Grade 1 English",
+      "language": "en-US"
+    }
+  ]
+}

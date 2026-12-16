@@ -1,0 +1,351 @@
+{
+  "name": "Grade 1 Science",
+  "version": 3,
+  "author": "TVXueTang English",
+  "license": "CC BY 4.0",
+  "description": "Living things, materials, forces, Earth and space at Grade 1 level (UK National Curriculum Science KS1/KS2 and NGSS).",
+  "subject": "Science",
+  "level": "Grade 1",
+  "items": [
+    {
+      "type": "single",
+      "q": "Which part of your body do you use to see?",
+      "a": [
+        "Eyes",
+        "Nose",
+        "Ears",
+        "Hands"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "You use your eyes to see.",
+      "subject": "Science",
+      "level": "Grade 1",
+      "bank": "Grade 1 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which part of your body do you use to hear?",
+      "a": [
+        "Ears",
+        "Feet",
+        "Tongue",
+        "Eyes"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "You use your ears to hear.",
+      "subject": "Science",
+      "level": "Grade 1",
+      "bank": "Grade 1 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which sense tells you that a lemon is sour?",
+      "a": [
+        "Touch",
+        "Sight",
+        "Hearing",
+        "Taste"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "Your tongue tastes sour flavours.",
+      "subject": "Science",
+      "level": "Grade 1",
+      "bank": "Grade 1 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "What do plants need to grow well?",
+      "a": [
+        "Only darkness",
+        "Only wind",
+        "Water and sunlight",
+        "Only sand"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "Plants need water and sunlight to make food and grow.",
+      "subject": "Science",
+      "level": "Grade 1",
+      "bank": "Grade 1 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which of these is a living thing?",
+      "a": [
+        "A tree",
+        "A toy car",
+        "A cup",
+        "A rock"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "Living things grow, breathe and need food or water; a tree does all of these.",
+      "subject": "Science",
+      "level": "Grade 1",
+      "bank": "Grade 1 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which of these is a non-living thing?",
+      "a": [
+        "A bird",
+        "A cat",
+        "A tree",
+        "A rock"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "A rock does not grow, eat or breathe, so it is not living.",
+      "subject": "Science",
+      "level": "Grade 1",
+      "bank": "Grade 1 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "What do animals need to stay alive?",
+      "a": [
+        "Food, water and air",
+        "Only books",
+        "Only rocks",
+        "Only toys"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "Animals need food, water and air.",
+      "subject": "Science",
+      "level": "Grade 1",
+      "bank": "Grade 1 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which season comes after winter?",
+      "a": [
+        "Winter",
+        "Spring",
+        "Autumn",
+        "Summer"
+      ],
+      "k": 1,
+      "difficulty": 1,
+      "tip": "The seasons go winter, spring, summer and autumn.",
+      "subject": "Science",
+      "level": "Grade 1",
+      "bank": "Grade 1 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "What is the weather like if you need an umbrella?",
+      "a": [
+        "Dry",
+        "Hot",
+        "Sunny",
+        "Rainy"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "An umbrella keeps you dry when it is raining.",
+      "subject": "Science",
+      "level": "Grade 1",
+      "bank": "Grade 1 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which material feels soft?",
+      "a": [
+        "Stone",
+        "Glass",
+        "Cotton",
+        "Metal"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "Cotton is a soft fabric.",
+      "subject": "Science",
+      "level": "Grade 1",
+      "bank": "Grade 1 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which material is transparent, so you can see through it?",
+      "a": [
+        "Brick",
+        "Wood",
+        "Glass",
+        "Metal"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "Glass lets light pass through so you can see through it.",
+      "subject": "Science",
+      "level": "Grade 1",
+      "bank": "Grade 1 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which object is attracted by a magnet?",
+      "a": [
+        "A plastic cup",
+        "A wooden spoon",
+        "A rubber duck",
+        "An iron nail"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "Iron is magnetic, so a magnet attracts an iron nail.",
+      "subject": "Science",
+      "level": "Grade 1",
+      "bank": "Grade 1 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "What happens when you push a toy car?",
+      "a": [
+        "It turns into water",
+        "It moves away from you",
+        "It grows",
+        "It melts"
+      ],
+      "k": 1,
+      "difficulty": 1,
+      "tip": "A push is a force that can make an object move away from you.",
+      "subject": "Science",
+      "level": "Grade 1",
+      "bank": "Grade 1 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "What force pulls objects down towards the ground?",
+      "a": [
+        "Whispering",
+        "Music",
+        "Gravity",
+        "Colour"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "Gravity pulls everything down towards the Earth.",
+      "subject": "Science",
+      "level": "Grade 1",
+      "bank": "Grade 1 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which of these is a source of light?",
+      "a": [
+        "A rock",
+        "A book",
+        "A chair",
+        "The Sun"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "The Sun makes its own light.",
+      "subject": "Science",
+      "level": "Grade 1",
+      "bank": "Grade 1 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which gives us light during the day?",
+      "a": [
+        "A candle",
+        "The Sun",
+        "A torch",
+        "The Moon"
+      ],
+      "k": 1,
+      "difficulty": 1,
+      "tip": "The Sun lights up the Earth during the day.",
+      "subject": "Science",
+      "level": "Grade 1",
+      "bank": "Grade 1 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which animal has feathers?",
+      "a": [
+        "A dog",
+        "A snake",
+        "A fish",
+        "A robin"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "Birds such as robins have feathers.",
+      "subject": "Science",
+      "level": "Grade 1",
+      "bank": "Grade 1 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which animal lives in water?",
+      "a": [
+        "A goldfish",
+        "A tiger",
+        "A sparrow",
+        "A camel"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "A goldfish is a fish and lives in water.",
+      "subject": "Science",
+      "level": "Grade 1",
+      "bank": "Grade 1 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which part of a plant takes in water from the soil?",
+      "a": [
+        "The roots",
+        "The seeds",
+        "The fruit",
+        "The petals"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "Roots hold the plant in the soil and take in water.",
+      "subject": "Science",
+      "level": "Grade 1",
+      "bank": "Grade 1 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "What should you do before eating?",
+      "a": [
+        "Wash your hands",
+        "Run outside",
+        "Leave the food open",
+        "Touch a dog"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "Washing your hands removes germs before you eat.",
+      "subject": "Science",
+      "level": "Grade 1",
+      "bank": "Grade 1 Science",
+      "language": "en-US"
+    }
+  ]
+}

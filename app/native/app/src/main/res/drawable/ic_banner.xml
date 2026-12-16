@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- TV学堂 电视横幅（Android TV Banner）：暖橙底 + 白色书本 + 琥珀播放键 + 标题条，与旧版蓝色横幅明显区分 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+    <path
+        android:fillColor="#1C1206"
+        android:pathData="M0,0 H320 V180 H0 Z" />
+    <path
+        android:fillColor="#EA580C"
+        android:pathData="M0,0 H320 V180 H0 Z"
+        android:fillAlpha="0.3" />
+    <path
+        android:fillColor="#F97316"
+        android:pathData="M46,50 H90 A18,18 0 0 1 108,68 V112 A18,18 0 0 1 90,130 H46 A18,18 0 0 1 28,112 V68 A18,18 0 0 1 46,50 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,72 L64,77 V105 L40,100 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M72,77 L96,72 V100 L72,105 Z" />
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M58,82 L58,96 L70,89 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M130,72 H282 V86 H130 Z" />
+    <path
+        android:fillColor="#FED7AA"
+        android:pathData="M130,100 H238 V112 H130 Z" />
+</vector>

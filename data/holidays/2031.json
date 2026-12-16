@@ -1,0 +1,61 @@
+{
+  "year": 2031,
+  "source": "US federal holidays (observed dates)",
+  "days": [
+    {
+      "date": "2031-01-01",
+      "name": "New Year's Day",
+      "isOffDay": true
+    },
+    {
+      "date": "2031-01-20",
+      "name": "Martin Luther King Jr. Day",
+      "isOffDay": true
+    },
+    {
+      "date": "2031-02-17",
+      "name": "Presidents' Day",
+      "isOffDay": true
+    },
+    {
+      "date": "2031-05-26",
+      "name": "Memorial Day",
+      "isOffDay": true
+    },
+    {
+      "date": "2031-06-19",
+      "name": "Juneteenth",
+      "isOffDay": true
+    },
+    {
+      "date": "2031-07-04",
+      "name": "Independence Day",
+      "isOffDay": true
+    },
+    {
+      "date": "2031-09-01",
+      "name": "Labor Day",
+      "isOffDay": true
+    },
+    {
+      "date": "2031-10-13",
+      "name": "Columbus Day",
+      "isOffDay": true
+    },
+    {
+      "date": "2031-11-11",
+      "name": "Veterans Day",
+      "isOffDay": true
+    },
+    {
+      "date": "2031-11-27",
+      "name": "Thanksgiving Day",
+      "isOffDay": true
+    },
+    {
+      "date": "2031-12-25",
+      "name": "Christmas Day",
+      "isOffDay": true
+    }
+  ]
+}

@@ -1,0 +1,760 @@
+{
+  "name": "Grade 2 Math",
+  "version": 3,
+  "author": "TVXueTang English",
+  "license": "CC BY 4.0",
+  "description": "Addition and subtraction within 100, place value to 1000, arrays, measurement, time and money (Common Core 2.OA, 2.NBT, 2.MD, 2.G and UK KS1/KS2 Maths).",
+  "subject": "Math",
+  "level": "Grade 2",
+  "items": [
+    {
+      "type": "single",
+      "q": "49 + 24 = ?",
+      "a": [
+        "76",
+        "73",
+        "69",
+        "75"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "49 + 24 = 73. Add the tens first, then the ones.",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Grade 2 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "18 + 22 = ?",
+      "a": [
+        "40",
+        "38",
+        "36",
+        "42"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "18 + 22 = 40. Add the tens first, then the ones.",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Grade 2 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "40 + 28 = ?",
+      "a": [
+        "70",
+        "68",
+        "78",
+        "66"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "40 + 28 = 68. Add the tens first, then the ones.",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Grade 2 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "21 + 22 = ?",
+      "a": [
+        "44",
+        "41",
+        "46",
+        "43"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "21 + 22 = 43. Add the tens first, then the ones.",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Grade 2 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "51 + 30 = ?",
+      "a": [
+        "85",
+        "81",
+        "71",
+        "82"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "51 + 30 = 81. Add the tens first, then the ones.",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Grade 2 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "28 + 14 = ?",
+      "a": [
+        "39",
+        "42",
+        "52",
+        "38"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "28 + 14 = 42. Add the tens first, then the ones.",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Grade 2 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "78 - 28 = ?",
+      "a": [
+        "30",
+        "53",
+        "50",
+        "52"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "78 - 28 = 50.",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Grade 2 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "90 - 22 = ?",
+      "a": [
+        "68",
+        "64",
+        "67",
+        "58"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "90 - 22 = 68.",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Grade 2 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "62 - 13 = ?",
+      "a": [
+        "48",
+        "45",
+        "51",
+        "49"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "62 - 13 = 49.",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Grade 2 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "44 - 15 = ?",
+      "a": [
+        "39",
+        "29",
+        "19",
+        "27"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "44 - 15 = 29.",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Grade 2 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "93 - 24 = ?",
+      "a": [
+        "71",
+        "67",
+        "69",
+        "89"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "93 - 24 = 69.",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Grade 2 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "55 - 25 = ?",
+      "a": [
+        "32",
+        "30",
+        "28",
+        "29"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "55 - 25 = 30.",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Grade 2 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "How many hundreds are in 370?",
+      "a": [
+        "30",
+        "4",
+        "3",
+        "6"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "370 = 3 hundreds + 7 tens + 0 ones.",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Grade 2 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "How many hundreds are in 829?",
+      "a": [
+        "829",
+        "80",
+        "8",
+        "6"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "829 = 8 hundreds + 2 tens + 9 ones.",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Grade 2 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "How many hundreds are in 943?",
+      "a": [
+        "10",
+        "8",
+        "9",
+        "12"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "943 = 9 hundreds + 4 tens + 3 ones.",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Grade 2 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "How many hundreds are in 462?",
+      "a": [
+        "4",
+        "5",
+        "3",
+        "2"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "462 = 4 hundreds + 6 tens + 2 ones.",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Grade 2 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "What number is 3 hundreds, 4 tens and 5 ones?",
+      "a": [
+        "341",
+        "342",
+        "349",
+        "345"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "3 hundreds + 4 tens + 5 ones = 345.",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Grade 2 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "What number is 5 hundreds, 0 tens and 8 ones?",
+      "a": [
+        "508",
+        "510",
+        "518",
+        "507"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "5 hundreds + 0 tens + 8 ones = 508.",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Grade 2 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "What number is 6 hundreds, 7 tens and 2 ones?",
+      "a": [
+        "669",
+        "671",
+        "668",
+        "672"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "6 hundreds + 7 tens + 2 ones = 672.",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Grade 2 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Skip count by 2: 3, 5, 7, __",
+      "a": [
+        "8",
+        "12",
+        "9",
+        "10"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "7 + 2 = 9.",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Grade 2 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Skip count by 5: 5, 10, 15, __",
+      "a": [
+        "19",
+        "10",
+        "20",
+        "23"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "15 + 5 = 20.",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Grade 2 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Skip count by 10: 12, 22, 32, __",
+      "a": [
+        "42",
+        "52",
+        "45",
+        "38"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "32 + 10 = 42.",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Grade 2 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Skip count by 10: 40, 50, 60, __",
+      "a": [
+        "80",
+        "73",
+        "72",
+        "70"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "60 + 10 = 70.",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Grade 2 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which number is the greatest? 62, 32, 37, 20",
+      "a": [
+        "37",
+        "20",
+        "62",
+        "32"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "62 is the greatest.",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Grade 2 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which number is the greatest? 90, 34, 69, 14",
+      "a": [
+        "69",
+        "14",
+        "90",
+        "34"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "90 is the greatest.",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Grade 2 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which number is the greatest? 52, 39, 64, 15",
+      "a": [
+        "15",
+        "52",
+        "64",
+        "39"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "64 is the greatest.",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Grade 2 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Is 27 even or odd?",
+      "a": [
+        "Even",
+        "Both",
+        "Neither",
+        "Odd"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "27 ends in 7, so it is odd.",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Grade 2 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Is 48 even or odd?",
+      "a": [
+        "Neither",
+        "Even",
+        "Odd",
+        "Both"
+      ],
+      "k": 1,
+      "difficulty": 1,
+      "tip": "48 ends in 8, so it is even.",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Grade 2 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Is 63 even or odd?",
+      "a": [
+        "Even",
+        "Both",
+        "Neither",
+        "Odd"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "63 ends in 3, so it is odd.",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Grade 2 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "There are 3 rows of 4 stars. How many stars are there in all? (Use repeated addition.)",
+      "a": [
+        "9",
+        "15",
+        "10",
+        "12"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "3 groups of 4 is 3 x 4 = 12.",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Grade 2 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "There are 4 rows of 5 stars. How many stars are there in all? (Use repeated addition.)",
+      "a": [
+        "22",
+        "9",
+        "20",
+        "16"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "4 groups of 5 is 4 x 5 = 20.",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Grade 2 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "There are 2 rows of 7 stars. How many stars are there in all? (Use repeated addition.)",
+      "a": [
+        "9",
+        "14",
+        "15",
+        "11"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "2 groups of 7 is 2 x 7 = 14.",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Grade 2 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "There are 3 rows of 6 stars. How many stars are there in all? (Use repeated addition.)",
+      "a": [
+        "20",
+        "19",
+        "15",
+        "18"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "3 groups of 6 is 3 x 6 = 18.",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Grade 2 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "28 + __ = 44",
+      "a": [
+        "16",
+        "14",
+        "19",
+        "26"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "28 + 16 = 44.",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Grade 2 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "25 + __ = 71",
+      "a": [
+        "46",
+        "50",
+        "44",
+        "49"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "25 + 46 = 71.",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Grade 2 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "18 + __ = 84",
+      "a": [
+        "67",
+        "64",
+        "56",
+        "66"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "18 + 66 = 84.",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Grade 2 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "A pencil is 12 cm long and a ruler is 20 cm long. How much longer is the ruler?",
+      "a": [
+        "32",
+        "9",
+        "8",
+        "7"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "20 - 12 = 8 cm.",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Grade 2 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "A film starts at 4:00 and lasts 2 hours. What time does it finish?",
+      "a": [
+        "6:00",
+        "5:00",
+        "4:30",
+        "7:00"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "4:00 + 2 hours = 6:00.",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Grade 2 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "A movie starts at 7:00 and lasts 3 hours. What time does it end?",
+      "a": [
+        "11:00",
+        "10:00",
+        "9:30",
+        "9:00"
+      ],
+      "k": 1,
+      "difficulty": 1,
+      "tip": "7:00 + 3 hours = 10:00.",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Grade 2 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Sam has 3 dimes. Each dime is worth 10 cents. How many cents does he have?",
+      "a": [
+        "13",
+        "3",
+        "20",
+        "30"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "3 x 10 = 30 cents.",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Grade 2 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "A box has 24 crayons. Ana gives 9 crayons to her friend. How many are left?",
+      "a": [
+        "15",
+        "33",
+        "16",
+        "14"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "24 - 9 = 15.",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Grade 2 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "A window has 4 panes in each row and 3 rows. How many panes are there?",
+      "a": [
+        "16",
+        "11",
+        "12",
+        "7"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "3 rows of 4 = 4 + 4 + 4 = 12 panes.",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Grade 2 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "text",
+      "q": "36 + 24 = ___",
+      "answers": [
+        "60"
+      ],
+      "difficulty": 2,
+      "tip": "30 + 20 = 50 and 6 + 4 = 10, so 36 + 24 = 60.",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Grade 2 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "boolean",
+      "q": "17 is an odd number.",
+      "k": 0,
+      "difficulty": 1,
+      "tip": "17 ends in 7, so it is odd.",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Grade 2 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "boolean",
+      "q": "40 + 30 = 70",
+      "k": 0,
+      "difficulty": 1,
+      "tip": "4 tens + 3 tens = 7 tens = 70.",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Grade 2 Math",
+      "language": "en-US"
+    }
+  ]
+}

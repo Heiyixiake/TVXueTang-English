@@ -1,0 +1,61 @@
+{
+  "year": 2028,
+  "source": "US federal holidays (observed dates)",
+  "days": [
+    {
+      "date": "2027-12-31",
+      "name": "New Year's Day (observed)",
+      "isOffDay": true
+    },
+    {
+      "date": "2028-01-17",
+      "name": "Martin Luther King Jr. Day",
+      "isOffDay": true
+    },
+    {
+      "date": "2028-02-21",
+      "name": "Presidents' Day",
+      "isOffDay": true
+    },
+    {
+      "date": "2028-05-29",
+      "name": "Memorial Day",
+      "isOffDay": true
+    },
+    {
+      "date": "2028-06-19",
+      "name": "Juneteenth",
+      "isOffDay": true
+    },
+    {
+      "date": "2028-07-04",
+      "name": "Independence Day",
+      "isOffDay": true
+    },
+    {
+      "date": "2028-09-04",
+      "name": "Labor Day",
+      "isOffDay": true
+    },
+    {
+      "date": "2028-10-09",
+      "name": "Columbus Day",
+      "isOffDay": true
+    },
+    {
+      "date": "2028-11-10",
+      "name": "Veterans Day (observed)",
+      "isOffDay": true
+    },
+    {
+      "date": "2028-11-23",
+      "name": "Thanksgiving Day",
+      "isOffDay": true
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Christmas Day",
+      "isOffDay": true
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 启动窗口与 Activity 切换时的窗口底色：固定深色，避免浅色 Material 主题在首帧前闪白底。
+         页面 onResume/ContentView 建立后由代码按当前主题（深色 / 浅色）设置为 TvUi.background。 -->
+    <style name="AppTheme" parent="@android:style/Theme.Material.NoActionBar.Fullscreen">
+        <item name="android:windowBackground">#141414</item>
+    </style>
+</resources>

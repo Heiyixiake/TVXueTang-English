@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- TV学堂 家长端图标：紫色圆角底 + 白色护盾 + 勾选，与旧版青绿家长端图标明显区分 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#7C3AED"
+        android:pathData="M28,6 H80 A22,22 0 0 1 102,28 V80 A22,22 0 0 1 80,102 H28 A22,22 0 0 1 6,80 V28 A22,22 0 0 1 28,6 Z" />
+    <path
+        android:fillColor="#6D28D9"
+        android:pathData="M28,6 H54 V102 H28 A22,22 0 0 1 6,80 V28 A22,22 0 0 1 28,6 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,24 L78,34 V53 C78,68 68,80 54,85 C40,80 30,68 30,53 V34 L54,24 Z" />
+    <path
+        android:fillColor="#7C3AED"
+        android:pathData="M48,64 L39,55 L43,51 L48,56 L64,40 L68,44 L48,64 Z" />
+</vector>

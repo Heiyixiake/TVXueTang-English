@@ -1,0 +1,351 @@
+{
+  "name": "Grade 2 Science",
+  "version": 3,
+  "author": "TVXueTang English",
+  "license": "CC BY 4.0",
+  "description": "Living things, materials, forces, Earth and space at Grade 2 level (UK National Curriculum Science KS1/KS2 and NGSS).",
+  "subject": "Science",
+  "level": "Grade 2",
+  "items": [
+    {
+      "type": "single",
+      "q": "Which habitat is best for a polar bear?",
+      "a": [
+        "A small pond",
+        "Hot desert",
+        "Arctic ice",
+        "Rainforest"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "Polar bears are adapted to cold, icy places in the Arctic.",
+      "subject": "Science",
+      "level": "Grade 2",
+      "bank": "Grade 2 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "What is a food chain?",
+      "a": [
+        "A list of zoo animals",
+        "A chain you wear",
+        "The order in which living things get their food",
+        "A card game"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "A food chain shows who eats what.",
+      "subject": "Science",
+      "level": "Grade 2",
+      "bank": "Grade 2 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which animal is a herbivore?",
+      "a": [
+        "A lion",
+        "A fox",
+        "A shark",
+        "A rabbit"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "A herbivore eats only plants, and rabbits eat plants.",
+      "subject": "Science",
+      "level": "Grade 2",
+      "bank": "Grade 2 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "A butterfly changes from a caterpillar into an adult. What is this change called?",
+      "a": [
+        "Metamorphosis",
+        "Migration",
+        "Hibernation",
+        "Photosynthesis"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "Metamorphosis is the change of body form during a life cycle.",
+      "subject": "Science",
+      "level": "Grade 2",
+      "bank": "Grade 2 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which material is best for making a window?",
+      "a": [
+        "Cotton",
+        "Paper",
+        "Glass",
+        "Wood"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "Glass is strong and transparent, so it makes good windows.",
+      "subject": "Science",
+      "level": "Grade 2",
+      "bank": "Grade 2 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which material is best for making a raincoat?",
+      "a": [
+        "Paper",
+        "Cotton",
+        "Cardboard",
+        "Plastic"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "Plastic is waterproof, so rain does not soak through.",
+      "subject": "Science",
+      "level": "Grade 2",
+      "bank": "Grade 2 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which force slows down a ball sliding across a carpet?",
+      "a": [
+        "Electricity",
+        "Gravity",
+        "Sunlight",
+        "Friction"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "Friction between the ball and the carpet slows it down.",
+      "subject": "Science",
+      "level": "Grade 2",
+      "bank": "Grade 2 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "How can you make a sound?",
+      "a": [
+        "By standing still",
+        "By making something vibrate",
+        "By freezing water",
+        "By shining a torch"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "Sounds are made when objects vibrate.",
+      "subject": "Science",
+      "level": "Grade 2",
+      "bank": "Grade 2 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which of these is a source of sound?",
+      "a": [
+        "A ringing bell",
+        "A quiet cloud",
+        "A cold window",
+        "A shadow"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "A ringing bell vibrates and makes sound.",
+      "subject": "Science",
+      "level": "Grade 2",
+      "bank": "Grade 2 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which is a healthy snack?",
+      "a": [
+        "An apple",
+        "A fizzy drink",
+        "A bag of sweets",
+        "A packet of crisps"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "An apple gives your body vitamins and energy without much sugar.",
+      "subject": "Science",
+      "level": "Grade 2",
+      "bank": "Grade 2 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "How many legs does an insect have?",
+      "a": [
+        "Six",
+        "Four",
+        "Two",
+        "Eight"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "All insects have six legs.",
+      "subject": "Science",
+      "level": "Grade 2",
+      "bank": "Grade 2 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "What do sheep give us?",
+      "a": [
+        "Silk",
+        "Feathers",
+        "Wool",
+        "Honey"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "Sheep's fleece is used to make wool.",
+      "subject": "Science",
+      "level": "Grade 2",
+      "bank": "Grade 2 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which part of an apple plant do we usually eat?",
+      "a": [
+        "The roots",
+        "The fruit",
+        "The leaves",
+        "The bark"
+      ],
+      "k": 1,
+      "difficulty": 1,
+      "tip": "An apple is the fruit of the tree.",
+      "subject": "Science",
+      "level": "Grade 2",
+      "bank": "Grade 2 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "What do we call a young dog?",
+      "a": [
+        "A puppy",
+        "A foal",
+        "A kitten",
+        "A calf"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "A baby dog is called a puppy.",
+      "subject": "Science",
+      "level": "Grade 2",
+      "bank": "Grade 2 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which season is the coldest?",
+      "a": [
+        "Spring",
+        "Winter",
+        "Summer",
+        "Autumn"
+      ],
+      "k": 1,
+      "difficulty": 1,
+      "tip": "Winter has the shortest days and the coldest weather.",
+      "subject": "Science",
+      "level": "Grade 2",
+      "bank": "Grade 2 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which object floats on water?",
+      "a": [
+        "A block of wood",
+        "A coin",
+        "A metal spoon",
+        "A stone"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "Wood is lighter than the same amount of water, so it floats.",
+      "subject": "Science",
+      "level": "Grade 2",
+      "bank": "Grade 2 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which animal lays eggs?",
+      "a": [
+        "A chicken",
+        "A cow",
+        "A dog",
+        "A horse"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "Birds such as chickens lay eggs.",
+      "subject": "Science",
+      "level": "Grade 2",
+      "bank": "Grade 2 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "What is the Sun?",
+      "a": [
+        "A cloud",
+        "A planet",
+        "A star",
+        "A moon"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "The Sun is the star at the centre of our Solar System.",
+      "subject": "Science",
+      "level": "Grade 2",
+      "bank": "Grade 2 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "What is the correct order of the human life cycle?",
+      "a": [
+        "baby, child, adult",
+        "adult, baby, child",
+        "baby, adult, child",
+        "child, baby, adult"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "Humans are born as babies, grow into children and then become adults.",
+      "subject": "Science",
+      "level": "Grade 2",
+      "bank": "Grade 2 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "What do plants need from flowers to make seeds?",
+      "a": [
+        "Only water in the air",
+        "Wind from the Moon",
+        "Rocks from the soil",
+        "Pollen to move between flowers"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "Pollen must move from one flower to another for seeds to form.",
+      "subject": "Science",
+      "level": "Grade 2",
+      "bank": "Grade 2 Science",
+      "language": "en-US"
+    }
+  ]
+}

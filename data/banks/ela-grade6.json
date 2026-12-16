@@ -1,0 +1,521 @@
+{
+  "name": "Grade 6 English",
+  "version": 3,
+  "author": "TVXueTang English",
+  "license": "CC BY 4.0",
+  "description": "Reading comprehension, vocabulary, grammar and spelling at Grade 6 level (US Common Core ELA and UK National Curriculum English).",
+  "subject": "English",
+  "level": "Grade 6",
+  "items": [
+    {
+      "type": "single",
+      "q": "In the 1830s, a young naturalist named Charles Darwin sailed around the world on a ship called HMS Beagle. On islands in the Galapagos, he noticed that finches had beaks of different shapes. Some beaks were thick and strong, good for cracking nuts; others were thin and sharp, good for catching insects. Farmers on nearby islands had long known that they could breed animals with useful traits. Darwin wondered whether nature itself could work in a similar way over many generations. His careful observations later helped him develop the theory of evolution by natural selection.\n\nWhy did the finches have beaks of different shapes?",
+      "a": [
+        "They all ate the same food",
+        "They were all raised by farmers",
+        "Their beaks changed every year",
+        "Their beaks suited different food sources"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "The passage links thick beaks with nuts and thin beaks with insects, showing adaptation to food.",
+      "subject": "English",
+      "level": "Grade 6",
+      "bank": "Grade 6 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "In the 1830s, a young naturalist named Charles Darwin sailed around the world on a ship called HMS Beagle. On islands in the Galapagos, he noticed that finches had beaks of different shapes. Some beaks were thick and strong, good for cracking nuts; others were thin and sharp, good for catching insects. Farmers on nearby islands had long known that they could breed animals with useful traits. Darwin wondered whether nature itself could work in a similar way over many generations. His careful observations later helped him develop the theory of evolution by natural selection.\n\nAccording to the passage, what idea did Darwin take from farmers' practices?",
+      "a": [
+        "Breeding animals with useful traits",
+        "Studying insects on farms",
+        "Building ships for long journeys",
+        "Keeping written records of explorations"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "The passage says farmers could breed animals with useful traits, and Darwin wondered whether nature could work in a similar way.",
+      "subject": "English",
+      "level": "Grade 6",
+      "bank": "Grade 6 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "In the 1830s, a young naturalist named Charles Darwin sailed around the world on a ship called HMS Beagle. On islands in the Galapagos, he noticed that finches had beaks of different shapes. Some beaks were thick and strong, good for cracking nuts; others were thin and sharp, good for catching insects. Farmers on nearby islands had long known that they could breed animals with useful traits. Darwin wondered whether nature itself could work in a similar way over many generations. His careful observations later helped him develop the theory of evolution by natural selection.\n\nWhat does 'generations' most nearly mean in this passage?",
+      "a": [
+        "Groups of islands",
+        "Steps between parents and their offspring over time",
+        "Types of ship",
+        "Years of storms"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "Many generations means many rounds of parents and offspring over time.",
+      "subject": "English",
+      "level": "Grade 6",
+      "bank": "Grade 6 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "The letter arrived in a blue envelope with no maker's name. It had waited twenty years behind the drawer of an old desk. Drawing it out, I recognised my grandmother's tidy handwriting, though she had never been able to travel to see us. She wrote of the rowan tree outside her kitchen window and how its red berries reminded her of the day my father was born. I read the letter twice before noticing that the date at the top was the very morning she passed away.\n\nWhere was the letter found?",
+      "a": [
+        "In the grandmother's kitchen",
+        "Behind the drawer of an old desk",
+        "Inside a rowan tree",
+        "In a red mailbox"
+      ],
+      "k": 1,
+      "difficulty": 1,
+      "tip": "The passage says it had waited twenty years behind the drawer of an old desk.",
+      "subject": "English",
+      "level": "Grade 6",
+      "bank": "Grade 6 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "The letter arrived in a blue envelope with no maker's name. It had waited twenty years behind the drawer of an old desk. Drawing it out, I recognised my grandmother's tidy handwriting, though she had never been able to travel to see us. She wrote of the rowan tree outside her kitchen window and how its red berries reminded her of the day my father was born. I read the letter twice before noticing that the date at the top was the very morning she passed away.\n\nWhich detail shows that the letter is personal?",
+      "a": [
+        "The blue envelope",
+        "The grandmother's handwriting",
+        "The date at the top",
+        "The old desk"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "Her own handwriting shows the letter came directly from the grandmother.",
+      "subject": "English",
+      "level": "Grade 6",
+      "bank": "Grade 6 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "The letter arrived in a blue envelope with no maker's name. It had waited twenty years behind the drawer of an old desk. Drawing it out, I recognised my grandmother's tidy handwriting, though she had never been able to travel to see us. She wrote of the rowan tree outside her kitchen window and how its red berries reminded her of the day my father was born. I read the letter twice before noticing that the date at the top was the very morning she passed away.\n\nWhy is the ending surprising?",
+      "a": [
+        "The letter was dated the day the grandmother died",
+        "The grandmother liked berries",
+        "The letter was in a blue envelope",
+        "The desk was old"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "The narrator notices the date was the morning she passed away, which is unexpected.",
+      "subject": "English",
+      "level": "Grade 6",
+      "bank": "Grade 6 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Should schools use artificial intelligence to grade essays? Supporters argue that an AI can mark a class set of essays in seconds, freeing teachers to plan lessons and help individual students. Critics reply that a machine may miss subtle ideas, originality or the writer's voice. A programme trained on thousands of essays might also reward long or complicated sentences, even when simpler writing is clearer. The technology is improving quickly, but most teachers agree on one rule: students should be able to talk to a person about marks that seem unfair. Perhaps the best use of AI is not to choose the final grade, but to act as an assistant that suggests comments for the teacher to check.\n\nWhat is the author's main point?",
+      "a": [
+        "AI should give final grades without teachers",
+        "AI essay marking is always accurate",
+        "AI should help teachers, not replace their judgement",
+        "Teachers should stop grading essays"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "The last sentence says the best use of AI is as an assistant to the teacher rather than choosing the final grade.",
+      "subject": "English",
+      "level": "Grade 6",
+      "bank": "Grade 6 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Should schools use artificial intelligence to grade essays? Supporters argue that an AI can mark a class set of essays in seconds, freeing teachers to plan lessons and help individual students. Critics reply that a machine may miss subtle ideas, originality or the writer's voice. A programme trained on thousands of essays might also reward long or complicated sentences, even when simpler writing is clearer. The technology is improving quickly, but most teachers agree on one rule: students should be able to talk to a person about marks that seem unfair. Perhaps the best use of AI is not to choose the final grade, but to act as an assistant that suggests comments for the teacher to check.\n\nWhich is a criticism of AI grading mentioned in the passage?",
+      "a": [
+        "It may miss subtle ideas and the writer's voice",
+        "It is too slow for a class set",
+        "It refuses to give any marks",
+        "It only works on mathematics"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "Critics say a machine may miss subtle ideas, originality or the writer's voice.",
+      "subject": "English",
+      "level": "Grade 6",
+      "bank": "Grade 6 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Should schools use artificial intelligence to grade essays? Supporters argue that an AI can mark a class set of essays in seconds, freeing teachers to plan lessons and help individual students. Critics reply that a machine may miss subtle ideas, originality or the writer's voice. A programme trained on thousands of essays might also reward long or complicated sentences, even when simpler writing is clearer. The technology is improving quickly, but most teachers agree on one rule: students should be able to talk to a person about marks that seem unfair. Perhaps the best use of AI is not to choose the final grade, but to act as an assistant that suggests comments for the teacher to check.\n\nWhat does 'subtle' most nearly mean in this passage?",
+      "a": [
+        "Delicate and not obvious",
+        "Very long",
+        "Clearly wrong",
+        "Ordinary and boring"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "Subtle ideas are delicate and not obvious, which is why a machine might miss them.",
+      "subject": "English",
+      "level": "Grade 6",
+      "bank": "Grade 6 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "The root 'dict' in 'predict' means ___.",
+      "a": [
+        "write",
+        "see",
+        "say",
+        "hear"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "Dict means say; to predict is to say beforehand.",
+      "subject": "English",
+      "level": "Grade 6",
+      "bank": "Grade 6 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "The root 'aud' in 'audible' means ___.",
+      "a": [
+        "hear",
+        "write",
+        "see",
+        "speak"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "Aud means hear; audible means able to be heard.",
+      "subject": "English",
+      "level": "Grade 6",
+      "bank": "Grade 6 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "The root 'bene' in 'benefit' means ___.",
+      "a": [
+        "large",
+        "bad",
+        "good",
+        "small"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "Bene means good; a benefit is something good that helps you.",
+      "subject": "English",
+      "level": "Grade 6",
+      "bank": "Grade 6 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Choose the correct pronoun: My brother and ___ went to the library.",
+      "a": [
+        "me",
+        "mine",
+        "my",
+        "I"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "Use I when it is part of the subject performing the action.",
+      "subject": "English",
+      "level": "Grade 6",
+      "bank": "Grade 6 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Choose the correct pronoun: Between you and ___, the secret stays safe.",
+      "a": [
+        "I",
+        "me",
+        "mine",
+        "my"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "After the preposition 'between' use the object pronoun me.",
+      "subject": "English",
+      "level": "Grade 6",
+      "bank": "Grade 6 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Read the sentence: 'The bell rang, and the students left.' What kind of sentence is this?",
+      "a": [
+        "Compound",
+        "Complex",
+        "Imperative",
+        "Simple"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "Two independent clauses joined by 'and' form a compound sentence.",
+      "subject": "English",
+      "level": "Grade 6",
+      "bank": "Grade 6 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Read the sentence: 'Because it was raining, we stayed inside.' What kind of sentence is this?",
+      "a": [
+        "Compound",
+        "Exclamatory",
+        "Simple",
+        "Complex"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "An independent clause plus a dependent clause beginning with 'because' forms a complex sentence.",
+      "subject": "English",
+      "level": "Grade 6",
+      "bank": "Grade 6 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "The word 'slim' has a mostly ___ connotation.",
+      "a": [
+        "Positive",
+        "Unclear",
+        "Negative",
+        "Neutral"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "Slim usually suggests a healthy, attractive shape, so its connotation is positive.",
+      "subject": "English",
+      "level": "Grade 6",
+      "bank": "Grade 6 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "The word 'scrawny' has a mostly ___ connotation.",
+      "a": [
+        "Negative",
+        "Unclear",
+        "Neutral",
+        "Positive"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "Scrawny suggests being too thin in an unattractive way, so its connotation is negative.",
+      "subject": "English",
+      "level": "Grade 6",
+      "bank": "Grade 6 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "The word 'thin' has a ___ connotation.",
+      "a": [
+        "Unclear",
+        "Positive",
+        "Negative",
+        "Neutral"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "Thin simply states a fact without a strong feeling, so it is neutral.",
+      "subject": "English",
+      "level": "Grade 6",
+      "bank": "Grade 6 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Complete the analogy: hot : cold :: day : ___",
+      "a": [
+        "sun",
+        "night",
+        "morning",
+        "noon"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "Hot and cold are opposites; the opposite of day is night.",
+      "subject": "English",
+      "level": "Grade 6",
+      "bank": "Grade 6 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Complete the analogy: author : book :: composer : ___",
+      "a": [
+        "poem",
+        "stage",
+        "music",
+        "paint"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "An author creates a book; a composer creates music.",
+      "subject": "English",
+      "level": "Grade 6",
+      "bank": "Grade 6 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Read the text: 'The school should start an hour later because research shows teenagers learn better with more sleep.' What is the claim?",
+      "a": [
+        "Research shows teenagers learn better",
+        "The school should start an hour later",
+        "Teenagers need more sleep",
+        "Students should wake up earlier"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "The claim is the main point the writer wants to prove: school should start later.",
+      "subject": "English",
+      "level": "Grade 6",
+      "bank": "Grade 6 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which sentence is the best evidence to support the claim that school should start later?",
+      "a": [
+        "A study of 2,000 students found better grades after later start times.",
+        "Many students like to stay up late.",
+        "Some teenagers own mobile phones.",
+        "The school has a large playground."
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "A large study linking later start times to better grades directly supports the claim.",
+      "subject": "English",
+      "level": "Grade 6",
+      "bank": "Grade 6 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "An article explains why recycling helps the environment and asks readers to recycle more. What is the author's purpose?",
+      "a": [
+        "To entertain",
+        "To list facts only",
+        "To tell a personal story",
+        "To persuade"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "The author gives reasons and asks readers to act, so the purpose is to persuade.",
+      "subject": "English",
+      "level": "Grade 6",
+      "bank": "Grade 6 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Read the sentence: 'The detective's explanation was so lucid that everyone understood the case at once.' What does 'lucid' mean?",
+      "a": [
+        "clear",
+        "long",
+        "secret",
+        "confusing"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "If everyone understood at once, the explanation was clear.",
+      "subject": "English",
+      "level": "Grade 6",
+      "bank": "Grade 6 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Read the sentence: 'After weeks without rain, the soil was arid and dusty.' What does 'arid' mean?",
+      "a": [
+        "very wet",
+        "very cold",
+        "very dry",
+        "very rich"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "Weeks without rain and dusty soil show arid means very dry.",
+      "subject": "English",
+      "level": "Grade 6",
+      "bank": "Grade 6 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Read the sentence: 'The timid rabbit hid behind the bush until the dog left.' What does 'timid' mean?",
+      "a": [
+        "shy",
+        "noisy",
+        "fast",
+        "brave"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "Hiding until the dog left shows the rabbit was shy or timid.",
+      "subject": "English",
+      "level": "Grade 6",
+      "bank": "Grade 6 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which sentence uses a semicolon correctly?",
+      "a": [
+        "I wanted to go to the beach however; it rained.",
+        "I wanted to go; to the beach however it rained.",
+        "I wanted to go to the beach, however; it rained.",
+        "I wanted to go to the beach; however, it rained."
+      ],
+      "k": 3,
+      "difficulty": 3,
+      "tip": "A semicolon joins two independent clauses before a conjunctive adverb such as 'however'.",
+      "subject": "English",
+      "level": "Grade 6",
+      "bank": "Grade 6 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which sentence uses a colon correctly?",
+      "a": [
+        "She had: one goal to win the race.",
+        "She had one goal; to win the race.",
+        "She had one goal: to win the race.",
+        "She had one goal, to win: the race."
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "A colon introduces what follows after a complete clause.",
+      "subject": "English",
+      "level": "Grade 6",
+      "bank": "Grade 6 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which sentence is punctuated correctly?",
+      "a": [
+        "\"Why didn't you call me?\" she asked.",
+        "\"Why didn't you call me\"? she asked.",
+        "\"Why didn't you call me?\", she asked.",
+        "Why didn't you call me? \"she asked.\""
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "The question mark belongs inside the quotation marks, and the speaker tag is not part of the quote.",
+      "subject": "English",
+      "level": "Grade 6",
+      "bank": "Grade 6 English",
+      "language": "en-US"
+    }
+  ]
+}

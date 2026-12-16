@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- TV学堂 学习端图标：橙红圆角底 + 白色打开的书 + 琥珀播放键，与旧版蓝色 L 图标明显区分 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#EA580C"
+        android:pathData="M28,6 H80 A22,22 0 0 1 102,28 V80 A22,22 0 0 1 80,102 H28 A22,22 0 0 1 6,80 V28 A22,22 0 0 1 28,6 Z" />
+    <path
+        android:fillColor="#C2410C"
+        android:pathData="M28,6 H54 V102 H28 A22,22 0 0 1 6,80 V28 A22,22 0 0 1 28,6 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,44 L50,50 V78 L20,72 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M58,50 L88,44 V72 L58,78 Z" />
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M46,54 L46,70 L60,62 Z" />
+</vector>

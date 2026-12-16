@@ -1,0 +1,351 @@
+{
+  "name": "Grade 3 Science",
+  "version": 3,
+  "author": "TVXueTang English",
+  "license": "CC BY 4.0",
+  "description": "Living things, materials, forces, Earth and space at Grade 3 level (UK National Curriculum Science KS1/KS2 and NGSS).",
+  "subject": "Science",
+  "level": "Grade 3",
+  "items": [
+    {
+      "type": "single",
+      "q": "Which type of rock forms when melted rock cools and hardens?",
+      "a": [
+        "Soil",
+        "Sedimentary rock",
+        "Igneous rock",
+        "Metamorphic rock"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "Igneous rocks form when magma or lava cools.",
+      "subject": "Science",
+      "level": "Grade 3",
+      "bank": "Grade 3 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "What is soil mostly made of?",
+      "a": [
+        "Only air",
+        "Weathered rock and dead plants and animals",
+        "Only water",
+        "Only sand and plastic"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "Soil is a mixture of broken-down rock and rotted living material.",
+      "subject": "Science",
+      "level": "Grade 3",
+      "bank": "Grade 3 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "What is a fossil?",
+      "a": [
+        "A metal tool",
+        "The remains or trace of a living thing from long ago",
+        "A living animal",
+        "A rock that fell from space"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "Fossils are preserved traces of ancient living things found in rock.",
+      "subject": "Science",
+      "level": "Grade 3",
+      "bank": "Grade 3 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which of these materials does a magnet attract?",
+      "a": [
+        "Wood",
+        "Glass",
+        "Plastic",
+        "Iron"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "Iron is magnetic; plastic, wood and glass are not.",
+      "subject": "Science",
+      "level": "Grade 3",
+      "bank": "Grade 3 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Light travels in ___.",
+      "a": [
+        "straight lines",
+        "spirals",
+        "circles",
+        "curves"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "Light travels in straight lines until it hits something.",
+      "subject": "Science",
+      "level": "Grade 3",
+      "bank": "Grade 3 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "What causes a shadow?",
+      "a": [
+        "Water boiling",
+        "An object blocking light",
+        "Wind blowing",
+        "An object making light"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "A shadow forms when an object blocks light from a source.",
+      "subject": "Science",
+      "level": "Grade 3",
+      "bank": "Grade 3 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "What is the main source of light for Earth during the day?",
+      "a": [
+        "The Moon",
+        "A flashlight",
+        "The Sun",
+        "The North Star"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "The Sun gives Earth its light during the day.",
+      "subject": "Science",
+      "level": "Grade 3",
+      "bank": "Grade 3 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which part of a plant makes food using light?",
+      "a": [
+        "The leaf",
+        "The root",
+        "The flower",
+        "The seed"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "Leaves use light to make food through photosynthesis.",
+      "subject": "Science",
+      "level": "Grade 3",
+      "bank": "Grade 3 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "What does the stem of a plant do?",
+      "a": [
+        "It carries water and food between the roots and leaves",
+        "It catches insects",
+        "It makes seeds",
+        "It absorbs light only"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "The stem supports the plant and transports water and food.",
+      "subject": "Science",
+      "level": "Grade 3",
+      "bank": "Grade 3 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which animal is a carnivore?",
+      "a": [
+        "A rabbit",
+        "A horse",
+        "A lion",
+        "A cow"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "A carnivore eats other animals; lions hunt meat.",
+      "subject": "Science",
+      "level": "Grade 3",
+      "bank": "Grade 3 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which animal has a backbone?",
+      "a": [
+        "A jellyfish",
+        "A snail",
+        "A dog",
+        "A worm"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "A dog is a vertebrate and has a backbone.",
+      "subject": "Science",
+      "level": "Grade 3",
+      "bank": "Grade 3 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "What is a vertebrate?",
+      "a": [
+        "An animal that only lives in water",
+        "An animal with a backbone",
+        "A kind of plant",
+        "An animal without legs"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "Vertebrates are animals with an internal skeleton that includes a backbone.",
+      "subject": "Science",
+      "level": "Grade 3",
+      "bank": "Grade 3 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which force pulls a dropped ball down to the ground?",
+      "a": [
+        "Air pressure",
+        "Gravity",
+        "Friction",
+        "Magnetism"
+      ],
+      "k": 1,
+      "difficulty": 1,
+      "tip": "Gravity pulls objects down towards Earth.",
+      "subject": "Science",
+      "level": "Grade 3",
+      "bank": "Grade 3 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "What happens when you rub a balloon on your hair and hold it near small pieces of paper?",
+      "a": [
+        "It turns the paper into metal",
+        "It pushes the paper away",
+        "It attracts the paper",
+        "It makes the paper wet"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "Rubbing transfers static electricity, which attracts light paper.",
+      "subject": "Science",
+      "level": "Grade 3",
+      "bank": "Grade 3 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Water in a puddle disappears on a sunny day because it ___.",
+      "a": [
+        "freezes",
+        "melts",
+        "condenses",
+        "evaporates"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "The Sun warms the water so it evaporates into the air as vapor.",
+      "subject": "Science",
+      "level": "Grade 3",
+      "bank": "Grade 3 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "When water vapor cools high in the sky, it forms ___.",
+      "a": [
+        "sand",
+        "rock",
+        "fire",
+        "clouds"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "Cooling vapor condenses into tiny water droplets that make clouds.",
+      "subject": "Science",
+      "level": "Grade 3",
+      "bank": "Grade 3 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which action is a push rather than a pull?",
+      "a": [
+        "Pulling a wagon",
+        "Lifting a bucket",
+        "Opening a drawer",
+        "Kicking a ball"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "A kick pushes the ball away from your foot.",
+      "subject": "Science",
+      "level": "Grade 3",
+      "bank": "Grade 3 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which surface creates the most friction when you slide a block across it?",
+      "a": [
+        "Ice",
+        "A carpet",
+        "Wet glass",
+        "Smooth metal"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "Rough surfaces like carpet create more friction than smooth ones.",
+      "subject": "Science",
+      "level": "Grade 3",
+      "bank": "Grade 3 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which body covering helps a bear stay warm?",
+      "a": [
+        "Wet skin",
+        "A hard shell",
+        "Thick fur",
+        "Thin scales"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "Fur traps air and keeps the bear warm.",
+      "subject": "Science",
+      "level": "Grade 3",
+      "bank": "Grade 3 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which part of the human body supports the body and protects organs inside?",
+      "a": [
+        "The hair",
+        "The skin only",
+        "The fingernails",
+        "The skeleton"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "Bones support the body and protect organs such as the heart and brain.",
+      "subject": "Science",
+      "level": "Grade 3",
+      "bank": "Grade 3 Science",
+      "language": "en-US"
+    }
+  ]
+}

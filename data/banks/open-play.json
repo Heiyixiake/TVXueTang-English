@@ -1,0 +1,381 @@
+{
+  "name": "Open Play Examples",
+  "version": 2,
+  "description": "Example bank showing all five question types across several subjects.",
+  "author": "TVXueTang English",
+  "license": "CC BY 4.0",
+  "items": [
+    {
+      "type": "single",
+      "q": "Which number is even?",
+      "a": [
+        "14",
+        "7",
+        "9",
+        "21"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "An even number can be divided by 2 with no remainder; 14 / 2 = 7.",
+      "subject": "Math",
+      "level": "Grade 1",
+      "bank": "Open Play Examples",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "What is 7 x 6?",
+      "a": [
+        "42",
+        "36",
+        "48",
+        "40"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "7 x 6 = 42.",
+      "subject": "Math",
+      "level": "Grade 3",
+      "bank": "Open Play Examples",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which word is a synonym of 'happy'?",
+      "a": [
+        "glad",
+        "angry",
+        "tired",
+        "quiet"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "Glad means the same as happy.",
+      "subject": "English",
+      "level": "Grade 2",
+      "bank": "Open Play Examples",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which sentence is written correctly?",
+      "a": [
+        "She doesn't like spiders.",
+        "She doesnt like spiders.",
+        "She don't like spiders.",
+        "She doesn't likes spiders."
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "Doesn't is the contraction of does not, and the main verb stays in its base form: like.",
+      "subject": "English",
+      "level": "Grade 3",
+      "bank": "Open Play Examples",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which planet is closest to the Sun?",
+      "a": [
+        "Mercury",
+        "Venus",
+        "Earth",
+        "Mars"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "Mercury is the first planet from the Sun.",
+      "subject": "Science",
+      "level": "Grade 4",
+      "bank": "Open Play Examples",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "What gas do plants release during photosynthesis?",
+      "a": [
+        "Oxygen",
+        "Carbon dioxide",
+        "Nitrogen",
+        "Helium"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "Plants take in carbon dioxide and release oxygen during photosynthesis.",
+      "subject": "Science",
+      "level": "Grade 5",
+      "bank": "Open Play Examples",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "What is the capital city of France?",
+      "a": [
+        "Paris",
+        "Lyon",
+        "Marseille",
+        "Rome"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "Paris is the capital of France.",
+      "subject": "Geography",
+      "level": "Grade 4",
+      "bank": "Open Play Examples",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Who was the first President of the United States?",
+      "a": [
+        "George Washington",
+        "Abraham Lincoln",
+        "Thomas Jefferson",
+        "John Adams"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "George Washington became the first US President in 1789.",
+      "subject": "History",
+      "level": "Grade 5",
+      "bank": "Open Play Examples",
+      "language": "en-US"
+    },
+    {
+      "type": "multiple",
+      "q": "Which of these numbers are multiples of 5?",
+      "a": [
+        "10",
+        "15",
+        "20",
+        "23",
+        "32",
+        "37"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "difficulty": 2,
+      "tip": "Multiples of 5 end in 0 or 5: 10, 15 and 20 all do.",
+      "subject": "Math",
+      "level": "Grade 3",
+      "bank": "Open Play Examples",
+      "language": "en-US"
+    },
+    {
+      "type": "multiple",
+      "q": "Which of these animals are mammals?",
+      "a": [
+        "Whale",
+        "Bat",
+        "Dolphin",
+        "Shark",
+        "Penguin",
+        "Frog"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "difficulty": 2,
+      "tip": "Whales, bats and dolphins have hair or fur and feed their young milk, so they are mammals.",
+      "subject": "Science",
+      "level": "Grade 4",
+      "bank": "Open Play Examples",
+      "language": "en-US"
+    },
+    {
+      "type": "multiple",
+      "q": "Which of these words are nouns?",
+      "a": [
+        "table",
+        "garden",
+        "book",
+        "quickly",
+        "run",
+        "happy"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "difficulty": 1,
+      "tip": "A noun names a person, place or thing: table, garden and book are nouns.",
+      "subject": "English",
+      "level": "Grade 2",
+      "bank": "Open Play Examples",
+      "language": "en-US"
+    },
+    {
+      "type": "multiple",
+      "q": "Which of these are continents?",
+      "a": [
+        "Africa",
+        "Asia",
+        "Europe",
+        "Spain",
+        "Paris",
+        "Brazil"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "difficulty": 2,
+      "tip": "Africa, Asia and Europe are continents; Spain and Brazil are countries and Paris is a city.",
+      "subject": "Geography",
+      "level": "Grade 4",
+      "bank": "Open Play Examples",
+      "language": "en-US"
+    },
+    {
+      "type": "boolean",
+      "q": "The Sun is a star.",
+      "k": 0,
+      "difficulty": 1,
+      "tip": "The Sun is the star at the centre of our Solar System.",
+      "subject": "Science",
+      "level": "Grade 2",
+      "bank": "Open Play Examples",
+      "language": "en-US"
+    },
+    {
+      "type": "boolean",
+      "q": "Water boils at 100 degrees Celsius at sea level.",
+      "k": 0,
+      "difficulty": 2,
+      "tip": "At normal sea-level air pressure, water boils at 100 degrees Celsius.",
+      "subject": "Science",
+      "level": "Grade 4",
+      "bank": "Open Play Examples",
+      "language": "en-US"
+    },
+    {
+      "type": "boolean",
+      "q": "A triangle has four sides.",
+      "k": 1,
+      "difficulty": 1,
+      "tip": "A triangle has three sides, not four.",
+      "subject": "Math",
+      "level": "Grade 1",
+      "bank": "Open Play Examples",
+      "language": "en-US"
+    },
+    {
+      "type": "boolean",
+      "q": "The Nile is the longest river in the world.",
+      "k": 0,
+      "difficulty": 2,
+      "tip": "The Nile, flowing through north-east Africa, is generally considered the longest river on Earth.",
+      "subject": "Geography",
+      "level": "Grade 5",
+      "bank": "Open Play Examples",
+      "language": "en-US"
+    },
+    {
+      "type": "text",
+      "q": "7 + 8 = ___",
+      "answers": [
+        "15"
+      ],
+      "difficulty": 1,
+      "tip": "7 + 8 = 15.",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Open Play Examples",
+      "language": "en-US"
+    },
+    {
+      "type": "text",
+      "q": "The chemical formula for water is ___.",
+      "answers": [
+        "H2O"
+      ],
+      "difficulty": 2,
+      "tip": "A water molecule has two hydrogen atoms and one oxygen atom: H2O.",
+      "subject": "Science",
+      "level": "Grade 5",
+      "bank": "Open Play Examples",
+      "language": "en-US"
+    },
+    {
+      "type": "text",
+      "q": "The capital of Japan is ___.",
+      "answers": [
+        "Tokyo"
+      ],
+      "difficulty": 1,
+      "tip": "Tokyo is the capital city of Japan.",
+      "subject": "Geography",
+      "level": "Grade 3",
+      "bank": "Open Play Examples",
+      "language": "en-US"
+    },
+    {
+      "type": "text",
+      "q": "Write the plural of 'child': ___",
+      "answers": [
+        "children"
+      ],
+      "difficulty": 1,
+      "tip": "The irregular plural of child is children.",
+      "subject": "English",
+      "level": "Grade 2",
+      "bank": "Open Play Examples",
+      "language": "en-US"
+    },
+    {
+      "type": "subjective",
+      "q": "Explain how to add 1/2 and 1/4. Write your answer as a fraction.",
+      "modelAnswer": "First write 1/2 as 2/4 so both fractions have the same denominator. Then 2/4 + 1/4 = 3/4.",
+      "rubric": "1 point for using a common denominator of 4; 1 point for the correct sum 3/4.",
+      "difficulty": 3,
+      "tip": "To add fractions, make the denominators the same first.",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Open Play Examples",
+      "language": "en-US"
+    },
+    {
+      "type": "subjective",
+      "q": "In one or two sentences, explain why a story character might change from afraid to brave.",
+      "modelAnswer": "A character might become brave after facing a fear, learning from a friend or succeeding at a small challenge.",
+      "rubric": "Must give a believable reason connected to events in the story; complete sentences expected.",
+      "difficulty": 3,
+      "tip": "Think about what event could change how the character feels.",
+      "subject": "English",
+      "level": "Grade 4",
+      "bank": "Open Play Examples",
+      "language": "en-US"
+    },
+    {
+      "type": "subjective",
+      "q": "Explain why ice floats on liquid water.",
+      "modelAnswer": "Water expands and becomes less dense when it freezes, so solid ice floats on denser liquid water.",
+      "rubric": "Must mention that ice is less dense than water or that water expands when freezing.",
+      "difficulty": 3,
+      "tip": "Compare the density of ice and liquid water.",
+      "subject": "Science",
+      "level": "Grade 5",
+      "bank": "Open Play Examples",
+      "language": "en-US"
+    },
+    {
+      "type": "subjective",
+      "q": "Describe two differences between a city and a village.",
+      "modelAnswer": "A city is larger and has many more people than a village. A city usually has more services, such as hospitals, museums and public transport, while a village has fewer buildings and more open land nearby.",
+      "rubric": "Two clear, accurate differences; full sentences.",
+      "difficulty": 2,
+      "tip": "Think about size, population and services.",
+      "subject": "Geography",
+      "level": "Grade 3",
+      "bank": "Open Play Examples",
+      "language": "en-US"
+    }
+  ]
+}

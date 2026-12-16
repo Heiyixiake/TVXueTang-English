@@ -1,0 +1,754 @@
+{
+  "name": "Grade 6 Math",
+  "version": 3,
+  "author": "TVXueTang English",
+  "license": "CC BY 4.0",
+  "description": "Ratios and rates, percentages, fraction division, negative numbers, expressions and equations, area and statistics (Common Core 6.RP, 6.NS, 6.EE, 6.G, 6.SP and UK KS2/KS3 Maths).",
+  "subject": "Math",
+  "level": "Grade 6",
+  "items": [
+    {
+      "type": "single",
+      "q": "The ratio of boys to girls is 2:3. If there are 8 boys, how many girls are there?",
+      "a": [
+        "12",
+        "13",
+        "15",
+        "8"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "Each part is 4 students: boys 2 x 4 = 8; girls 3 x 4 = 12.",
+      "subject": "Math",
+      "level": "Grade 6",
+      "bank": "Grade 6 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "The ratio of boys to girls is 3:5. If there are 9 boys, how many girls are there?",
+      "a": [
+        "9",
+        "16",
+        "15",
+        "20"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "Each part is 3 students: boys 3 x 3 = 9; girls 5 x 3 = 15.",
+      "subject": "Math",
+      "level": "Grade 6",
+      "bank": "Grade 6 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "The ratio of boys to girls is 1:4. If there are 5 boys, how many girls are there?",
+      "a": [
+        "21",
+        "24",
+        "5",
+        "20"
+      ],
+      "k": 3,
+      "difficulty": 3,
+      "tip": "Each part is 5 students: boys 1 x 5 = 5; girls 4 x 5 = 20.",
+      "subject": "Math",
+      "level": "Grade 6",
+      "bank": "Grade 6 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "The ratio of boys to girls is 4:5. If there are 8 boys, how many girls are there?",
+      "a": [
+        "10",
+        "8",
+        "15",
+        "11"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "Each part is 2 students: boys 4 x 2 = 8; girls 5 x 2 = 10.",
+      "subject": "Math",
+      "level": "Grade 6",
+      "bank": "Grade 6 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "A car travels 150 km in 3 hours. What is its speed in kilometres per hour?",
+      "a": [
+        "50",
+        "45",
+        "30",
+        "60"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "Unit rate = 150 / 3 = 50 km per hour.",
+      "subject": "Math",
+      "level": "Grade 6",
+      "bank": "Grade 6 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "If 4 notebooks cost $6, how much do 8 notebooks cost?",
+      "a": [
+        "$12",
+        "$14",
+        "$24",
+        "$10"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "8 notebooks is twice as many, so the cost doubles: 2 x $6 = $12.",
+      "subject": "Math",
+      "level": "Grade 6",
+      "bank": "Grade 6 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "What is 25% of 80?",
+      "a": [
+        "20",
+        "40",
+        "25",
+        "15"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "25% = 1/4, and 80 / 4 = 20.",
+      "subject": "Math",
+      "level": "Grade 6",
+      "bank": "Grade 6 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "What is 10% of 250?",
+      "a": [
+        "50",
+        "10",
+        "25",
+        "2.5"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "10% means dividing by 10: 250 / 10 = 25.",
+      "subject": "Math",
+      "level": "Grade 6",
+      "bank": "Grade 6 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "What is 50% of 46?",
+      "a": [
+        "46",
+        "32",
+        "12",
+        "23"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "50% is one half: 46 / 2 = 23.",
+      "subject": "Math",
+      "level": "Grade 6",
+      "bank": "Grade 6 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Write 0.75 as a percentage.",
+      "a": [
+        "0.75%",
+        "75%",
+        "7.5%",
+        "3/4%"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "0.75 x 100 = 75%.",
+      "subject": "Math",
+      "level": "Grade 6",
+      "bank": "Grade 6 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Write 3/5 as a percentage.",
+      "a": [
+        "35%",
+        "60%",
+        "15%",
+        "53%"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "3/5 = 0.6 = 60%.",
+      "subject": "Math",
+      "level": "Grade 6",
+      "bank": "Grade 6 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "1/2 / 4 = ?",
+      "a": [
+        "1/8",
+        "1/4",
+        "9/8",
+        "1/9"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "Dividing by 4 is the same as multiplying by 1/4: 1/2 x 1/4 = 1/8.",
+      "subject": "Math",
+      "level": "Grade 6",
+      "bank": "Grade 6 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "1/3 / 6 = ?",
+      "a": [
+        "1/9",
+        "1/18",
+        "19/18",
+        "1/19"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "Dividing by 6 is the same as multiplying by 1/6: 1/3 x 1/6 = 1/18.",
+      "subject": "Math",
+      "level": "Grade 6",
+      "bank": "Grade 6 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "2/3 / 4 = ?",
+      "a": [
+        "1/7",
+        "7/6",
+        "1/6",
+        "1/3"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "Dividing by 4 is the same as multiplying by 1/4: 2/3 x 1/4 = 1/6.",
+      "subject": "Math",
+      "level": "Grade 6",
+      "bank": "Grade 6 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "How many 1/2-cup servings are in 3 cups?",
+      "a": [
+        "9",
+        "6",
+        "3",
+        "1.5"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "3 / (1/2) = 3 x 2 = 6 servings.",
+      "subject": "Math",
+      "level": "Grade 6",
+      "bank": "Grade 6 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which integer is greater: -3 or -7?",
+      "a": [
+        "They are equal",
+        "They cannot be compared",
+        "-3",
+        "-7"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "On a number line -3 is to the right of -7, so -3 > -7.",
+      "subject": "Math",
+      "level": "Grade 6",
+      "bank": "Grade 6 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "What is |-9|?",
+      "a": [
+        "0",
+        "1",
+        "9",
+        "-9"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "Absolute value is the distance from 0, so |-9| = 9.",
+      "subject": "Math",
+      "level": "Grade 6",
+      "bank": "Grade 6 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "-5 + 8 = ?",
+      "a": [
+        "3",
+        "-13",
+        "-3",
+        "13"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "Start at -5 and move 8 steps right: 3.",
+      "subject": "Math",
+      "level": "Grade 6",
+      "bank": "Grade 6 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Evaluate 4x + 3 when x = 5.",
+      "a": [
+        "20",
+        "18",
+        "35",
+        "23"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "4 x 5 + 3 = 20 + 3 = 23.",
+      "subject": "Math",
+      "level": "Grade 6",
+      "bank": "Grade 6 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Solve for x: x + 7 = 15",
+      "a": [
+        "8",
+        "7",
+        "9",
+        "22"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "Subtract 7 from both sides: x = 15 - 7 = 8.",
+      "subject": "Math",
+      "level": "Grade 6",
+      "bank": "Grade 6 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Solve for x: 5x = 35",
+      "a": [
+        "6",
+        "30",
+        "7",
+        "40"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "Divide both sides by 5: x = 35 / 5 = 7.",
+      "subject": "Math",
+      "level": "Grade 6",
+      "bank": "Grade 6 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "What is the greatest common factor of 12 and 18?",
+      "a": [
+        "6",
+        "3",
+        "36",
+        "2"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "The factors of 12 and 18 shared are 1, 2, 3, 6; the greatest is 6.",
+      "subject": "Math",
+      "level": "Grade 6",
+      "bank": "Grade 6 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "What is the least common multiple of 4 and 6?",
+      "a": [
+        "10",
+        "6",
+        "12",
+        "24"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "Multiples of 6: 6, 12... and 12 is also a multiple of 4.",
+      "subject": "Math",
+      "level": "Grade 6",
+      "bank": "Grade 6 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "What is the area of a triangle with base 10 cm and height 6 cm?",
+      "a": [
+        "60",
+        "15",
+        "30",
+        "16"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "Area of a triangle = (base x height) / 2 = (10 x 6) / 2 = 30 square cm.",
+      "subject": "Math",
+      "level": "Grade 6",
+      "bank": "Grade 6 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "What is the area of a parallelogram with base 8 cm and height 5 cm?",
+      "a": [
+        "20",
+        "26",
+        "13",
+        "40"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "Area = base x height = 8 x 5 = 40 square cm.",
+      "subject": "Math",
+      "level": "Grade 6",
+      "bank": "Grade 6 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "A cube has sides of 3 cm. What is its volume?",
+      "a": [
+        "12",
+        "27",
+        "18",
+        "9"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "Volume = 3 x 3 x 3 = 27 cubic cm.",
+      "subject": "Math",
+      "level": "Grade 6",
+      "bank": "Grade 6 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Find the mean of 4, 8, 6, 10, 12.",
+      "a": [
+        "9",
+        "10",
+        "8",
+        "7"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "Add the numbers: 40. Divide by 5: 40 / 5 = 8.",
+      "subject": "Math",
+      "level": "Grade 6",
+      "bank": "Grade 6 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Find the median of 3, 9, 5, 7, 11.",
+      "a": [
+        "7",
+        "6",
+        "5",
+        "9"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "Ordered: 3, 5, 7, 9, 11. The middle value is 7.",
+      "subject": "Math",
+      "level": "Grade 6",
+      "bank": "Grade 6 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Find the range of 12, 5, 19, 8, 15.",
+      "a": [
+        "14",
+        "7",
+        "19",
+        "15"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "Range = largest - smallest = 19 - 5 = 14.",
+      "subject": "Math",
+      "level": "Grade 6",
+      "bank": "Grade 6 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Point A is at (-2, 3). If you reflect it across the x-axis, what are the new coordinates?",
+      "a": [
+        "(-2, 3)",
+        "(2, -3)",
+        "(-2, -3)",
+        "(2, 3)"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "Reflecting across the x-axis changes the sign of the y-coordinate.",
+      "subject": "Math",
+      "level": "Grade 6",
+      "bank": "Grade 6 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "boolean",
+      "q": "The absolute value of any number is always positive or zero.",
+      "k": 0,
+      "difficulty": 2,
+      "tip": "Absolute value is distance from 0, so it is never negative.",
+      "subject": "Math",
+      "level": "Grade 6",
+      "bank": "Grade 6 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "boolean",
+      "q": "A ratio of 2:3 is the same as the fraction 2/3.",
+      "k": 0,
+      "difficulty": 2,
+      "tip": "A ratio of two quantities a:b can be written as the fraction a/b.",
+      "subject": "Math",
+      "level": "Grade 6",
+      "bank": "Grade 6 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "text",
+      "q": "15% of 200 = ___",
+      "answers": [
+        "30"
+      ],
+      "difficulty": 2,
+      "tip": "10% of 200 = 20 and 5% = 10, so 15% = 30.",
+      "subject": "Math",
+      "level": "Grade 6",
+      "bank": "Grade 6 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "A jacket costs $80 and is on sale for 25% off. What is the sale price?",
+      "a": [
+        "$75",
+        "$55",
+        "$20",
+        "$60"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "25% of $80 = $20, so $80 - $20 = $60.",
+      "subject": "Math",
+      "level": "Grade 6",
+      "bank": "Grade 6 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "A class has 20 students. 12 are girls. What percentage are girls?",
+      "a": [
+        "40%",
+        "12%",
+        "60%",
+        "20%"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "12/20 = 60/100 = 60%.",
+      "subject": "Math",
+      "level": "Grade 6",
+      "bank": "Grade 6 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "If 3 pens cost $1.50, what is the cost of 1 pen?",
+      "a": [
+        "$0.50",
+        "$0.30",
+        "$1.00",
+        "$0.45"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "$1.50 / 3 = $0.50 per pen.",
+      "subject": "Math",
+      "level": "Grade 6",
+      "bank": "Grade 6 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "A recipe uses 2 cups of flour for 12 cookies. How much flour is needed for 36 cookies?",
+      "a": [
+        "8 cups",
+        "6 cups",
+        "4 cups",
+        "3 cups"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "36 cookies is 3 times 12, so 3 x 2 = 6 cups.",
+      "subject": "Math",
+      "level": "Grade 6",
+      "bank": "Grade 6 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "2/3 / 4 = ?",
+      "a": [
+        "1/3",
+        "8/3",
+        "2/12",
+        "1/6"
+      ],
+      "k": 3,
+      "difficulty": 3,
+      "tip": "2/3 x 1/4 = 2/12 = 1/6.",
+      "subject": "Math",
+      "level": "Grade 6",
+      "bank": "Grade 6 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "How many 3/4-cup servings are in 3 cups?",
+      "a": [
+        "9",
+        "4",
+        "2",
+        "3"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "3 / (3/4) = 3 x (4/3) = 4 servings.",
+      "subject": "Math",
+      "level": "Grade 6",
+      "bank": "Grade 6 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which integer is smaller: -8 or -2?",
+      "a": [
+        "-8",
+        "They are equal",
+        "They cannot be compared",
+        "-2"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "On a number line -8 is to the left of -2, so -8 < -2.",
+      "subject": "Math",
+      "level": "Grade 6",
+      "bank": "Grade 6 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "-6 + 2 = ?",
+      "a": [
+        "8",
+        "4",
+        "-4",
+        "-8"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "Start at -6 and move 2 steps right: -4.",
+      "subject": "Math",
+      "level": "Grade 6",
+      "bank": "Grade 6 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Evaluate 2x + 5 when x = 6.",
+      "a": [
+        "22",
+        "12",
+        "15",
+        "17"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "2 x 6 + 5 = 12 + 5 = 17.",
+      "subject": "Math",
+      "level": "Grade 6",
+      "bank": "Grade 6 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Solve for x: 3x = 21",
+      "a": [
+        "18",
+        "6",
+        "24",
+        "7"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "Divide both sides by 3: x = 21 / 3 = 7.",
+      "subject": "Math",
+      "level": "Grade 6",
+      "bank": "Grade 6 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Find the mode of 2, 4, 4, 6, 9.",
+      "a": [
+        "4",
+        "6",
+        "2",
+        "5"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "The mode is the value that appears most often: 4 appears twice.",
+      "subject": "Math",
+      "level": "Grade 6",
+      "bank": "Grade 6 Math",
+      "language": "en-US"
+    },
+    {
+      "type": "boolean",
+      "q": "A ratio of 1:2 is the same as the fraction 1/2.",
+      "k": 0,
+      "difficulty": 2,
+      "tip": "A ratio of 1:2 can be written as the fraction 1/2.",
+      "subject": "Math",
+      "level": "Grade 6",
+      "bank": "Grade 6 Math",
+      "language": "en-US"
+    }
+  ]
+}

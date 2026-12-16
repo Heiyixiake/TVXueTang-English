@@ -1,0 +1,351 @@
+{
+  "name": "Grade 6 Science",
+  "version": 3,
+  "author": "TVXueTang English",
+  "license": "CC BY 4.0",
+  "description": "Living things, materials, forces, Earth and space at Grade 6 level (UK National Curriculum Science KS1/KS2 and NGSS).",
+  "subject": "Science",
+  "level": "Grade 6",
+  "items": [
+    {
+      "type": "single",
+      "q": "What is the basic building block of all living things?",
+      "a": [
+        "Organs",
+        "Water",
+        "Cells",
+        "Bones"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "All living organisms are made of cells.",
+      "subject": "Science",
+      "level": "Grade 6",
+      "bank": "Grade 6 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which structure is found in plant cells but not in animal cells?",
+      "a": [
+        "Cell wall",
+        "Nucleus",
+        "Cell membrane",
+        "Cytoplasm"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "Plant cells have a rigid cell wall; animal cells do not.",
+      "subject": "Science",
+      "level": "Grade 6",
+      "bank": "Grade 6 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which part of a cell controls its activities?",
+      "a": [
+        "The cell membrane",
+        "The cell wall",
+        "The cytoplasm",
+        "The nucleus"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "The nucleus contains genetic material and directs the cell's activities.",
+      "subject": "Science",
+      "level": "Grade 6",
+      "bank": "Grade 6 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which group of animals has dry scaly skin, lays eggs and is cold-blooded?",
+      "a": [
+        "Fish",
+        "Mammals",
+        "Birds",
+        "Reptiles"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "Reptiles such as lizards and snakes have scaly skin and are cold-blooded.",
+      "subject": "Science",
+      "level": "Grade 6",
+      "bank": "Grade 6 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which group includes frogs and toads?",
+      "a": [
+        "Mammals",
+        "Fish",
+        "Amphibians",
+        "Reptiles"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "Frogs and toads are amphibians; they have moist skin and live partly on land and in water.",
+      "subject": "Science",
+      "level": "Grade 6",
+      "bank": "Grade 6 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which of these is a microorganism?",
+      "a": [
+        "A mushroom",
+        "A mouse",
+        "An oak tree",
+        "A bacterium"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "Bacteria are microscopic single-celled organisms.",
+      "subject": "Science",
+      "level": "Grade 6",
+      "bank": "Grade 6 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "What keeps the planets in orbit around the Sun?",
+      "a": [
+        "Gravity",
+        "Friction",
+        "Magnetism",
+        "Electricity"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "The Sun's gravity pulls planets towards it and keeps them in orbit.",
+      "subject": "Science",
+      "level": "Grade 6",
+      "bank": "Grade 6 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which rock type forms when layers of sediment are pressed together?",
+      "a": [
+        "Metamorphic rock",
+        "Sedimentary rock",
+        "Magma",
+        "Igneous rock"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "Sedimentary rocks form from compressed layers of sand, mud or shells.",
+      "subject": "Science",
+      "level": "Grade 6",
+      "bank": "Grade 6 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which process moves water from Earth's surface into the atmosphere?",
+      "a": [
+        "Condensation",
+        "Precipitation",
+        "Collection",
+        "Evaporation"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "Evaporation turns liquid water into vapor that rises into the air.",
+      "subject": "Science",
+      "level": "Grade 6",
+      "bank": "Grade 6 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Light bending as it passes from air into water is called ___.",
+      "a": [
+        "reflection",
+        "absorption",
+        "refraction",
+        "radiation"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "Refraction is the bending of light when it enters a new material.",
+      "subject": "Science",
+      "level": "Grade 6",
+      "bank": "Grade 6 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which part of the eye controls how much light enters?",
+      "a": [
+        "The lens",
+        "The optic nerve",
+        "The iris",
+        "The retina"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "The iris is a ring of muscle that controls the size of the pupil.",
+      "subject": "Science",
+      "level": "Grade 6",
+      "bank": "Grade 6 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which surface reflects light most clearly?",
+      "a": [
+        "Black paper",
+        "A dark wall",
+        "A mirror",
+        "A sponge"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "A smooth, shiny mirror reflects light in an orderly way.",
+      "subject": "Science",
+      "level": "Grade 6",
+      "bank": "Grade 6 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which circuit component provides energy?",
+      "a": [
+        "A cell",
+        "A switch",
+        "A bulb",
+        "A wire"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "A cell or battery pushes electrical current around the circuit.",
+      "subject": "Science",
+      "level": "Grade 6",
+      "bank": "Grade 6 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "In a series circuit, what happens to the other bulbs if one bulb breaks?",
+      "a": [
+        "They turn into batteries",
+        "They go out",
+        "They stay on",
+        "They get brighter"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "A series circuit has only one path, so a break stops the current everywhere.",
+      "subject": "Science",
+      "level": "Grade 6",
+      "bank": "Grade 6 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which of these is an inherited characteristic in humans?",
+      "a": [
+        "Eye colour",
+        "A haircut style",
+        "A favourite song",
+        "A learned language"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "Eye colour is passed from parents to children through genes.",
+      "subject": "Science",
+      "level": "Grade 6",
+      "bank": "Grade 6 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which feature helps a camel live in a hot desert?",
+      "a": [
+        "Wings for flying",
+        "A hard shell for protection",
+        "A fat-filled hump that stores energy",
+        "Gills for breathing underwater"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "The camel's hump stores fat that can be used for energy when food is scarce.",
+      "subject": "Science",
+      "level": "Grade 6",
+      "bank": "Grade 6 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which gas is released by burning fossil fuels and contributes to global warming?",
+      "a": [
+        "Helium",
+        "Carbon dioxide",
+        "Oxygen",
+        "Nitrogen"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "Burning coal, oil and gas releases carbon dioxide, a greenhouse gas.",
+      "subject": "Science",
+      "level": "Grade 6",
+      "bank": "Grade 6 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "In a balanced diet, which nutrient group is the main source of quick energy?",
+      "a": [
+        "Minerals",
+        "Vitamins",
+        "Carbohydrates",
+        "Fibre"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "Carbohydrates such as bread, rice and pasta give the body quick energy.",
+      "subject": "Science",
+      "level": "Grade 6",
+      "bank": "Grade 6 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "How does the Sun's energy reach Earth?",
+      "a": [
+        "By conduction through the air",
+        "By radiation across space",
+        "By sound waves",
+        "By convection through space"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "Energy travels from the Sun through the vacuum of space as electromagnetic radiation.",
+      "subject": "Science",
+      "level": "Grade 6",
+      "bank": "Grade 6 Science",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which action makes an experiment more reliable?",
+      "a": [
+        "Guessing the result",
+        "Changing several variables at once",
+        "Repeating the experiment and taking an average",
+        "Running the test once only"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "Repeating measurements reduces the effect of random errors.",
+      "subject": "Science",
+      "level": "Grade 6",
+      "bank": "Grade 6 Science",
+      "language": "en-US"
+    }
+  ]
+}

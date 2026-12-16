@@ -1,0 +1,521 @@
+{
+  "name": "Grade 2 English",
+  "version": 3,
+  "author": "TVXueTang English",
+  "license": "CC BY 4.0",
+  "description": "Reading comprehension, vocabulary, grammar and spelling at Grade 2 level (US Common Core ELA and UK National Curriculum English).",
+  "subject": "English",
+  "level": "Grade 2",
+  "items": [
+    {
+      "type": "single",
+      "q": "Honeybees live together in a hive. Each hive has one queen bee. Worker bees collect nectar from flowers. They carry it back to the hive and turn it into honey. Bees also help plants by moving pollen from flower to flower.\n\nWhere do honeybees live?",
+      "a": [
+        "In a hive",
+        "In a cave",
+        "In a river",
+        "In a web"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "The first sentence says honeybees live together in a hive.",
+      "subject": "English",
+      "level": "Grade 2",
+      "bank": "Grade 2 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Honeybees live together in a hive. Each hive has one queen bee. Worker bees collect nectar from flowers. They carry it back to the hive and turn it into honey. Bees also help plants by moving pollen from flower to flower.\n\nWhat do worker bees collect from flowers?",
+      "a": [
+        "Honey",
+        "Water",
+        "Nectar",
+        "Leaves"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "The passage says worker bees collect nectar from flowers.",
+      "subject": "English",
+      "level": "Grade 2",
+      "bank": "Grade 2 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Honeybees live together in a hive. Each hive has one queen bee. Worker bees collect nectar from flowers. They carry it back to the hive and turn it into honey. Bees also help plants by moving pollen from flower to flower.\n\nHow do bees help plants?",
+      "a": [
+        "By eating leaves",
+        "By giving water",
+        "By moving pollen",
+        "By digging soil"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "The last sentence says bees help plants by moving pollen from flower to flower.",
+      "subject": "English",
+      "level": "Grade 2",
+      "bank": "Grade 2 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "On Saturday, Omar and his dad planted tomato seeds. Every day Omar watered the pot. After one week, two tiny green shoots appeared. By the end of the month, the plants were taller than Omar's cup. Omar picked his first red tomato in the summer.\n\nWhen did the green shoots appear?",
+      "a": [
+        "In the summer",
+        "After one day",
+        "After one week",
+        "After one month"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "The passage says: 'After one week, two tiny green shoots appeared.'",
+      "subject": "English",
+      "level": "Grade 2",
+      "bank": "Grade 2 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "On Saturday, Omar and his dad planted tomato seeds. Every day Omar watered the pot. After one week, two tiny green shoots appeared. By the end of the month, the plants were taller than Omar's cup. Omar picked his first red tomato in the summer.\n\nWho helped Omar plant the seeds?",
+      "a": [
+        "His sister",
+        "His dad",
+        "His teacher",
+        "His mum"
+      ],
+      "k": 1,
+      "difficulty": 1,
+      "tip": "The first sentence says Omar and his dad planted the seeds.",
+      "subject": "English",
+      "level": "Grade 2",
+      "bank": "Grade 2 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "On Saturday, Omar and his dad planted tomato seeds. Every day Omar watered the pot. After one week, two tiny green shoots appeared. By the end of the month, the plants were taller than Omar's cup. Omar picked his first red tomato in the summer.\n\nWhat did Omar do every day?",
+      "a": [
+        "Pulled out shoots",
+        "Picked tomatoes",
+        "Watered the pot",
+        "Moved the pot"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "The second sentence says every day Omar watered the pot.",
+      "subject": "English",
+      "level": "Grade 2",
+      "bank": "Grade 2 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "The Moon has no light of its own. We see the Moon because sunlight bounces off it. The Moon travels around the Earth. It takes about four weeks to make one full trip around Earth. As it moves, we see different amounts of its bright side. We call these the phases of the Moon.\n\nWhy can we see the Moon?",
+      "a": [
+        "Sunlight bounces off it",
+        "Stars shine on it",
+        "It is close to the Sun",
+        "It makes its own light"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "The passage says sunlight bounces off the Moon.",
+      "subject": "English",
+      "level": "Grade 2",
+      "bank": "Grade 2 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "The Moon has no light of its own. We see the Moon because sunlight bounces off it. The Moon travels around the Earth. It takes about four weeks to make one full trip around Earth. As it moves, we see different amounts of its bright side. We call these the phases of the Moon.\n\nHow long does the Moon take to travel around Earth?",
+      "a": [
+        "About one day",
+        "About four days",
+        "About four weeks",
+        "About one year"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "The passage says it takes about four weeks for one full trip.",
+      "subject": "English",
+      "level": "Grade 2",
+      "bank": "Grade 2 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "The Moon has no light of its own. We see the Moon because sunlight bounces off it. The Moon travels around the Earth. It takes about four weeks to make one full trip around Earth. As it moves, we see different amounts of its bright side. We call these the phases of the Moon.\n\nWhat do we call the different amounts of the Moon's bright side that we see?",
+      "a": [
+        "Phases of the Moon",
+        "Orbits",
+        "Seasons",
+        "Craters"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "The last sentence names them the phases of the Moon.",
+      "subject": "English",
+      "level": "Grade 2",
+      "bank": "Grade 2 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "One child, two ___.",
+      "a": [
+        "childes",
+        "children",
+        "childrens",
+        "childs"
+      ],
+      "k": 1,
+      "difficulty": 1,
+      "tip": "The plural of child is children; it does not take -s.",
+      "subject": "English",
+      "level": "Grade 2",
+      "bank": "Grade 2 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "One mouse, two ___.",
+      "a": [
+        "mices",
+        "mice",
+        "mouses",
+        "mouse"
+      ],
+      "k": 1,
+      "difficulty": 1,
+      "tip": "The irregular plural of mouse is mice.",
+      "subject": "English",
+      "level": "Grade 2",
+      "bank": "Grade 2 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "One tooth, two ___.",
+      "a": [
+        "toothes",
+        "teeths",
+        "tooths",
+        "teeth"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "The irregular plural of tooth is teeth.",
+      "subject": "English",
+      "level": "Grade 2",
+      "bank": "Grade 2 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Yesterday I ___ to the park.",
+      "a": [
+        "walks",
+        "walk",
+        "walking",
+        "walked"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "Use the past tense walked for something that happened yesterday.",
+      "subject": "English",
+      "level": "Grade 2",
+      "bank": "Grade 2 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Last night we ___ a film.",
+      "a": [
+        "watching",
+        "watches",
+        "watched",
+        "watch"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "Last night needs the past tense watched.",
+      "subject": "English",
+      "level": "Grade 2",
+      "bank": "Grade 2 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Yesterday she ___ to school.",
+      "a": [
+        "goes",
+        "goed",
+        "went",
+        "go"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "The past tense of go is the irregular verb went.",
+      "subject": "English",
+      "level": "Grade 2",
+      "bank": "Grade 2 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which contraction means 'do not'?",
+      "a": [
+        "don't",
+        "doesn't",
+        "dotn't",
+        "donot"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "Do not shortens to don't, with the apostrophe where the o is left out.",
+      "subject": "English",
+      "level": "Grade 2",
+      "bank": "Grade 2 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which contraction means 'can not'?",
+      "a": [
+        "cannt",
+        "cannot't",
+        "cant",
+        "can't"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "Can not shortens to can't.",
+      "subject": "English",
+      "level": "Grade 2",
+      "bank": "Grade 2 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which contraction means 'it is'?",
+      "a": [
+        "it's",
+        "it is't",
+        "its",
+        "its'"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "It is shortens to it's, with an apostrophe.",
+      "subject": "English",
+      "level": "Grade 2",
+      "bank": "Grade 2 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which word means the same as 'happy'?",
+      "a": [
+        "Tired",
+        "Glad",
+        "Hungry",
+        "Angry"
+      ],
+      "k": 1,
+      "difficulty": 1,
+      "tip": "Glad means happy.",
+      "subject": "English",
+      "level": "Grade 2",
+      "bank": "Grade 2 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which word means the same as 'big'?",
+      "a": [
+        "Soft",
+        "Thin",
+        "Tiny",
+        "Large"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "Large means big.",
+      "subject": "English",
+      "level": "Grade 2",
+      "bank": "Grade 2 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which word means the same as 'quick'?",
+      "a": [
+        "Quiet",
+        "Fast",
+        "Late",
+        "Slow"
+      ],
+      "k": 1,
+      "difficulty": 1,
+      "tip": "Fast means quick.",
+      "subject": "English",
+      "level": "Grade 2",
+      "bank": "Grade 2 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which word is the opposite of 'open'?",
+      "a": [
+        "Inside",
+        "Begin",
+        "Closed",
+        "Opened"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "Closed is the opposite of open.",
+      "subject": "English",
+      "level": "Grade 2",
+      "bank": "Grade 2 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which word is the opposite of 'wet'?",
+      "a": [
+        "Dry",
+        "Damp",
+        "Rainy",
+        "Water"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "Dry is the opposite of wet.",
+      "subject": "English",
+      "level": "Grade 2",
+      "bank": "Grade 2 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which word is the opposite of 'early'?",
+      "a": [
+        "Quick",
+        "Soon",
+        "Late",
+        "Fast"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "Late is the opposite of early.",
+      "subject": "English",
+      "level": "Grade 2",
+      "bank": "Grade 2 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which word means 'not happy'?",
+      "a": [
+        "unhappy",
+        "happily",
+        "happier",
+        "happy"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "The prefix un- changes happy to its opposite: unhappy.",
+      "subject": "English",
+      "level": "Grade 2",
+      "bank": "Grade 2 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which word means 'full of care'?",
+      "a": [
+        "careful",
+        "caring",
+        "care",
+        "careless"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "The suffix -ful means 'full of', so careful means full of care.",
+      "subject": "English",
+      "level": "Grade 2",
+      "bank": "Grade 2 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which compound word is made from 'rain' + 'bow'?",
+      "a": [
+        "raindrop",
+        "rainbow",
+        "bowrain",
+        "raincoat"
+      ],
+      "k": 1,
+      "difficulty": 1,
+      "tip": "Rain + bow makes rainbow.",
+      "subject": "English",
+      "level": "Grade 2",
+      "bank": "Grade 2 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which compound word is made from 'sun' + 'flower'?",
+      "a": [
+        "sunflower",
+        "flowersun",
+        "sunshade",
+        "sunlight"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "Sun + flower makes sunflower.",
+      "subject": "English",
+      "level": "Grade 2",
+      "bank": "Grade 2 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which sentence is written correctly?",
+      "a": [
+        "i live in London.",
+        "I Live in London.",
+        "I live in london.",
+        "I live in London."
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "The sentence starts with a capital I, and London is a proper noun with a capital L.",
+      "subject": "English",
+      "level": "Grade 2",
+      "bank": "Grade 2 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which mark goes at the end of a sentence that shows strong feeling?",
+      "a": [
+        "Comma",
+        "Period",
+        "Question mark",
+        "Exclamation mark"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "An exclamation mark shows strong feeling, such as 'What a big dog!'",
+      "subject": "English",
+      "level": "Grade 2",
+      "bank": "Grade 2 English",
+      "language": "en-US"
+    }
+  ]
+}

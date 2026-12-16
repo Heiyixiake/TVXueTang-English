@@ -1,0 +1,61 @@
+{
+  "year": 2026,
+  "source": "US federal holidays (observed dates)",
+  "days": [
+    {
+      "date": "2026-01-01",
+      "name": "New Year's Day",
+      "isOffDay": true
+    },
+    {
+      "date": "2026-01-19",
+      "name": "Martin Luther King Jr. Day",
+      "isOffDay": true
+    },
+    {
+      "date": "2026-02-16",
+      "name": "Presidents' Day",
+      "isOffDay": true
+    },
+    {
+      "date": "2026-05-25",
+      "name": "Memorial Day",
+      "isOffDay": true
+    },
+    {
+      "date": "2026-06-19",
+      "name": "Juneteenth",
+      "isOffDay": true
+    },
+    {
+      "date": "2026-07-03",
+      "name": "Independence Day (observed)",
+      "isOffDay": true
+    },
+    {
+      "date": "2026-09-07",
+      "name": "Labor Day",
+      "isOffDay": true
+    },
+    {
+      "date": "2026-10-12",
+      "name": "Columbus Day",
+      "isOffDay": true
+    },
+    {
+      "date": "2026-11-11",
+      "name": "Veterans Day",
+      "isOffDay": true
+    },
+    {
+      "date": "2026-11-26",
+      "name": "Thanksgiving Day",
+      "isOffDay": true
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Christmas Day",
+      "isOffDay": true
+    }
+  ]
+}

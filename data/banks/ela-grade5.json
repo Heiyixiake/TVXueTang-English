@@ -1,0 +1,521 @@
+{
+  "name": "Grade 5 English",
+  "version": 3,
+  "author": "TVXueTang English",
+  "license": "CC BY 4.0",
+  "description": "Reading comprehension, vocabulary, grammar and spelling at Grade 5 level (US Common Core ELA and UK National Curriculum English).",
+  "subject": "English",
+  "level": "Grade 5",
+  "items": [
+    {
+      "type": "single",
+      "q": "Trees are often called the lungs of the planet, but they also work as quiet lifts. Deep in a forest, a tall tree pulls water up from its roots to leaves that may be more than a hundred metres above the ground. The Sun's warmth causes water to evaporate from tiny holes in the leaves. This creates a pull that draws water up through the trunk. Scientists call the whole process transpiration. Along the way, the tree filters carbon dioxide from the air and releases oxygen, which helps every animal that breathes.\n\nAccording to the passage, what causes water to evaporate from the leaves?",
+      "a": [
+        "The Sun's warmth",
+        "Strong winds",
+        "Animals eating the leaves",
+        "Gravity pulling it up"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "The passage says: 'The Sun's warmth causes water to evaporate from tiny holes in the leaves.'",
+      "subject": "English",
+      "level": "Grade 5",
+      "bank": "Grade 5 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Trees are often called the lungs of the planet, but they also work as quiet lifts. Deep in a forest, a tall tree pulls water up from its roots to leaves that may be more than a hundred metres above the ground. The Sun's warmth causes water to evaporate from tiny holes in the leaves. This creates a pull that draws water up through the trunk. Scientists call the whole process transpiration. Along the way, the tree filters carbon dioxide from the air and releases oxygen, which helps every animal that breathes.\n\nWhat is the process of water moving up through the tree called?",
+      "a": [
+        "Transformation",
+        "Transfusion",
+        "Transpiration",
+        "Transportation"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "The passage says: 'Scientists call the whole process transpiration.'",
+      "subject": "English",
+      "level": "Grade 5",
+      "bank": "Grade 5 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Trees are often called the lungs of the planet, but they also work as quiet lifts. Deep in a forest, a tall tree pulls water up from its roots to leaves that may be more than a hundred metres above the ground. The Sun's warmth causes water to evaporate from tiny holes in the leaves. This creates a pull that draws water up through the trunk. Scientists call the whole process transpiration. Along the way, the tree filters carbon dioxide from the air and releases oxygen, which helps every animal that breathes.\n\nWhy are trees described as 'quiet lifts'?",
+      "a": [
+        "They lift soil into the air",
+        "They carry people up into the forest",
+        "They move water from the roots up to high leaves",
+        "They make machine noises"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "A lift carries something upward; the passage explains trees pull water up to leaves high above the ground.",
+      "subject": "English",
+      "level": "Grade 5",
+      "bank": "Grade 5 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "The old clock in the town hall had not worked for years. When the town council voted to replace it, a young repairer named Ana asked to open the case first. Inside, she found a tired spring and a single lost screw. After three evenings, the clock chimed for the first time in a decade. People stopped in the street and looked up. Ana did not charge the town for her work; she said the clock had more to say than any new machine ever could.\n\nWhy did Ana ask to open the clock?",
+      "a": [
+        "To sell the parts",
+        "To replace it with a new machine",
+        "To hide the lost screw",
+        "To see what was wrong with it"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "The passage says she asked to open the case first, and she then found the problem inside.",
+      "subject": "English",
+      "level": "Grade 5",
+      "bank": "Grade 5 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "The old clock in the town hall had not worked for years. When the town council voted to replace it, a young repairer named Ana asked to open the case first. Inside, she found a tired spring and a single lost screw. After three evenings, the clock chimed for the first time in a decade. People stopped in the street and looked up. Ana did not charge the town for her work; she said the clock had more to say than any new machine ever could.\n\nWhat was actually wrong with the clock?",
+      "a": [
+        "It was painted the wrong colour",
+        "It had no hands",
+        "Its case was too small",
+        "A tired spring and a missing screw"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "The passage says: 'Inside, she found a tired spring and a single lost screw.'",
+      "subject": "English",
+      "level": "Grade 5",
+      "bank": "Grade 5 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "The old clock in the town hall had not worked for years. When the town council voted to replace it, a young repairer named Ana asked to open the case first. Inside, she found a tired spring and a single lost screw. After three evenings, the clock chimed for the first time in a decade. People stopped in the street and looked up. Ana did not charge the town for her work; she said the clock had more to say than any new machine ever could.\n\nWhat does Ana's decision not to charge suggest about her?",
+      "a": [
+        "She cared about the clock more than money",
+        "She wanted to become mayor",
+        "She was very rich",
+        "She was too shy to ask for money"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "She says the clock had more to say than any new machine, showing she valued restoring it over payment.",
+      "subject": "English",
+      "level": "Grade 5",
+      "bank": "Grade 5 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Ever since cities began using more electricity, some scientists have studied a strange effect: city nights are getting brighter. Artificial light helps keep streets safe at night and allows shops to stay open longer. However, too much light at night can confuse migrating birds and disturb the sleep of people living nearby. Some towns now switch off or dim street lights after midnight. These simple changes save energy and help both wildlife and people rest. Other towns are watching closely to see how well the idea works.\n\nWhich of these is a benefit of city lights mentioned in the passage?",
+      "a": [
+        "Keeping streets safe at night",
+        "Confusing migrating birds",
+        "Disturbing people's sleep",
+        "Saving energy"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "The passage says artificial light helps keep streets safe at night and allows shops to stay open longer; the other options are listed as problems.",
+      "subject": "English",
+      "level": "Grade 5",
+      "bank": "Grade 5 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Ever since cities began using more electricity, some scientists have studied a strange effect: city nights are getting brighter. Artificial light helps keep streets safe at night and allows shops to stay open longer. However, too much light at night can confuse migrating birds and disturb the sleep of people living nearby. Some towns now switch off or dim street lights after midnight. These simple changes save energy and help both wildlife and people rest. Other towns are watching closely to see how well the idea works.\n\nWhat problem can too much light cause?",
+      "a": [
+        "It helps birds migrate",
+        "It makes shops close earlier",
+        "It can confuse birds and disturb sleep",
+        "It makes the night colder"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "The passage says too much light at night can confuse migrating birds and disturb the sleep of people nearby.",
+      "subject": "English",
+      "level": "Grade 5",
+      "bank": "Grade 5 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Ever since cities began using more electricity, some scientists have studied a strange effect: city nights are getting brighter. Artificial light helps keep streets safe at night and allows shops to stay open longer. However, too much light at night can confuse migrating birds and disturb the sleep of people living nearby. Some towns now switch off or dim street lights after midnight. These simple changes save energy and help both wildlife and people rest. Other towns are watching closely to see how well the idea works.\n\nWhat do some towns do after midnight?",
+      "a": [
+        "Turn on more lights",
+        "Switch off or dim street lights",
+        "Close their streets",
+        "Ban shops from opening"
+      ],
+      "k": 1,
+      "difficulty": 1,
+      "tip": "The passage says some towns now switch off or dim street lights after midnight.",
+      "subject": "English",
+      "level": "Grade 5",
+      "bank": "Grade 5 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Read the sentence: 'The old stairs groaned as we climbed.' Which figure of speech is used?",
+      "a": [
+        "Simile",
+        "Hyperbole",
+        "Personification",
+        "Alliteration"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "Giving stairs the human action of groaning is personification.",
+      "subject": "English",
+      "level": "Grade 5",
+      "bank": "Grade 5 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Read the sentence: 'I've told you a million times to clean your room!' Which figure of speech is used?",
+      "a": [
+        "Personification",
+        "Metaphor",
+        "Simile",
+        "Hyperbole"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "Hyperbole is an exaggerated statement not meant literally.",
+      "subject": "English",
+      "level": "Grade 5",
+      "bank": "Grade 5 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Read the sentence: 'The classroom was a zoo after the bell rang.' Which figure of speech is used?",
+      "a": [
+        "Simile",
+        "Onomatopoeia",
+        "Metaphor",
+        "Hyperbole"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "It compares the classroom directly to a zoo without like or as.",
+      "subject": "English",
+      "level": "Grade 5",
+      "bank": "Grade 5 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "The root 'photo' in 'photograph' means ___.",
+      "a": [
+        "life",
+        "sound",
+        "far",
+        "light"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "Photo means light; a photograph is 'drawn with light'.",
+      "subject": "English",
+      "level": "Grade 5",
+      "bank": "Grade 5 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "The root 'bio' in 'biography' means ___.",
+      "a": [
+        "life",
+        "earth",
+        "book",
+        "water"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "Bio means life; a biography is a life story.",
+      "subject": "English",
+      "level": "Grade 5",
+      "bank": "Grade 5 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "The root 'spect' in 'inspect' means ___.",
+      "a": [
+        "speak",
+        "write",
+        "look",
+        "carry"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "Spect means look; to inspect is to look closely at something.",
+      "subject": "English",
+      "level": "Grade 5",
+      "bank": "Grade 5 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which pair of words joins two negative ideas?",
+      "a": [
+        "both ... and",
+        "either ... or",
+        "not only ... but also",
+        "neither ... nor"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "Neither...nor is used for two negative ideas.",
+      "subject": "English",
+      "level": "Grade 5",
+      "bank": "Grade 5 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which pair of words means you can choose one of two options?",
+      "a": [
+        "either ... or",
+        "neither ... nor",
+        "both ... and",
+        "not only ... but also"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "Either...or shows a choice between two things.",
+      "subject": "English",
+      "level": "Grade 5",
+      "bank": "Grade 5 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which sentence uses the present perfect tense?",
+      "a": [
+        "I have finished my homework.",
+        "I finish my homework.",
+        "I finished my homework.",
+        "I am finishing my homework."
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "Present perfect uses have/has + past participle: have finished.",
+      "subject": "English",
+      "level": "Grade 5",
+      "bank": "Grade 5 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which sentence uses the past perfect tense?",
+      "a": [
+        "She had left before we arrived.",
+        "She is leaving before we arrived.",
+        "She left before we arrived.",
+        "She has left before we arrived."
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "Past perfect uses had + past participle: had left.",
+      "subject": "English",
+      "level": "Grade 5",
+      "bank": "Grade 5 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which sentence uses the future perfect tense?",
+      "a": [
+        "By next June, we moved house.",
+        "By next June, we will move house.",
+        "By next June, we are moving house.",
+        "By next June, we will have moved house."
+      ],
+      "k": 3,
+      "difficulty": 3,
+      "tip": "Future perfect uses will have + past participle: will have moved.",
+      "subject": "English",
+      "level": "Grade 5",
+      "bank": "Grade 5 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which sentence uses commas correctly?",
+      "a": [
+        "After lunch, we walked to the park.",
+        "After lunch, we walked, to the park.",
+        "After, lunch we walked to the park.",
+        "After lunch we walked, to the park."
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "A comma separates an introductory phrase from the main sentence.",
+      "subject": "English",
+      "level": "Grade 5",
+      "bank": "Grade 5 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which sentence uses a colon correctly?",
+      "a": [
+        "Bring these three things: a pen, paper, and a ruler.",
+        "Bring these three things a pen, paper, and a ruler.",
+        "Bring these three things; a pen, paper, and a ruler.",
+        "Bring these: three things a pen, paper, and a ruler."
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "A colon introduces a list after a complete sentence.",
+      "subject": "English",
+      "level": "Grade 5",
+      "bank": "Grade 5 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Read the sentence: 'The old bridge was so fragile that only one person could cross at a time.' What does 'fragile' mean?",
+      "a": [
+        "very noisy",
+        "easily broken",
+        "very wide",
+        "newly built"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "If only one person could cross, the bridge must be easily broken.",
+      "subject": "English",
+      "level": "Grade 5",
+      "bank": "Grade 5 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Read the sentence: 'Although the team was discouraged after losing, the coach reminded them that hard work would pay off.' What does 'discouraged' mean?",
+      "a": [
+        "feeling excited",
+        "feeling sleepy",
+        "feeling less confident",
+        "feeling hungry"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "Losing made the team feel less confident, which is why the coach encouraged them.",
+      "subject": "English",
+      "level": "Grade 5",
+      "bank": "Grade 5 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Read the sentence: 'The comedian's joke was so hilarious that the whole audience laughed for minutes.' What does 'hilarious' mean?",
+      "a": [
+        "very boring",
+        "quite sad",
+        "a little strange",
+        "extremely funny"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "The audience laughing for minutes shows hilarious means extremely funny.",
+      "subject": "English",
+      "level": "Grade 5",
+      "bank": "Grade 5 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which word is stronger than 'tired'?",
+      "a": [
+        "exhausted",
+        "calm",
+        "sleepy",
+        "resting"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "Exhausted means extremely tired, so it is stronger.",
+      "subject": "English",
+      "level": "Grade 5",
+      "bank": "Grade 5 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Which word is stronger than 'small'?",
+      "a": [
+        "short",
+        "little",
+        "medium",
+        "tiny"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "Tiny means extremely small, so it is stronger than small.",
+      "subject": "English",
+      "level": "Grade 5",
+      "bank": "Grade 5 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Read the short text: 'Because the river overflowed, the fields were flooded, and many families had to leave their homes.' Which text structure is used?",
+      "a": [
+        "Description",
+        "Cause and effect",
+        "Chronological order",
+        "Compare and contrast"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "The overflowing river is the cause; the flooding and families leaving are the effects.",
+      "subject": "English",
+      "level": "Grade 5",
+      "bank": "Grade 5 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Read the short text: 'First we packed the tent. Next we drove to the lake. Finally we set up camp.' Which text structure is used?",
+      "a": [
+        "Compare and contrast",
+        "Cause and effect",
+        "Problem and solution",
+        "Chronological order"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "The signal words first, next and finally show events in time order.",
+      "subject": "English",
+      "level": "Grade 5",
+      "bank": "Grade 5 English",
+      "language": "en-US"
+    },
+    {
+      "type": "single",
+      "q": "Read the short text: 'Unlike a bicycle, a car has an engine and can carry four passengers.' Which text structure is used?",
+      "a": [
+        "Description",
+        "Compare and contrast",
+        "Chronological order",
+        "Cause and effect"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "The word 'unlike' is a clue that two things are being compared.",
+      "subject": "English",
+      "level": "Grade 5",
+      "bank": "Grade 5 English",
+      "language": "en-US"
+    }
+  ]
+}

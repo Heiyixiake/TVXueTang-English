@@ -1,0 +1,59 @@
+# 构建产物 / 本地环境
+/app/native/build/
+/app/native/app/build/
+/app/native/legacy/build/
+/app/native/parent/build/
+/app/native/.gradle/
+/app/native/.idea/
+/app/native/local.properties
+*.iml
+
+# 杂项
+.DS_Store
+Thumbs.db
+*.log
+node_modules/
+__pycache__/
+*.pyc
+
+# 构建时从 app/web、admin、data/seed.json 自动同步，不入库
+/app/native/app/src/main/assets/web/
+/app/native/app/src/main/assets/admin/
+/app/native/app/src/main/assets/questions.json
+TVXueTang-*.apk
+*.idsig
+*.jks
+
+# parent-ui build 产物输出到 admin/，构建后不入库（CI 在构建 Android 前先 build）
+/admin/
+
+/parent-ui/dist/
+/parent-ui/.vite/
+/parent-ui/**/._*
+/parent-ui/public/assets/vendor/
+/parent-ui/public/assets/math.js
+/parent-ui/public/assets/analytics.js
+/parent-ui/public/assets/notices/*
+!/parent-ui/public/assets/notices/shadcn-admin.txt
+
+# Kotlin compiler cache
+.kotlin/
+
+/release-artifacts/
+
+# External watchdog local configuration and ADB credentials
+/deploy/watchdog/docker/.env
+/deploy/watchdog/esp32/config.json
+/deploy/watchdog/esp32/auth.json
+/deploy/watchdog/esp32/local/
+/deploy/watchdog/esp32/adbkey*
+
+# Local agent worktrees / scratch output
+/.claude/
+/tmp-check/
+
+# 崩溃上报：自建 Cloudflare Worker 只在本机维护，连同端点/令牌和拉下来的报告都不入库
+/crash-collector/
+/.crash-local.json
+/.crash-reports/
+
