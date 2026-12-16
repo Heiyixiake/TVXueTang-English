@@ -104,6 +104,15 @@ Local builds need JDK 17, Node.js 24, Gradle 8.14.3 and the Android SDK: first r
 
 Newest first. For the full interaction hierarchy see [docs/interaction-flow.md](./docs/interaction-flow.md).
 
+### 2026-12-17 (v0.7.1, quality pass)
+
+- **Punctuation follows question language**: the TV study scripts now use English punctuation (`,` / `.`) for `en-*` questions and full-width punctuation for Chinese questions. This fixes English read-aloud still using Chinese punctuation.
+- **Quiz audio button localized**: the "▶ Play Question Audio" label now comes from `quiz.playQuestionAudio` instead of hard-coded text.
+- **Parent app prompt copy fixed on LAN HTTP**: copying the AI question prompt now uses the shared `copyText` helper (native bridge → Clipboard API → `execCommand`), with a manual-copy dialog fallback when clipboard access is unavailable. The default bank name is localized.
+- **Parent app strings localized**: the AI question card and the Rules page (`银行 / 规则` title, subtitle, toasts) now go through `t()` (`bank.t379`–`bank.t385`, `rules.t138`–`rules.t140`).
+- **Settings page code-split**: `SettingsPage` is loaded as an independent lazy chunk; section metadata stays in the entry bundle via `settings-sections.ts`. Main entry shrank from ~880 KB to ~712 KB.
+- **English docs and CI**: `docs/interaction-flow.md`, `docs/install.md`, `docs/README.md` and workflow step names/notes are now in English.
+
 ### 2026-12-17 (v0.7.0, first English edition)
 
 - **Full English interface on all four surfaces**: TV study pages, mobile study app, parent app and LAN parent panel (`parent-ui`) are English-only. All `strings.xml` resources, hard-coded UI strings and WebView fallbacks were translated; `en` is now the only locale.

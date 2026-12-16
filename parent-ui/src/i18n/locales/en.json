@@ -1840,5 +1840,15 @@
   "home.cardBankSub": "Import, organize questions",
   "home.cardRecords": "Learning Report",
   "home.cardRecordsSub": "Trends, accuracy, mastery",
-  "home.weekSummary": "Last 7 days"
+  "home.weekSummary": "Last 7 days",
+  "bank.t379": "No questions yet? Let AI create some",
+  "bank.t380": "Copy the prompt below and send it to ChatGPT / Doubao / DeepSeek or any AI, then paste the generated JSON below to import. No API keys need to be configured in this app.",
+  "bank.t381": "Copy question prompt",
+  "bank.t382": "Prompt copied. Paste it to ChatGPT / Doubao to generate questions.",
+  "bank.t383": "Copy the prompt manually",
+  "bank.t384": "Automatic copying isn't available here. Select the prompt below and copy it manually.",
+  "bank.t385": "Default bank",
+  "rules.t138": "Reward Time Mechanism",
+  "rules.t139": "Choose how your child earns watch time by learning. Changes are saved automatically.",
+  "rules.t140": "Please check the form for errors"
 }

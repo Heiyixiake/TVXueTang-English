@@ -112,6 +112,7 @@
   "quiz.textInput": "Type Answer",
   "quiz.handwriteInput": "Handwrite",
   "quiz.listenUnsupported": "Audio playback is not supported on this device",
+  "quiz.playQuestionAudio": "▶ Play Question Audio",
   "quiz.listenPlay": "▶ Play Audio ({left} left)",
   "quiz.listenDone": "Audio playback limit reached",
   "quiz.listenExhausted": "Audio for this question has been played all {cap} times",

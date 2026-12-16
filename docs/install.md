@@ -1,58 +1,65 @@
-# 安装与交付指引（TVXueTang 中文版）
+# Install & Delivery Guide (TVXueTang English)
 
-## 一、U 盘交付（推荐给电视使用）
+## 1. USB drive delivery (recommended for TVs)
 
-1. 电脑下载 `TVXueTang-TV.apk`（固定地址：`https://github.com/Heiyixiake/TVXueTang/releases/download/xuetang-latest/TVXueTang-TV.apk`）。
-2. 把 APK 拷到 U 盘根目录（建议 NTFS / FAT32 均可，部分电视只认 FAT32）。
-3. U 盘插到电视 → 打开文件管理器 / 媒体播放器 → 点 APK 安装；提示「未知来源」时去设置里允许后重装。
-4. 首次打开进入「欢迎引导页」，按屏幕提示扫码下载家长端或直接开始学习。
+1. On a computer, download `TVXueTang-English-TV.apk` (fixed URL: `https://github.com/Heiyixiake/TVXueTang-English/releases/download/en-build/TVXueTang-English-TV.apk`).
+2. Copy the APK to the root of a USB drive (NTFS / FAT32 both work; some TVs only read FAT32).
+3. Plug the USB drive into the TV → open the file manager / media player → tap the APK to install. If "unknown sources" is blocked, allow it in Settings and install again.
+4. The first launch shows the Welcome page; follow the on-screen steps to scan for the Parent app or start learning right away.
 
-> 部分海信、创维、华为智慧屏限制安装第三方应用，U 盘装不上时只能走 ADB 安装（见下文）。
+> Some Hisense, Skyworth and Huawei smart screens restrict third-party installs. If the USB drive does not work, use ADB (see below).
 
-## 二、手机扫码安装家长端
+## 2. Install the Parent app by scanning
 
-1. 用手机相机 / 微信扫电视欢迎页上的二维码，下载 `TVXueTang-Parent.apk` 并安装（允许浏览器/微信安装未知应用）。
-2. 家长端只申请网络权限，不读取其它数据。
-3. 打开家长端，按「开启电视权限」向导操作即可帮电视授权。
+1. Scan the QR code on the TV Welcome page with your phone camera / WeChat to download `TVXueTang-English-Parent.apk` and install it (allow the browser / WeChat to install unknown apps).
+2. The Parent app only requests network access; it does not read other data.
+3. Open the Parent app and follow the "Enable TV permissions" wizard to grant permissions for the TV.
 
-## 三、家长端如何帮电视开启权限（无线 ADB）
+If GitHub downloads are slow in mainland China, the Parent APK is also mirrored on Gitee:
+`https://gitee.com/jelly-mulberry/tvxuetang-en-apk/releases/download/en-build/TVXueTang-English-Parent.apk`
 
-1. **电视上打开开发者选项**：设置 → 关于 / 关于本机 → 连点「版本号」或「内部版本号」7 次。
-2. **打开调试开关**：进入开发者选项 → 打开 **USB 调试**；无线连接再打开 **网络调试 / ADB over network**。
-3. 电视与手机连**同一个 WiFi**，最好记下电视 IP（设置 → 网络 / 关于，如 `192.168.1.100`）。
-4. 家长端首页右上角「添加设备」→ 扫描设备（或手动输入 IP）→ 「开始开启权限」。
-5. 电视屏幕弹出「允许 USB 调试 / 允许网络调试」时，用遥控器选**一律允许 / 确定**。
-6. 向导逐项完成后回到电视，点「直接开始学习」或「完成，进入家长设置」。
+## 3. How the Parent app enables permissions (wireless ADB)
 
-### 各品牌开 ADB 的位置
+1. **Enable Developer options on the TV**: Settings → About / About device → tap "Build number" 7 times.
+2. **Enable debugging**: Developer options → turn on **USB debugging**, and **Network debugging / ADB over network** for wireless connections.
+3. Connect the TV and phone to the **same Wi-Fi**; note the TV's IP (Settings → Network / About, e.g. `192.168.1.100`).
+4. In the Parent app, tap "Add device" at the top right → scan for devices (or type the IP) → "Start enabling permissions".
+5. When the TV shows "Allow USB debugging / Allow network debugging", use the TV remote to choose **Always allow / OK**.
+6. After the wizard finishes, go back to the TV and tap "Start Learning" or "Done, open Parent Settings".
 
-| 品牌 | 路径 |
+### Where to find ADB on common brands
+
+| Brand | Path |
 |---|---|
-| 小米 / Redmi | 设置 → 关于 → 连点「产品型号」→ 开发者选项 |
-| TCL / 雷鸟 | 设置 → 关于 → 本机信息 → 遥控器按「上 下 左 右」→ 底部「更多」→ ADB |
-| 索尼 | 设置 → 设备偏好设置 → 关于 → 连点「内部版本号」7 次 |
-| 海信 / Vidda | 关于页面开开发者选项，部分型号有专门菜单 |
-| 创维 / 酷开 | 关于页面或开发者菜单 |
-| 康佳 / 长虹 | 按具体型号找开发者选项 |
-| OPPO | 设置 → 系统 → 关于本机 → 设备型号 + 按键组合 |
+| Xiaomi / Redmi | Settings → About → tap "Model" repeatedly → Developer options |
+| TCL / FFalcon | Settings → About → Device info → press "Up Down Left Right" on the remote → "More" at the bottom → ADB |
+| Sony | Settings → Device preferences → About → tap "Build number" 7 times |
+| Hisense / Vidda | Developer options on the About page; some models have a dedicated menu |
+| Skyworth / Coocaa | About page or a developer menu |
+| Konka / Changhong | Look for Developer options under the specific model |
+| OPPO | Settings → System → About device → Device model + key combination |
 
-## 四、不用家长端也能用
+## 4. Using it without the Parent app
 
-- **在电视上直接逐项开权限**：欢迎页点「在这台电视上配置权限」，按权限清单逐项进入系统设置开启。
-- **什么都不开**：欢迎页点「直接开始学习」，进入纯刷题背诵模式（免权限、免密码）。
-- **电脑 ADB 装 TV 版**（U 盘装不上时的替代方案）：
+- **Enable permissions on the TV directly**: on the Welcome page tap "Set Up Permissions on This TV" and work through the checklist, opening each system settings page.
+- **Enable nothing**: tap "Start Learning" on the Welcome page to enter pure quiz & flashcard mode (no permissions, no password).
+- **Install the TV APK over ADB from a computer** (when USB installation is blocked):
 
 ```bash
-adb connect 192.168.1.100:5555     # 换成电视 IP
-adb devices                        # 出现 device 才算成功
-adb install -r TVXueTang-TV.apk
-adb shell monkey -p com.tvxuetang.tv -c android.intent.category.LAUNCHER 1
+adb connect 192.168.1.100:5555     # replace with the TV IP
+adb devices                        # a device shows up when the connection works
+adb install -r TVXueTang-English-TV.apk
+adb shell monkey -p com.tvxuetang.en.tv -c android.intent.category.LAUNCHER 1
 ```
 
-## 五、家长管理后台
+## 5. Parent console
 
-- 电视「家长设置 → 连接页」会显示局域网管理地址（形如 `http://192.168.1.30:8099/admin/`）与二维码。
-- 手机 / 电脑与电视连同一 WiFi，扫码或浏览器打开地址即可。
-- 首次进入前需要先在电视上创建管理密码（6–64 位，没有默认密码）；未创建时网页登录会提示先在电视上创建。
-- 在学习主界面，电视端「最上方连按 ↑ 5 次」、手机端「连点左上角标题 5 次」可随时重新打开家长设置。
-- 建议在路由器里给电视绑定固定 DHCP 租约，避免 IP 变化导致后台地址失效。
+- On the TV, "Parent Settings → Connection" shows the LAN console address (like `http://192.168.1.30:8099/admin/`) and a QR code.
+- Connect the phone / computer to the same Wi-Fi and scan the code or open the address in a browser.
+- Before the first visit, create an admin password on the TV (6–64 characters; there is no default password). Until then, web login reminds you to create one on the TV first.
+- On the study screen, press ↑ five times at the very top on the TV, or tap the top-left title five times on a phone, to reopen Parent Settings at any time.
+- Setting a fixed DHCP lease for the TV in your router avoids the console address changing when the IP changes.
+
+## 6. Installing alongside other editions
+
+The English edition uses its own application IDs (`com.tvxuetang.en.tv`, `com.tvxuetang.en.mobile`, `com.tvxuetang.en.parent`) and its own LAN port and database, so it can be installed alongside other TVXueTang / LearnOnTV editions without overwriting their data.

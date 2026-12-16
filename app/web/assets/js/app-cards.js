@@ -13,7 +13,7 @@
     if (card.type === 'text' && Array.isArray(card.answers)) return card.answers.join(' / ');
     if (Array.isArray(card.a)) {
       if (card.type === 'multiple' && Array.isArray(card.correctIndices)) {
-        return card.correctIndices.map(function (i) { return app.formatOptionAnswer(card, i); }).join('　');
+        return card.correctIndices.map(function (i) { return app.formatOptionAnswer(card, i); }).join(app.answerSeparator(card));
       }
       if (typeof card.k === 'number') return app.formatOptionAnswer(card, card.k);
     }
@@ -222,7 +222,7 @@
         }
         var spTip = curCard.tip ? app.speakable(curCard.tip) : '';
         if (spTip) cardParts.push('Explanation: ' + spTip);
-        if (cardParts.length) app.nativeCall('readInLanguage', [cardParts.join('. '), curCard.language || '']);
+        if (cardParts.length) app.nativeCall('readInLanguage', [cardParts.join(app.speechSeparator(curCard, true)), curCard.language || '']);
       }
     }
   }

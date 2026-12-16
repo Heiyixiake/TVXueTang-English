@@ -324,7 +324,7 @@
       }
     });
     if (item.audio && /^(\/api\/media\/|https?:\/\/)/.test(item.audio)) {
-      if (window.SOTVNative) { var play = document.createElement('button'); play.className = 'btn btn-ghost focusable'; play.setAttribute('data-action', 'play-audio'); play.textContent = 'Play Question Audio'; box.appendChild(play); }
+      if (window.SOTVNative) { var play = document.createElement('button'); play.className = 'btn btn-ghost focusable'; play.setAttribute('data-action', 'play-audio'); play.textContent = T('quiz.playQuestionAudio'); box.appendChild(play); }
       else { var audio = document.createElement('audio'); audio.src = item.audio; audio.controls = true; audio.className = 'focusable'; audio.preload = 'none'; box.appendChild(audio); }
     }
     // 听力题：不摆音频文件，点按钮让设备朗读 listen（listenTimes 次为上限）

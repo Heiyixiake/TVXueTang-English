@@ -6,6 +6,7 @@ import { toast } from 'sonner';
 import { Switch } from '@/components/ui/switch';
 import { FieldError } from '@/components/ui/field';
 import { api } from './api';
+import { t } from './i18n';
 import { fieldLabels, collectErrorMessages } from './components/rules/RulePrimitives';
 import RewardModeTab from './components/rules/RewardModeTab';
 import { normalizeRules, ruleSchema, type Rules } from './schema';
@@ -46,7 +47,7 @@ export default function RulesPage({ state, sessionId, switchingChild = false }: 
       }
       client.invalidateQueries({ queryKey: ['state', sessionId] });
       client.invalidateQueries({ queryKey: ['speech', sessionId] });
-      toast.success('Saved');
+      toast.success(t('common.t011'));
     },
     onError: (e: any, body) => {
       failedSignature.current = JSON.stringify(body);
@@ -64,7 +65,7 @@ export default function RulesPage({ state, sessionId, switchingChild = false }: 
         save.mutate(form.getValues());
       } else {
         const parsed = ruleSchema.safeParse(form.getValues());
-        const msg = (!parsed.success ? parsed.error.issues[0]?.message : undefined) || 'Please check the form for errors';
+        const msg = (!parsed.success ? parsed.error.issues[0]?.message : undefined) || t('rules.t140');
         if (msg && validationToast.current !== msg) {
           validationToast.current = msg;
           toast.error(msg);
@@ -111,8 +112,8 @@ export default function RulesPage({ state, sessionId, switchingChild = false }: 
   return (
     <form onSubmit={form.handleSubmit(v => save.mutate(v), () => {})} className="space-y-4">
       <div className="rounded-xl bg-secondary/40 p-4">
-        <h2 className="text-base font-semibold">奖励时间机制</h2>
-        <p className="mt-1 text-xs text-muted-foreground">选择孩子如何通过学习获得看电视的时间。修改后自动保存。</p>
+        <h2 className="text-base font-semibold">{t('rules.t138')}</h2>
+        <p className="mt-1 text-xs text-muted-foreground">{t('rules.t139')}</p>
       </div>
       <RewardModeTab form={form} c={c} change={change} toggle={toggle} number={number} />
       {errorMessages.length > 0 && <div className="space-y-2">{errorMessages}</div>}

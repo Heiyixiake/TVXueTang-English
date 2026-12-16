@@ -1,210 +1,209 @@
-# TVXueTang 交互层级说明（中文版）
+# TVXueTang English — Interaction Hierarchy
 
-本文档描述改造后的端到端交互：**谁在哪里看到什么、点下去发生什么、返回键回到哪里**。
-覆盖电视端（TV / 手机平板版）、家长端 App、浏览器管理后台三端，以及首次交付（U 盘）链路。
-
----
-
-## 0. 总览：一条主线
-
-```
-U 盘安装 TV 版 → 首次启动「欢迎引导页」
-   ├─ [手机扫码] 下载并安装「家长端 App」
-   │      └─ 家长端 → 开启电视权限（无线 ADB 一键授权）→ 电视弹框点「一律允许」
-   ├─ [在这台电视上配置权限] → 权限引导页 → 完成（进入家长设置 / 先开始学习）
-   ├─ [直接开始学习] → 纯学习模式（免权限、免密码）
-   └─ [退出到电视桌面] → 退出（下次打开仍显示欢迎引导页）
-
-之后再启动 → 直接进入学习主界面（不再出现欢迎页）
-```
-
-核心原则：
-
-1. **首启只出现一次欢迎页**：只有真正离开引导（点了「直接开始学习」并进入，或在权限引导页完成）才写 `welcome_seen=true`；直接退出下次仍会看到二维码。
-2. **管理密码可选**：看题、背闪卡、看视频不需要密码；只有进「家长设置 / 局域网管理后台」才需要密码。
-3. **家长端只授权、不装机**：家长端不再向电视推送安装包，只负责用无线 ADB 帮电视开启系统权限。
-4. **隐藏入口统一**：学习主界面里，电视端「最上方连按 ↑ 5 次」、手机端「连点左上角标题 5 次」都能重新打开家长设置。
+This document describes the end-to-end interaction after the redesign: **who sees what, where; what happens when something is tapped; and where the Back key goes**. It covers the TV / mobile app, the Parent app, the browser-based parent console, and the first-time delivery flow (USB drive).
 
 ---
 
-## 1. 电视端（TV 版 / 手机平板版）
+## 0. Overview: one main path
 
-### 1.1 启动判定（MainActivity）
+```
+Install the TV edition from a USB drive → first launch shows the Welcome page
+   ├─ [Scan QR with phone] Download and install the Parent app
+   │      └─ Parent app → enable permissions on the TV (one-tap wireless ADB) → tap "Always allow" on the TV dialog
+   ├─ [Set up permissions on this TV] → permission guide → finish (opens Parent Settings / start learning)
+   ├─ [Start Learning] → pure study mode (no permissions, no password)
+   └─ [Exit to TV Home] → exit (next launch still shows the Welcome page)
 
-| 条件 | 去向 |
+Later launches → straight to the study screen (Welcome page is not shown again)
+```
+
+Core principles:
+
+1. **The Welcome page appears only on first launch**: `welcome_seen=true` is written only when the user truly leaves the guide (tapped "Start Learning" and entered, or finished on the permission guide page). Exiting directly keeps the QR page for next time.
+2. **Admin password is optional**: viewing questions, reviewing flashcards and watching lessons never needs a password; only entering **Parent Settings / the LAN parent console** does.
+3. **The Parent app only grants permissions, it never installs APKs**: it no longer pushes installers to the TV; it only enables system permissions over wireless ADB.
+4. **One hidden entry everywhere**: on the study screen, press **↑ five times at the very top** on the TV, or **tap the top-left title five times** on a phone, to reopen Parent Settings.
+
+---
+
+## 1. TV edition (TV / phone & tablet)
+
+### 1.1 Launch decision (MainActivity)
+
+| Condition | Destination |
 |---|---|
-| `welcome_seen == false`（首次启动） | 欢迎引导页 `WelcomeActivity`（`#/welcome`） |
-| `welcome_seen == true` | 正常学习主界面（`#/quiz`，可用时进入自主学习中心 `#/hub`） |
+| `welcome_seen == false` (first launch) | Welcome page `WelcomeActivity` (`#/welcome`) |
+| `welcome_seen == true` | Normal study screen (`#/quiz`, or the Study Hub `#/hub` when available) |
 
-启动判定不再检查「是否已设置管理密码」，也不再直接跳到密码设置页。
+Launch no longer checks whether an admin password exists, and never jumps straight to the password setup page.
 
-### 1.2 L1 欢迎引导页（WelcomeActivity · `#/welcome`）
+### 1.2 L1 Welcome page (WelcomeActivity · `#/welcome`)
 
-页面结构：
+Layout:
 
-- **左侧**：标题「欢迎使用 TVXueTang」、说明文案、三个操作按钮、底部提示（隐藏入口位置）。
-- **右侧**：家长端下载二维码卡片（二维码由 `qrcode.min.js` 渲染，内容来自 `AppLinks.PARENT_APK_URL`），下方三步说明 + 完整下载地址文字。
-- 顶部栏、更新提示在这个页面隐藏，整屏沉浸。
+- **Left**: the headline "Welcome to TVXueTang", explanatory copy, three action buttons, and a bottom note (where the hidden entry is).
+- **Right**: the Parent app download QR card (rendered by `qrcode.min.js`; the content comes from `AppLinks.PARENT_APK_URL`), followed by three steps and the full download URL text.
+- The top bar and update banner are hidden on this page for a fully immersive screen.
 
-操作与结果：
+Actions and results:
 
-| 操作 | 调用 | 结果 |
+| Action | Call | Result |
 |---|---|---|
-| 直接开始学习（主按钮，默认焦点） | `welcomeStartStudy()` | 写 `welcome_seen/onboarded`；保存 `supervisionEnabled=false`；收起管控层；进入学习主界面 |
-| 在这台电视上配置权限 | `welcomePermissions()` | 进入权限引导页（带 `from_welcome=true`） |
-| 退出到电视桌面 | `welcomeExit()` | 结束页面返回桌面（**不写** `welcome_seen`，下次启动仍显示欢迎页） |
-| 遥控器返回键 | `window.TV.back` → `welcomeExit()` | 同「退出到电视桌面」 |
+| Start Learning (primary button, default focus) | `welcomeStartStudy()` | Writes `welcome_seen/onboarded`; saves `supervisionEnabled=false`; dismisses the control layer; enters the study screen |
+| Set Up Permissions on This TV | `welcomePermissions()` | Opens the permission guide (`from_welcome=true`) |
+| Exit to TV Home | `welcomeExit()` | Finishes the activity and returns to the launcher (**does not** write `welcome_seen`; the Welcome page shows again next launch) |
+| Remote Back key | `window.TV.back` → `welcomeExit()` | Same as "Exit to TV Home" |
 
-遥控器：方向键移动焦点（上下切换按钮），OK 确认，返回键退出。
+Remote: arrow keys move focus (up/down between buttons), OK confirms, Back exits.
 
-### 1.3 L2 权限引导页（OnboardingActivity）
+### 1.3 L2 Permission guide (OnboardingActivity)
 
-进入方式：
-- 欢迎页「在这台电视上配置权限」（`EXTRA_FROM_WELCOME=true`）；
-- 已有用户从家长设置 / 系统通知点进（普通模式）。
+Entry points:
+- "Set Up Permissions on This TV" on the Welcome page (`EXTRA_FROM_WELCOME=true`);
+- Existing users coming from Parent Settings / a system notification (normal mode).
 
-页面结构：左侧标题、当前状态与操作按钮；右侧权限清单（每行显示「已开启 / 去开启」，从系统设置返回自动刷新）。宽屏左右两栏，手机单列。
+Layout: title, current status and action buttons on the left; a permission checklist on the right (each row shows "Enabled / Go enable"; refreshed automatically when returning from system settings). Two columns on wide screens, a single column on phones.
 
-权限清单（按优先级）：
+Permission checklist (by priority):
 
-| 权限 | 是否必需 | 说明 |
+| Permission | Required | Purpose |
 |---|---|---|
-| 悬浮窗 | 必需 | 到时间后在其他应用上方显示学习页 |
-| 无障碍服务 | 可选 | 识别应用切换（部分电视不支持） |
-| 通知使用权 | 可选 | 被清理后拉起，不读取通知内容 |
-| 使用情况访问 | 可选 | 统计其他应用使用时长 |
-| 后台运行 | 可选 | 关闭电池优化 |
-| 防卸载 | 可选 | 设备管理应用，家长可随时关闭 |
-| 打开系统设置 | 入口 | 品牌隐藏原生设置时的兜底入口 |
-| 通知（仅非 TV 且 Android 13+） | 可选 | 常驻通知 |
+| Display over other apps | Required | Show the study page on top of other apps when time is up |
+| Accessibility service | Optional | Detect app switches (not supported on some TVs) |
+| Notification access | Optional | Revive after being cleaned up; notification content is never read |
+| Usage access | Optional | Measure time spent in other apps |
+| Run in background | Optional | Disable battery optimisation |
+| Anti-uninstall | Optional | Device admin app; parents can turn it off at any time |
+| Open system settings | Entry | Fallback when a brand hides the stock settings app |
+| Notifications (non-TV, Android 13+ only) | Optional | Persistent notification |
 
-按钮：
+Buttons:
 
-| 按钮 | 欢迎页进入时 | 普通进入时 | 结果 |
+| Button | When entered from Welcome | When entered normally | Result |
 |---|---|---|---|
-| 完成，进入家长设置（主） | 显示 | 显示 | `supervisionEnabled=true`；开启管控服务；写 `welcome_seen/onboarded`；回传 `RESULT_OK`；进入家长设置页 |
-| 先开始学习 | 显示 | 显示 | 同上但进入学习主界面 |
-| 仅用作刷题背诵（免权限） | 隐藏 | 显示 | `supervisionEnabled=false`；免权限直接进入学习主界面 |
-| 返回引导页 / 返回 | 返回引导页 | 返回上一页 | 结束当前页；欢迎页收到取消结果，停留在欢迎页 |
+| Done, open Parent Settings (primary) | Shown | Shown | `supervisionEnabled=true`; starts the guard service; writes `welcome_seen/onboarded`; returns `RESULT_OK`; opens Parent Settings |
+| Start Learning first | Shown | Shown | Same as above, but enters the study screen |
+| Quiz & flashcards only (no permissions) | Hidden | Shown | `supervisionEnabled=false`; enters the study screen directly without permissions |
+| Back to guide / Back | Returns to Welcome | Goes back | Finishes the page; Welcome receives a cancel result and stays on the Welcome page |
 
-返回键：与「返回」按钮一致。只有「完成 / 先开始学习 / 仅刷题」会写入 `welcome_seen`，返回不会。
+Back key: same as the "Back" button. Only "Done", "Start Learning first" and "Quiz & flashcards only" write `welcome_seen`; going back does not.
 
-### 1.4 L3 家长设置（ParentActivity）
+### 1.4 L3 Parent Settings (ParentActivity)
 
-进入方式：欢迎页 → 权限引导页 → 完成进入家长设置；或学习主界面隐藏入口。
+Entry: Welcome page → permission guide → Done opens Parent Settings; or the hidden entry on the study screen.
 
-状态机：
+State machine:
 
-1. **未设置密码**：显示「设置管理密码」表单。
-   - 标题下明确说明「没有默认密码」；
-   - 输入 6–64 位密码并二次确认 → 保存 → 2 分钟内视为已验证 → 进入连接页；
-   - **「暂不设置，先开始学习」**：跳过密码直接去学习主界面；之后随时可从隐藏入口重新进入设置密码。
-2. **已设置密码且 2 分钟内验证过**：直接进入连接页。
-3. **已设置密码但超过 2 分钟 / 冷启动**：显示「家长验证」输入密码；连续输错 5 次触发冷却：5 次 60s、10 次 120s、15 次起每 5 次 300s。
-4. 停留在连接页超过 60 秒后回前台，需要重新验证。
+1. **No password set**: shows the "Set admin password" form.
+   - The subtitle explains "there is no default password";
+   - Enter a 6–64 character password and confirm → save → treated as verified for 2 minutes → opens the connection page;
+   - **"Skip for now and start learning"**: skips the password and goes to the study screen; the hidden entry can reopen password setup at any time.
+2. **Password set and verified within the last 2 minutes**: opens the connection page directly.
+3. **Password set but more than 2 minutes ago / cold start**: shows the "Parent verification" password prompt; five consecutive wrong entries trigger a cooldown: 60 s at 5 failures, 120 s at 10, 300 s every 5 failures from 15 onward.
+4. Staying on the connection page for more than 60 s and returning to the foreground requires verification again.
 
-连接页（`#/pair`，WebView）：
+Connection page (`#/pair`, WebView):
 
-| 元素 | 行为 |
+| Element | Behaviour |
 |---|---|
-| 局域网地址二维码 | 手机扫码打开 `http://<电视IP>:<端口>/admin/` |
-| 本机打开管理面板 | 仅手机 / 平板端显示，当前设备直接打开 `/admin/`；电视端不显示（不少电视系统 WebView 过旧，无法正确渲染 React 管理面板，电视上统一用手机扫码） |
-| 复制地址 | 复制局域网管理地址 |
-| 返回答题 | 回到学习主界面 |
-| 权限设置 | 打开权限引导页（OnboardingActivity） |
-| 修改密码 | 进入修改密码表单（取消则回到连接页） |
+| LAN address QR code | Scan with a phone to open `http://<TV IP>:<port>/admin/` |
+| Open the console on this device | Only on phones / tablets: opens `/admin/` directly; hidden on TV (many TV system WebViews are too old to render the React console reliably, so TVs always use the phone QR code) |
+| Copy address | Copies the LAN console address |
+| Back to quiz | Returns to the study screen |
+| Permission settings | Opens the permission guide (OnboardingActivity) |
+| Change password | Opens the password change form (Cancel returns to the connection page) |
 
-过渡与首帧：
+Transitions and first frame:
 
-- 电视端 `WebShell` 的 UA 带 `TVXueTang-TV`，`index.html` 头部内联脚本在样式生效前就挂上 `tv-device` 与主题，避免页面加载首帧按手机浅色样式闪白；
-- 密码验证通过 / 进入连接页时，`ParentActivity` 先显示与当前主题同色的「正在打开家长管理…」加载遮罩，WebView 在遮罩后完成渲染（页面脚本回调 `pageReady` 或 `onPageFinished`）后再 180ms 淡出，避免输入密码后切换闪白屏。
+- The TV `WebShell` User-Agent contains `TVXueTang-TV`; an inline script in `index.html` adds the `tv-device` class and the theme before styles apply, avoiding a white flash of the phone light theme on first paint;
+- When verification passes / the connection page opens, `ParentActivity` first shows a loading overlay in the current theme colour ("Opening parent console…"); the WebView renders behind it and fades out 180 ms after the page reports `pageReady` or `onPageFinished`, avoiding a white flash after password entry.
 
-### 1.5 L4 学习主界面
+### 1.5 L4 Study screen
 
-- **自主学习中心 `#/hub`**：纯学习模式或处于自由时段时可用，展示今日复习 / 错题先背再测 / 闪卡背诵 / 闯关刷题四个入口。
-- **答题页 `#/quiz`**：选择题、判断题、填空题、手写 / 语音作答；答对答错反馈；底部显示遥控器按键提示。
-- **锁定页 `#/lock`**：时间到 / 非可用时段 / 轮次用完 / 休息中 / 应用受限；有对应提示与可操作按钮（开始答题、返回桌面、家长解锁等）。
+- **Study Hub `#/hub`**: available in pure study mode or during free time; offers Today's Review, wrong-answer review first, flashcard review and quiz rounds.
+- **Quiz page `#/quiz`**: single choice, true/false, multiple choice, fill-in-the-blank, handwritten / voice answers; right/wrong feedback; remote key hints along the bottom.
+- **Lock page `#/lock`**: time is up / outside allowed hours / rounds used up / rest period / restricted app; shows the matching message and available actions (start quiz, go home, parent unlock, etc.).
 
-返回键行为（`window.TV.back`）：
+Back key behaviour (`window.TV.back`):
 
-1. 数字密码弹窗打开 → 关闭弹窗；
-2. 在欢迎页 → 退出桌面；
-3. 在连接页 → 返回答题；
-4. 在答题页或非设置类锁定页且 Hub 可用 → 回到自主学习中心；
-5. 纯学习模式或允许退出 → 回到桌面 / 上一个任务；
-6. 其他情况 → 提示不可用（受控状态）。
+1. A numeric PIN dialog is open → close the dialog;
+2. On the Welcome page → exit to the launcher;
+3. On the connection page → back to quiz;
+4. On the quiz page or a non-settings lock page and the Hub is available → return to the Study Hub;
+5. Pure study mode or exit allowed → return to the launcher / previous task;
+6. Otherwise → show a "not available" hint (controlled state).
 
-隐藏入口：
+Hidden entry:
 
-| 端 | 操作 | 结果 |
+| Device | Action | Result |
 |---|---|---|
-| 电视 | 学习主界面最上方连按遥控器 ↑ 5 次 | 打开家长设置 |
-| 手机 / 平板 | 连点左上角品牌标题 5 次 | 打开家长设置 |
+| TV | Press remote ↑ five times at the very top of the study screen | Opens Parent Settings |
+| Phone / tablet | Tap the top-left brand title five times | Opens Parent Settings |
 
-### 1.6 家长管理后台（浏览器 `/admin/`）
+### 1.6 Parent console in the browser (`/admin/`)
 
-- 与电视同一 WiFi，扫码或输入 `http://<电视IP>:<端口>/admin/`。
-- 未设置管理密码时：登录会明确提示「这台电视还没有设置管理密码，请先在电视上打开家长设置并创建密码」。
-- 已设置密码：输入密码进入，可管理时间规则、题库、批改、设备与学情等。
-
----
-
-## 2. 家长端 App（Parent）
-
-克制权限：仅 `INTERNET` + `ACCESS_NETWORK_STATE`，零敏感权限。
-
-### 2.1 L1 首页（ParentHomeActivity）
-
-- 顶部：「TVXueTang + 版本号」、网络提示、右侧「添加设备」（进入开启权限向导）。
-- 自动局域网扫描并列出家里运行 TVXueTang 的电视 / 平板（在线 / 离线、TV / 手机平板、版本、题量）。
-- 下拉刷新重新扫描；空列表可手动输入 IP。
-- 点击设备行 → 进入设备控制台。
-- 语言切换按钮已移除（全中文锁定）。
-
-### 2.2 L2 开启电视权限向导（AdbWizardActivity）
-
-1. **品牌指南卡**：分品牌 3 步开启 ADB 调试速查（可横向切换品牌）。
-2. **目标设备卡**：输入 IP 或 `IP:端口`，或点「扫描设备」并发扫描局域网 5555 端口，候选设备点击填入。
-3. **开启权限卡**：一段说明 + 「开始开启权限」主按钮。
-4. **进度卡**：连接、授权、逐项权限步骤的实时状态（进行中 / 完成 / 注意 / 失败）；电视弹出授权框时高亮提示「请在设备上点『一律允许』」；完成后可「进入后台」。
-
-说明：该向导**只开启权限**，不下载安装包、不安装 / 替换电视上的应用（电视端请先用 U 盘安装好）。
-
-### 2.3 L3 设备控制台（DeviceConsoleActivity）
-
-- 内嵌该设备的 `/admin/` 管理页面（需输入该设备管理密码）。
-- 设备离线 / 权限缺失时提供快捷入口：重新连接、一键开启权限（打开上面的 ADB 向导并预填 IP）。
-- 顶部菜单只保留「开启权限 / 置顶 / 刷新 / 复制地址」等，不再有「安装应用」入口。
-
-### 2.4 更新检查
-
-- 只读取本仓库 `main` 分支的 `update.json`（不调用任何第三方分发平台接口）。
-- 发现新版本时在首页顶部显示更新卡片，引导到本仓库 Releases 手动下载覆盖安装。
+- Same Wi-Fi as the TV: scan the QR code or open `http://<TV IP>:<port>/admin/`.
+- If no admin password is set: login explicitly says the TV has no admin password yet and asks you to create one in Parent Settings on the TV first.
+- If a password is set: log in to manage time rules, question banks, grading, devices, learning records and more.
 
 ---
 
-## 3. 二维码与地址映射表
+## 2. Parent app (Parent)
 
-| 位置 | 内容 | 代码位置 |
+Minimal permissions: only `INTERNET` + `ACCESS_NETWORK_STATE`, no sensitive permissions.
+
+### 2.1 L1 Home (ParentHomeActivity)
+
+- Top bar: "TVXueTang + version", network status, and "Add device" on the right (opens the permission wizard).
+- Automatically scans the LAN and lists TVs / tablets running TVXueTang (online / offline, TV vs phone/tablet, version, question count).
+- Pull down to rescan; an empty list lets you enter an IP manually.
+- Tapping a device row opens the device console.
+- The language switch button has been removed (English-only edition).
+
+### 2.2 L2 Enable-TV-permissions wizard (AdbWizardActivity)
+
+1. **Brand guide card**: per-brand, 3-step ADB debugging cheat sheet (switch brands horizontally).
+2. **Target device card**: enter an IP or `IP:port`, or tap "Scan devices" to probe port 5555 across the LAN and fill in a candidate.
+3. **Enable permissions card**: explanation + primary button "Start enabling permissions".
+4. **Progress card**: live status for connect, authorise and each permission step (running / done / attention / failed); when the TV shows the authorisation dialog it highlights "tap 'Always allow' on the device"; when finished you can "Open console".
+
+Note: this wizard **only enables permissions**; it never downloads, installs or replaces apps on the TV (install the TV edition first from a USB drive).
+
+### 2.3 L3 Device console (DeviceConsoleActivity)
+
+- Embeds the device's `/admin/` console (requires that device's admin password).
+- When the device is offline or permissions are missing, quick actions appear: reconnect, one-tap enable permissions (opens the ADB wizard prefilled with the IP).
+- The top menu keeps only "Enable permissions / Pin to top / Refresh / Copy address"; the old "Install app" entry is gone.
+
+### 2.4 Update check
+
+- Only reads `update.json` from the `main` branch of this repository (no third-party distribution API is called).
+- When a new version is found, an update card appears at the top of the home screen linking to this repository's Releases for a manual download and install.
+
+---
+
+## 3. QR codes and address map
+
+| Location | Content | Code |
 |---|---|---|
-| 电视欢迎页二维码 | `TVXueTang-Parent.apk` 固定 Release 直链 | `AppLinks.PARENT_APK_URL` |
-| 电视连接页二维码 | 局域网管理后台地址 `http://<ip>:<port>/admin/` | `#/pair` 运行时生成 |
-| 电视端更新清单 | `main/update.json` | `Updater.OWNER_REPO` |
-| 家长端更新清单 | `main/update.json` | `ParentLinks.RAW_UPDATE_JSON` |
-| 家长端更新回退页 | 本仓库 Releases | `ParentLinks.RELEASES_URL` |
-| 家长端二维码/下载包 | `TVXueTang-Parent.apk` | `AppLinks.PARENT_APK_URL` |
+| TV Welcome page QR | Fixed Release direct link to `TVXueTang-English-Parent.apk` | `AppLinks.PARENT_APK_URL` |
+| TV connection page QR | LAN console address `http://<ip>:<port>/admin/` | Generated at runtime in `#/pair` |
+| TV update manifest | `main/update.json` | `Updater.OWNER_REPO` |
+| Parent app update manifest | `main/update.json` | `ParentLinks.RAW_UPDATE_JSON` |
+| Parent app fallback download page | This repository's Releases | `ParentLinks.RELEASES_URL` |
+| Parent app download URL | `TVXueTang-English-Parent.apk` | `AppLinks.PARENT_APK_URL` |
 
-固定 Release 标签：`xuetang-latest`（由 `.github/workflows/build-apk.yml` 每次构建覆盖）。
+Fixed Release tag: `en-build` (overwritten by `.github/workflows/build-apk.yml` on every build). The parent APK is also mirrored on Gitee at `https://gitee.com/jelly-mulberry/tvxuetang-en-apk/releases/download/en-build/TVXueTang-English-Parent.apk`.
 
 ---
 
-## 4. 状态与边界
+## 4. States and edge cases
 
-| 场景 | 行为 |
+| Situation | Behaviour |
 |---|---|
-| 首次打开后直接拔电 / 退出 | 未写 `welcome_seen`，下次启动仍进入欢迎页并显示二维码 |
-| 由欢迎页进权限页后按返回 | 回到欢迎页，可重新扫码，也可再选「直接开始学习」 |
-| 权限页点完成后进入家长设置但跳过设密码 | 直接进入学习；管理后台未设密码时登录会提示先在电视创建 |
-| 仓库可见性 | 仓库已设为 Public，Release 资产与 `update.json` 可匿名下载；若改回私有，扫码下载与在线更新会失效 |
-| 电视系统 WebView 缺失 | 欢迎页显示「无法打开欢迎页（缺少系统 WebView）」兜底页，可重试或退出 |
-| 家长端找不到设备 | 可手动输入 IP，或回设备卡片重新扫描；确保手机与电视在同一 WiFi 且电视已开启网络调试 |
+| Power unplugged / exited right after first open | `welcome_seen` is not written; next launch shows the Welcome page and QR code again |
+| Back pressed after entering the permission page from Welcome | Returns to Welcome; the QR code can be scanned again or "Start Learning" chosen |
+| Permission page finished but password setup skipped | Goes straight to learning; the console login will remind you to set a password on the TV first |
+| Repository visibility | The repository is public, so Release assets and `update.json` can be downloaded anonymously; making it private breaks QR downloads and in-app updates |
+| TV system WebView missing | The Welcome page shows a fallback ("Cannot open the welcome page: system WebView missing") with Retry and Exit |
+| Parent app cannot find the device | Enter the IP manually or rescan from the device card; make sure the phone and TV share the same Wi-Fi and network debugging is enabled on the TV |

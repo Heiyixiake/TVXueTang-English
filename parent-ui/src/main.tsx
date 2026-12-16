@@ -17,7 +17,7 @@ import {forgetHostSession,getRememberPreference,getSavedTokenForHost,restoreInit
 import RemotePage from './RemotePage';
 import InstallPrompt from './InstallPrompt';
 import {AppSidebar,BottomNav,DeviceMenu,Header,pages,useUnifiedParentTopBar,type PageId} from './AppNav';
-import {SettingsPage,sections,type SectionId} from './SettingsPage';
+import {sections,type SectionId} from './settings-sections';
 import {useIsMobile} from './hooks/use-mobile';
 import {I18nProvider,useI18n,t} from './i18n';
 import {LanguageSelect} from './components/LanguageSelect';
@@ -29,6 +29,7 @@ const QuestionBank=lazy(()=>import('./QuestionBank'));
 const WrongBookPage=lazy(()=>import('./WrongBookPage'));
 const RecordsPage=lazy(()=>import('./RecordsPage'));
 const DevicesPage=lazy(()=>import('./DevicesPage'));
+const SettingsPage=lazy(()=>import('./SettingsPage'));
 import './styles.css';
 
 const client=new QueryClient({defaultOptions:{queries:{retry:false,staleTime:3000,refetchOnWindowFocus:false},mutations:{retry:false}}});
@@ -326,8 +327,8 @@ function Dashboard({sessionId,logout,onSwitchHost}:{sessionId:number,logout:()=>
       {page==='wrong'&&<WrongBookPage sessionId={sessionId} state={state.data}/>}
       {page==='records'&&<RecordsPage sessionId={sessionId}/>}
       {page==='devices'&&<DevicesPage sessionId={sessionId} device={device.data} questionCount={state.data?.questions} onSwitchHost={onSwitchHost}/>}
+      {page==='settings'&&<SettingsPage section={section} go={go} sessionId={sessionId} state={state.data} device={device.data} logout={logout} localOnly={localOnly}/>}
      </Suspense>
-     {page==='settings'&&<SettingsPage section={section} go={go} sessionId={sessionId} state={state.data} device={device.data} logout={logout} localOnly={localOnly}/>}
     </ErrorBoundary>
    </main>
   </SidebarInset>

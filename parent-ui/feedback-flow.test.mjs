@@ -21,7 +21,7 @@ function setup(config = {}) {
       return nodes.get(id);
     },
     all: () => [], focusables: () => [], isTv: () => true, canRead: () => false,
-    formatOptionAnswer: () => '答案', nativeCall() {}, toast() {},
+    formatOptionAnswer: () => '答案', answerSeparator: () => '　', speechSeparator: () => '。', nativeCall() {}, toast() {},
     clearNextTimer: () => { timers.delete(rt.nextTimer); rt.nextTimer = null; },
     request: (path, body, callback) => calls.push({ path, body, callback, at: now }),
   };

@@ -21,35 +21,7 @@ import LogsPage from './LogsPage';
 import ChildrenPanel from './ChildrenPanel';
 import FeedbackPanel from './FeedbackPanel';
 
-export type SectionId =
-  | 'device'
-  | 'children'
-  | 'keepalive'
-  | 'display'
-  | 'update'
-  | 'security'
-  | 'integration'
-  | 'logs'
-  | 'ai'
-  | 'speech';
-
-// TV学堂精简版设置分区：移除 AI 大模型配置、第三方集成、日志。
-// 保留设备(含 ADB 权限修复)/孩子/朗读/显示/安全/更新。SectionId 类型保留完整以免联动文件编译报错。
-export const sections: {
-  id: SectionId;
-  title: string;
-  icon: any;
-  group: 'daily' | 'system' | 'advanced';
-}[] = [
-  // TV学堂：权限修复放首位，用户一眼能找到（明确修复/补充权限 + ADB 指引）
-  { id: 'keepalive', title: 'Permission Fix', icon: ShieldCheck, group: 'daily' },
-  { id: 'device', title: 'Device Status', icon: Tv, group: 'daily' },
-  { id: 'children', title: 'Children', icon: Users, group: 'daily' },
-  { id: 'speech', title: 'Speech', icon: Volume2, group: 'daily' },
-  { id: 'display', title: 'Display', icon: Palette, group: 'daily' },
-  { id: 'security', title: 'Security PIN', icon: KeyRound, group: 'system' },
-  { id: 'update', title: 'Check for Updates', icon: CloudDownload, group: 'system' },
-];
+import { sections, type SectionId } from './settings-sections';
 
 const GROUP_ORDER: Array<{ key: 'daily' | 'system' | 'advanced'; label: string }> = [
   { key: 'daily', label: 'General' },
@@ -78,7 +50,7 @@ function renderSectionBody(
   );
 }
 
-export function SettingsPage({
+export default function SettingsPage({
   section,
   go,
   sessionId,

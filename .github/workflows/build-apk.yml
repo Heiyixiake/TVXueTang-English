@@ -1,7 +1,8 @@
 name: Build TVXueTang English APKs (TV / Mobile / Parent)
 
-# 推送到 main 或手动触发：构建三端 debug APK（用仓库 Secrets 里的固定证书签名，可直接安装、可覆盖升级），
-# Overwrite-publish to the fixed tag `en-build`, used by the TV welcome QR code and update.json direct links.
+# Triggered by a push to main or manually: builds the three debug APKs (signed with the fixed
+# certificate in the repository Secrets, directly installable and upgradeable in place), then
+# overwrite-publishes them to the fixed tag `en-build`, used by the TV welcome QR code and update.json direct links.
 on:
   workflow_dispatch:
   push:
