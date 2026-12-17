@@ -112,6 +112,7 @@ Newest first. For the full interaction hierarchy see [docs/interaction-flow.md](
 - **Parent app strings localized**: the AI question card and the Rules page (`银行 / 规则` title, subtitle, toasts) now go through `t()` (`bank.t379`–`bank.t385`, `rules.t138`–`rules.t140`).
 - **Settings page code-split**: `SettingsPage` is loaded as an independent lazy chunk; section metadata stays in the entry bundle via `settings-sections.ts`. Main entry shrank from ~880 KB to ~712 KB.
 - **English docs and CI**: `docs/interaction-flow.md`, `docs/install.md`, `docs/README.md` and workflow step names/notes are now in English.
+- **Parent panel navigation simplified**: removed the bottom navigation and the "More" sheet; every entry now lives in the home "Manage" grid (Reward Rules / Question Bank / Wrong Book / Learning Report / Reminder / Permissions / Admin Password / Settings). Sub-pages get a back button in the header, and page changes use fade-out / fade-in transitions.
 
 ### 2026-12-17 (v0.7.0, first English edition)
 

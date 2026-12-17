@@ -2,22 +2,17 @@ import { t } from '@/i18n';
 import { useEffect, useState } from 'react';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import {
-  BellRing,
-  BookOpen,
-  ChartColumn,
   ChartNoAxesCombined,
   ChevronRight,
-  KeyRound,
   LockKeyhole,
   LockKeyholeOpen,
-  ShieldCheck,
-  SlidersHorizontal,
 } from 'lucide-react';
 import { toast } from 'sonner';
 import { api } from './api';
 import RemoteActionDialog, { type CustomRemoteAction } from './components/remote/RemoteActionDialog';
 import ReminderDialog from './components/remote/ReminderDialog';
 import HomeActionNotices from './components/remote/HomeActionNotices';
+import ManageGrid from './components/remote/ManageGrid';
 import RemoteSummaryCard from './components/remote/RemoteSummaryCard';
 import { defaults } from './schema';
 import { Button } from '@/components/ui/button';
@@ -269,83 +264,7 @@ export default function RemotePage({
         }
       />
 
-      {/* 常用管理：统一的 2 列卡片网格，替代原先层层堆叠的列表行 */}
-      <section className="space-y-2.5">
-        <h2 className="px-1 text-xs font-medium text-muted-foreground">{t('home.sectionManage')}</h2>
-        <div className="grid grid-cols-2 gap-2.5">
-          <button
-            type="button"
-            onClick={() => (location.hash = '/rules')}
-            className="flex flex-col items-start gap-2 rounded-2xl bg-card p-3.5 text-left transition-colors active:bg-accent dark:border dark:border-border"
-          >
-            <span className="flex size-9 items-center justify-center rounded-xl bg-primary/10 text-primary">
-              <SlidersHorizontal className="size-[18px]" />
-            </span>
-            <span className="text-[14px] font-medium text-foreground">{t('home.cardRules')}</span>
-            <span className="line-clamp-1 text-[11px] text-muted-foreground">{planSummary}</span>
-          </button>
-
-          <button
-            type="button"
-            onClick={() => setReminderOpen(true)}
-            className="flex flex-col items-start gap-2 rounded-2xl bg-card p-3.5 text-left transition-colors active:bg-accent dark:border dark:border-border"
-          >
-            <span className="flex size-9 items-center justify-center rounded-xl bg-primary/10 text-primary">
-              <BellRing className="size-[18px]" />
-            </span>
-            <span className="text-[14px] font-medium text-foreground">{t('home.cardReminder')}</span>
-            <span className="line-clamp-1 text-[11px] text-muted-foreground">{t('home.cardReminderSub')}</span>
-          </button>
-
-          <button
-            type="button"
-            onClick={() => (location.hash = '/settings/keepalive')}
-            className="flex flex-col items-start gap-2 rounded-2xl bg-card p-3.5 text-left transition-colors active:bg-accent dark:border dark:border-border"
-          >
-            <span className="flex size-9 items-center justify-center rounded-xl bg-primary/10 text-primary">
-              <ShieldCheck className="size-[18px]" />
-            </span>
-            <span className="text-[14px] font-medium text-foreground">{t('home.cardPermissions')}</span>
-            <span className="line-clamp-1 text-[11px] text-muted-foreground">{t('home.cardPermissionsSub')}</span>
-          </button>
-
-          <button
-            type="button"
-            onClick={() => (location.hash = '/bank')}
-            className="flex flex-col items-start gap-2 rounded-2xl bg-card p-3.5 text-left transition-colors active:bg-accent dark:border dark:border-border"
-          >
-            <span className="flex size-9 items-center justify-center rounded-xl bg-primary/10 text-primary">
-              <BookOpen className="size-[18px]" />
-            </span>
-            <span className="text-[14px] font-medium text-foreground">{t('home.cardBank')}</span>
-            <span className="line-clamp-1 text-[11px] text-muted-foreground">{t('home.cardBankSub')}</span>
-          </button>
-
-          <button
-            type="button"
-            onClick={() => (location.hash = '/records')}
-            className="flex flex-col items-start gap-2 rounded-2xl bg-card p-3.5 text-left transition-colors active:bg-accent dark:border dark:border-border"
-          >
-            <span className="flex size-9 items-center justify-center rounded-xl bg-primary/10 text-primary">
-              <ChartColumn className="size-[18px]" />
-            </span>
-            <span className="text-[14px] font-medium text-foreground">{t('home.cardRecords')}</span>
-            <span className="line-clamp-1 text-[11px] text-muted-foreground">{t('home.cardRecordsSub')}</span>
-          </button>
-
-          <button
-            type="button"
-            onClick={() => (location.hash = '/settings/security')}
-            className="flex flex-col items-start gap-2 rounded-2xl bg-card p-3.5 text-left transition-colors active:bg-accent dark:border dark:border-border"
-          >
-            <span className="flex size-9 items-center justify-center rounded-xl bg-primary/10 text-primary">
-              <KeyRound className="size-[18px]" />
-            </span>
-            <span className="text-[14px] font-medium text-foreground">{t('home.cardSecurity')}</span>
-            <span className="line-clamp-1 text-[11px] text-muted-foreground">{t('home.cardSecuritySub')}</span>
-          </button>
-        </div>
-      </section>
+      <ManageGrid planSummary={planSummary} onReminder={() => setReminderOpen(true)} />
 
       {/* 学情速览：只保留一行汇总，完整趋势在「学情」页，避免首页信息过载 */}
       {days.length > 0 && (

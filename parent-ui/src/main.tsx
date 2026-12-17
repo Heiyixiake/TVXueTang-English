@@ -16,13 +16,14 @@ import {api,getHost,setHost,setToken,enablePreview} from './api';
 import {forgetHostSession,getRememberPreference,getSavedTokenForHost,restoreInitialSession,saveHostSession,setRememberPreference} from './session-storage';
 import RemotePage from './RemotePage';
 import InstallPrompt from './InstallPrompt';
-import {AppSidebar,BottomNav,DeviceMenu,Header,pages,useUnifiedParentTopBar,type PageId} from './AppNav';
+import {AppSidebar,DeviceMenu,Header,pages,useUnifiedParentTopBar,type PageId} from './AppNav';
 import {sections,type SectionId} from './settings-sections';
 import {useIsMobile} from './hooks/use-mobile';
 import {I18nProvider,useI18n,t} from './i18n';
 import {LanguageSelect} from './components/LanguageSelect';
 import ChildSwitcherBar from './components/ChildSwitcherBar';
 import TvRemoteSheet from './components/remote/TvRemoteSheet';
+import PageTransition from './components/PageTransition';
 const CHILD_SCOPED_PAGES=new Set<PageId>(['remote','rules','wrong','records']);
 const RulesPage=lazy(()=>import('./RulesPage'));
 const QuestionBank=lazy(()=>import('./QuestionBank'));
@@ -129,7 +130,7 @@ function useTheme(){const[theme]=useState<Theme>(readTheme);useEffect(()=>{const
 function parseHash():{page:PageId,section:SectionId|null}{const [p,s]=location.hash.replace(/^#\/?/,'').split('/');return{page:(pages.some(x=>x.id===p)?p:'remote') as PageId,section:(sections.some(x=>x.id===s)?s:null) as SectionId|null};}
 function useRoute(){const[route,set]=useState(parseHash);useEffect(()=>{const on=()=>{set(parseHash());window.scrollTo({top:0});};window.addEventListener('hashchange',on);return()=>window.removeEventListener('hashchange',on);},[]);return{...route,go:(page:PageId,section?:SectionId)=>{location.hash='/'+page+(section?'/'+section:'');}};}
 
-function App(){const[session,setSession]=useState(()=>restoreSession()?1:0),[next,setNext]=useState(2);const theme=useTheme();function logout(remote=true){if(remote)api('/api/logout','POST',{}).catch(()=>{});forgetHostSession(getHost());setToken('',false);setSession(0);client.clear();}function switchHost(targetHost:string,name?:string){try{setHost(targetHost);const saved=getSavedTokenForHost(getHost());client.clear();if(saved){setToken(saved,false);setSession(next);setNext(n=>n+1);toast.success(t('children.t010', { p1: name||targetHost }));}else{setToken('',false);setSession(0);toast.message(t('app.t090', { p1: name||targetHost }));}}catch(e:any){toast.error(e?.message||t('app.t091'));}}useEffect(()=>{const handler=()=>{logout(false);toast.error(t('app.t092'));};window.addEventListener('session-expired',handler);return()=>window.removeEventListener('session-expired',handler);},[]);return <><Toaster position="bottom-center" theme={theme.theme} offset={{bottom:72}} mobileOffset={{bottom:72}} toastOptions={{classNames:{toast:'!w-auto !max-w-[calc(100vw-2rem)] !rounded-full !border !border-border !bg-card !px-4 !py-2.5 !text-[13px] !font-medium !text-foreground !shadow-md',title:'!text-foreground',description:'!text-muted-foreground',icon:'!text-primary'}}}/><InstallPrompt enabled={session!==0}/>{session?<Dashboard sessionId={session} logout={logout} onSwitchHost={switchHost}/>:<Login onLogin={()=>{setSession(next);setNext(n=>n+1);}}/>}</>}
+function App(){const[session,setSession]=useState(()=>restoreSession()?1:0),[next,setNext]=useState(2);const theme=useTheme();function logout(remote=true){if(remote)api('/api/logout','POST',{}).catch(()=>{});forgetHostSession(getHost());setToken('',false);setSession(0);client.clear();}function switchHost(targetHost:string,name?:string){try{setHost(targetHost);const saved=getSavedTokenForHost(getHost());client.clear();if(saved){setToken(saved,false);setSession(next);setNext(n=>n+1);toast.success(t('children.t010', { p1: name||targetHost }));}else{setToken('',false);setSession(0);toast.message(t('app.t090', { p1: name||targetHost }));}}catch(e:any){toast.error(e?.message||t('app.t091'));}}useEffect(()=>{const handler=()=>{logout(false);toast.error(t('app.t092'));};window.addEventListener('session-expired',handler);return()=>window.removeEventListener('session-expired',handler);},[]);return <><Toaster position="bottom-center" theme={theme.theme} offset={{bottom:24}} mobileOffset={{bottom:24}} toastOptions={{classNames:{toast:'!w-auto !max-w-[calc(100vw-2rem)] !rounded-full !border !border-border !bg-card !px-4 !py-2.5 !text-[13px] !font-medium !text-foreground !shadow-md',title:'!text-foreground',description:'!text-muted-foreground',icon:'!text-primary'}}}/><InstallPrompt enabled={session!==0}/>{session?<Dashboard sessionId={session} logout={logout} onSwitchHost={switchHost}/>:<Login onLogin={()=>{setSession(next);setNext(n=>n+1);}}/>}</>}
 
 function Login({onLogin}:{onLogin:()=>void}){
  const parentShell=useUnifiedParentTopBar();
@@ -302,7 +303,7 @@ function Dashboard({sessionId,logout,onSwitchHost}:{sessionId:number,logout:()=>
  return <SidebarProvider>
   {!isMobile&&<AppSidebar page={page} go={go} pending={pending} device={device.data} logout={logout}/>}
   <SidebarInset className="min-w-0">
-   <Header title={activeSectionTitle||(page==='remote'?(device.data?.name||t('app.t136')):current.title)} onBack={activeSectionTitle?()=>go('settings'):undefined}>
+   <Header title={activeSectionTitle||(page==='remote'?(device.data?.name||t('app.t136')):current.title)} onBack={activeSectionTitle?()=>go('settings'):page==='remote'?undefined:()=>go('remote')}>
     <span className="me-1 hidden items-center gap-1.5 rounded-full px-2 py-0.5 text-xs text-muted-foreground sm:inline-flex">
      <span className={`size-2 rounded-full ${connected?'bg-emerald-500':'bg-amber-500'}`}/>
      {connected?t('devices.t035'):reconnecting?t('app.t137'):t('app.t138')}
@@ -320,6 +321,7 @@ function Dashboard({sessionId,logout,onSwitchHost}:{sessionId:number,logout:()=>
       :<Alert variant="destructive" className="mb-4"><AlertCircle/><AlertDescription>{t('app.t143')}</AlertDescription></Alert>)}
     {(CHILD_SCOPED_PAGES.has(page)||(page==='settings'&&section==='speech'))&&<ChildSwitcherBar childrenList={state.data?.children} activeChild={state.data?.activeChild} sessionId={sessionId} onSwitchingChange={setSwitchingChild}/>}
     <ErrorBoundary resetKey={`${page}-${section??''}`}>
+     <PageTransition pageKey={page}>
      {page==='remote'&&<RemotePage state={state.data} sessionId={sessionId} device={device.data} update={updateSnapshot.data} localOnly={localOnly}/>}
      <Suspense fallback={<div className="flex items-center justify-center gap-2 py-16 text-sm text-muted-foreground"><LoaderCircle className="size-4 animate-spin"/>{t('app.t144')}</div>}>
       {page==='rules'&&<RulesPage key={`${sessionId}-${state.data?.activeChild??''}`} state={state.data} sessionId={sessionId} switchingChild={switchingChild}/>}
@@ -329,10 +331,10 @@ function Dashboard({sessionId,logout,onSwitchHost}:{sessionId:number,logout:()=>
       {page==='devices'&&<DevicesPage sessionId={sessionId} device={device.data} questionCount={state.data?.questions} onSwitchHost={onSwitchHost}/>}
       {page==='settings'&&<SettingsPage section={section} go={go} sessionId={sessionId} state={state.data} device={device.data} logout={logout} localOnly={localOnly}/>}
      </Suspense>
+     </PageTransition>
     </ErrorBoundary>
    </main>
   </SidebarInset>
-  <BottomNav page={page} go={p=>go(p)} pending={pending}/>
   <TvRemoteSheet open={remoteOpen} onOpenChange={setRemoteOpen} deviceName={device.data?.name}/>
  </SidebarProvider>;}
 

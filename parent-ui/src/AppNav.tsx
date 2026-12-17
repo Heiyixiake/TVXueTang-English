@@ -1,5 +1,5 @@
 import { t } from '@/i18n';
-import { useState, type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 import {
   ArrowLeft,
   BookOpen,
@@ -9,7 +9,6 @@ import {
   ChevronsUpDown,
   ClipboardCheck,
   House,
-  LayoutGrid,
   MonitorSmartphone,
   Settings,
   SlidersHorizontal,
@@ -18,7 +17,6 @@ import {
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Separator } from '@/components/ui/separator';
-import { Sheet, SheetContent, SheetHeader, SheetTitle } from '@/components/ui/sheet';
 import {
   Sidebar,
   SidebarContent,
@@ -199,86 +197,5 @@ export function Header({
         <div className="ms-auto flex items-center gap-1">{children}</div>
       </div>
     </header>
-  );
-}
-
-// TV学堂精简版底部导航：常用 首页/题库/错题/记录，其余放「更多」。
-const MOBILE_PRIMARY_PAGES: PageId[] = ['remote', 'bank', 'wrong', 'records'];
-const MOBILE_MORE_PAGES: PageId[] = ['rules', 'settings'];
-
-export function BottomNav({
-  page,
-  go,
-  pending,
-}: {
-  page: PageId;
-  go: (p: PageId) => void;
-  pending: number;
-}) {
-  const [moreOpen, setMoreOpen] = useState(false);
-  const moreActive = MOBILE_MORE_PAGES.includes(page);
-  return (
-    <>
-      <nav className="bottom-nav" aria-label={t('nav.t022')}>
-        {MOBILE_PRIMARY_PAGES.map((id) => {
-          const p = pages.find((x) => x.id === id)!;
-          return (
-            <Button
-              key={p.id}
-              type="button"
-              variant="ghost"
-              aria-current={page === p.id ? 'page' : undefined}
-              onClick={() => go(p.id)}
-            >
-              <p.icon />
-              <span>{p.short}</span>
-            </Button>
-          );
-        })}
-        <Button
-          type="button"
-          variant="ghost"
-          aria-current={moreActive ? 'page' : undefined}
-          onClick={() => setMoreOpen(true)}
-        >
-          <LayoutGrid />
-          <span>{t('nav.t023')}</span>
-        </Button>
-      </nav>
-      <Sheet open={moreOpen} onOpenChange={setMoreOpen}>
-        <SheetContent side="bottom" className="rounded-t-2xl px-4 pb-6 pt-4">
-          <SheetHeader className="pb-3 text-left">
-            <SheetTitle className="text-base">{t('nav.t024')}</SheetTitle>
-          </SheetHeader>
-          <div className="grid grid-cols-2 gap-2.5">
-            {MOBILE_MORE_PAGES.map((id) => {
-              const p = pages.find((x) => x.id === id)!;
-              const active = page === id;
-              return (
-                <button
-                  key={id}
-                  type="button"
-                  onClick={() => {
-                    setMoreOpen(false);
-                    go(id);
-                  }}
-                  className={`flex items-center gap-3 rounded-xl px-3.5 py-3 text-left transition-colors ${
-                    active ? 'bg-primary/10 text-primary' : 'bg-muted/50 text-foreground active:bg-muted'
-                  }`}
-                >
-                  <p.icon className="size-[18px] shrink-0" />
-                  <span className="min-w-0 flex-1 truncate text-sm font-medium">{p.title}</span>
-                  {id === 'grading' && pending > 0 && (
-                    <Badge variant="destructive" className="h-5 min-w-5 px-1.5 text-[11px]">
-                      {pending > 99 ? '99+' : pending}
-                    </Badge>
-                  )}
-                </button>
-              );
-            })}
-          </div>
-        </SheetContent>
-      </Sheet>
-    </>
   );
 }

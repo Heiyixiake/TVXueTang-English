@@ -186,69 +186,45 @@
   transition: background 150ms ease;
 }
 
-.bottom-nav {
-  position: fixed;
-  right: 0;
-  bottom: 0;
-  left: 0;
-  z-index: 40;
-  display: flex;
-  gap: 0;
-  padding: 2px 4px calc(2px + env(safe-area-inset-bottom));
-  border-top: 1px solid var(--border);
-  border-radius: 0;
-  background: var(--floating-surface);
-  backdrop-filter: blur(12px);
-}
-
-.bottom-nav button {
-  position: relative;
-  min-width: 0;
-  flex: 1;
-  flex-direction: column;
-  gap: 2px;
-  height: auto;
-  padding: 7px 2px 6px;
-  border-radius: 8px;
-  color: var(--muted-foreground);
-  font-size: 11px;
-  font-weight: 500;
-}
-
-.bottom-nav button svg {
-  width: 18px;
-  height: 18px;
-}
-
-.bottom-nav button[aria-current="page"] {
-  background: transparent;
-  color: var(--primary);
-  font-weight: 600;
-}
-
-.bottom-nav .badge {
-  position: absolute;
-  top: 2px;
-  left: calc(50% + 8px);
-  min-width: 16px;
-  height: 16px;
-  padding: 0 4px;
-  border-radius: 8px;
-  font-size: 10px;
-  line-height: 16px;
-}
-
 .page-content {
-  padding-bottom: calc(76px + env(safe-area-inset-bottom));
+  padding-bottom: calc(24px + env(safe-area-inset-bottom));
 }
 
 @media (min-width: 768px) {
-  .bottom-nav {
-    display: none;
-  }
-
   .page-content {
     padding-bottom: 32px;
+  }
+}
+
+.page-stage.is-entering {
+  animation: page-fade-in 220ms cubic-bezier(0.22, 0.8, 0.26, 1) both;
+}
+
+.page-stage.is-leaving {
+  opacity: 0;
+  transform: translateY(-6px);
+  transition: opacity 150ms ease, transform 150ms ease;
+  pointer-events: none;
+}
+
+@keyframes page-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-stage.is-entering {
+    animation: none;
+  }
+
+  .page-stage.is-leaving {
+    transition: none;
   }
 }
 
